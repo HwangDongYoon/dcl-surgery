@@ -1,0 +1,31 @@
+{
+ "_src": "paw_pads.py input, 2026-12-26 (review of the head end: the front paw read as cut off). Visual assumptions judged on player pictures, not measured on a dog; clinicalValidation=false. Anatomy of the layout: four digital pads and one three-lobed metacarpal or metatarsal pad on each sole, hair on the skin between them. Compared with a labelled photo of a dog front paw, https://commons.wikimedia.org/wiki/File:Paw_and_pads.jpg (Amos T Fairchild, GFDL or CC BY-SA, seen 2026-12-26): grey-brown to near black matte pads with a fine grain, large digital pads close to the lobed main pad, coat-coloured hair around them. Observation only, nothing copied.",
+ "_frame": "Pads as [x, y, half width, half length] in the frame of the sole: x across (right in the drawing of sole.py, the same for left and right paws), y toward the toes, 0 at the middle, 1 at the edge of the bare sole. Read off the committed skins, one row per toe.",
+ "golden": {
+  "sole_srgb": [121, 114, 102],
+  "fore": {"digits": [[-0.82, 0.48, 0.266, 0.323], [-0.36, 0.76, 0.294, 0.28], [0.24, 0.74, 0.294, 0.294], [0.8, 0.65, 0.266, 0.35]], "main": [0.03, -0.14, 0.72, 0.58]},
+  "hind": {"digits": [[-0.85, 0.57, 0.266, 0.323], [-0.35, 0.92, 0.307, 0.307], [0.27, 0.9, 0.307, 0.336], [0.85, 0.82, 0.266, 0.364]], "main": [0.0, -0.22, 0.72, 0.58]}
+ },
+ "pharaoh": {
+  "sole_srgb": [87, 59, 42],
+  "fore": {"digits": [[-0.82, 0.44, 0.266, 0.323], [-0.37, 0.78, 0.294, 0.28], [0.19, 0.76, 0.294, 0.294], [0.77, 0.72, 0.28, 0.35]], "main": [0.04, -0.2, 0.72, 0.56]},
+  "hind": {"digits": [[-0.83, 0.5, 0.266, 0.307], [-0.36, 0.8, 0.294, 0.28], [0.3, 0.76, 0.294, 0.28], [0.83, 0.58, 0.266, 0.336]], "main": [0.04, -0.27, 0.72, 0.56]}
+ },
+ "_paint": "sRGB of the pads; share of the grain; width of the soft edge as a share of the pad; how much the outline wavers; brightness of the skin between the pads against the skin above the sole.",
+ "pad_srgb": [50, 43, 41],
+ "grain": 0.16,
+ "edge": 0.12,
+ "waver": 0.07,
+ "between": 0.8,
+ "_hair": "Strands per m2 on the skin between the pads; longest in metres and shortest as a share of that; share by which the direction varies; height of the tip as a share of the length; greatest height in metres of skin that the hair lies on.",
+ "hair_per_m2": 1500000,
+ "hair_m": 0.006,
+ "short": 0.5,
+ "uneven": 0.5,
+ "rise": 0.25,
+ "over_m": 0.004,
+ "_toe_hair": "N102, visual assumption: coat hair rooted within toe_hair_m of the middle of the sole ends where it reaches a pad. A strand counts as over the pad down to pad_deep_m behind the sole's plane; least = smallest share of its length that stays.",
+ "toe_hair_m": 0.09,
+ "pad_deep_m": 0.008,
+ "least": 0.15
+}

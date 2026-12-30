@@ -1,0 +1,2 @@
+{"_note": "Declared visual assumptions judged on player pictures, not measured. For the packed picture of skin_room.py (N686): 0.26 mm per texel on the head, 0.53 on the body. Contrast as in under_coat.json: 0.16 looked like pepper on the flank.",
+ "length_m": 0.007, "width_m": 0.0004, "steps": 21, "contrast": 0.11, "lock_m": 0.0022, "lock_share": 0.1, "reach_m": 0.004, "seed": 1229}

@@ -1,0 +1,82 @@
+{
+  "version": "v1.0.241",
+  "obtained_utc": "2026-10-01T09:49:01.404002+00:00",
+  "provider": "MakeHuman Community",
+  "upstream_revision": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "official_repo": "https://github.com/makehumancommunity/makehuman",
+  "files": [
+    {
+      "source_path": "LICENSE.md",
+      "local_file": "LICENSE.md",
+      "upstream_revision": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+      "github_blob_sha1": "5d1a49d31ebdaa46b06c52eae2c005c678a63ffa",
+      "bytes": 3598,
+      "sha256": "edd99571ca62698f78c943fd4fffb159a413c315fa0d4819d3cec5cadaf8b4f1",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.md",
+      "download_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.md"
+    },
+    {
+      "source_path": "LICENSE.ASSETS.md",
+      "local_file": "LICENSE.ASSETS.md",
+      "upstream_revision": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+      "github_blob_sha1": "f3ede1fc3318f8d794e2cb51924186c62f02f71a",
+      "bytes": 6962,
+      "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.ASSETS.md",
+      "download_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.ASSETS.md"
+    },
+    {
+      "source_path": "makehuman/data/3dobjs/base.obj",
+      "local_file": "base.obj",
+      "upstream_revision": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+      "github_blob_sha1": "d26635e9326e3cca30778fd7b9c00062b03cce09",
+      "bytes": 1749303,
+      "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/3dobjs/base.obj",
+      "download_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/3dobjs/base.obj"
+    },
+    {
+      "source_path": "makehuman/data/rigs/default_weights.mhw",
+      "local_file": "default_weights.mhw",
+      "upstream_revision": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+      "github_blob_sha1": "66185806afacf87749be8e5cf6dbf66496b2a6b0",
+      "bytes": 897521,
+      "sha256": "0f3641d651ae3d00ad6b4ccee43142edb109d3bd909d27d9e4139ef1beed8625",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/rigs/default_weights.mhw",
+      "download_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/rigs/default_weights.mhw"
+    },
+    {
+      "source_path": "makehuman/data/rigs/default.mhskel",
+      "local_file": "default.mhskel",
+      "upstream_revision": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+      "github_blob_sha1": "b02cbecae00143856410d7561adf006d83bf9b3e",
+      "bytes": 117790,
+      "sha256": "99f179bce0aa850b45d4191a1d0d234c5851f881c057439470ded3bddf729a24",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/rigs/default.mhskel",
+      "download_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/rigs/default.mhskel"
+    }
+  ],
+  "license": "Official bundled data/assets CC0; application code AGPL is distinct, no upstream code executed.",
+  "human_authorization": "CC0 source mesh; adapted",
+  "weight_metadata_keys": [
+    "copyright",
+    "description",
+    "license",
+    "name",
+    "version",
+    "weights"
+  ],
+  "rig_metadata_keys": [
+    "bones",
+    "copyright",
+    "description",
+    "joints",
+    "license",
+    "name",
+    "planes",
+    "version",
+    "tags",
+    "weights_file"
+  ],
+  "limits": "Actual acquisition/source/license/blob/hash verification only; not Blender import, hand geometry/rig/deformation or production acceptance."
+}

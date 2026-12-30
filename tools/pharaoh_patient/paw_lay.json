@@ -1,0 +1,38 @@
+{
+ "_src": "tail_lay.py input (N754, 2026-12-29), Pharaoh. Display only: declared assumptions judged on player pictures, not measured on a dog. On the committed hair the order of neighbours (1 = all alike) is 0.85 to 0.9 within 14 mm of the soles and 0.98 behind.",
+ "note": "paw_lay",
+ "near": [
+  [
+   0.19088,
+   0.21196,
+   0.58755
+  ],
+  [
+   -0.19089,
+   0.21186,
+   0.58753
+  ],
+  [
+   0.29335,
+   0.08097,
+   -0.76999
+  ],
+  [
+   -0.29344,
+   0.08083,
+   -0.76994
+  ]
+ ],
+ "near_m": 0.034,
+ "_near": "Middle of each sole in the tied pose as in paw_form.json, and how far from it the hair is laid, metres.",
+ "neighbours": 40,
+ "turn_deg": [
+  12,
+  35
+ ],
+ "keep": 0.25,
+ "rounds": 4,
+ "_values": "As in tail_lay.json.",
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/tail_lay.py"
+}

@@ -1,0 +1,77 @@
+{
+ "_src": "Declared visual assumption (display only), 2026-12-28 (N226, N227). No measurement of a dog's nose; shape after the general look of a dog's nostril: round in front beside the midline, narrowing into a slit under the wing.",
+ "_middle_x_m": "Metres. Middle of the nose from the patient's middle plane.",
+ "middle_x_m": 0.0,
+ "_line_mm": "Millimetres from the tip of the nose: sideways, towards the chin. Four points of one smooth bend along the opening, from the middle outwards. The sculpted nostril lay at 4 to 20 mm sideways. Range +/-1.5.",
+ "line_mm": [
+  [
+   6.6,
+   7.0
+  ],
+  [
+   9.5,
+   13.0
+  ],
+  [
+   16.5,
+   12.5
+  ],
+  [
+   20.0,
+   4.0
+  ]
+ ],
+ "_radius_mm": "Millimetres. Half width of the opening at the same four points. Range +/-25 %.",
+ "radius_mm": [
+  3.7,
+  3.0,
+  1.5,
+  0.7
+ ],
+ "_fill_mm": "Millimetres round the opening within which the old sculpted dents are smoothed away. At 7 the wing grew a horn. Range 4 to 5.5.",
+ "fill_mm": 4.5,
+ "_deep_mm": "Millimetres behind the tip up to which points belong to the front of the nose.",
+ "deep_mm": 20,
+ "_wall_mm": "Millimetres over which the wall of the opening goes down. Range 1.5 to 3.",
+ "wall_mm": 2.2,
+ "_depth_mm": "Millimetres. Depth of the opening in front and at the end of the slit; enough that its floor stays dark. Range 8 to 13 and 3 to 5.",
+ "depth_mm": [
+  11,
+  4
+ ],
+ "_rim_mm": "Millimetres by which the rim swells. Range 0 to 0.8.",
+ "rim_mm": 0.5,
+ "_lean": "Share of sideways lean of the opening towards the middle, and up.",
+ "lean": [
+  0.15,
+  0.0
+ ],
+ "_even_mm": "Millimetres either side of the rim that are evened out, against corners from mesh points up to 1 mm apart.",
+ "even_mm": 3,
+ "_even_steps": "Count of these steps.",
+ "even_steps": 12,
+ "_inside_srgb": "sRGB 0-255 at the floor of the opening.",
+ "inside_srgb": [
+  60,
+  26,
+  20
+ ],
+ "_lip_from_srgb": "sRGB 0-255. Dark grey of the lips and the inside of the mouth as read from skin_albedo.png.",
+ "lip_from_srgb": [
+  51,
+  41,
+  34
+ ],
+ "_lip_srgb": "sRGB 0-255. New colour. The breed standard (FCI 248) gives only words for nose and lips: flesh coloured. About 0.7 of the declared leather (166,110,78), a little redder, because lips are wet. Range +/-15 per channel.",
+ "lip_srgb": [
+  118,
+  70,
+  54
+ ],
+ "_lip_within_m": "Metres from the tip of the nose within which lips are looked for; the dark pads of the paws are farther away.",
+ "lip_within_m": 0.13,
+ "_lip_reach": "Distance in sRGB units (0-255) at which a colour no longer counts as lip; in between it moves by its share.",
+ "lip_reach": 70,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/nostril.py"
+}

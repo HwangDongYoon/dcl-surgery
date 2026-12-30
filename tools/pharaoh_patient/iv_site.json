@@ -1,0 +1,18 @@
+{
+ "_src": "Input of iv_site.py (N410), 2026-12-28. Declared visual assumptions judged on player pictures, not measured on a dog; clinicalValidation=false. The place (front of the forearm, cephalic vein) is the usual one for a catheter; the distance is chosen so that tape and rope do not touch.",
+ "leg": "fore+x",
+ "_lengths": "Metres: from the tie toward the elbow; width of the tape; pressed hair between skin and tape; length of the cut hair; half length of the cut patch along the leg and the way over which the coat gets its length back.",
+ "elbow_m": 0.05,
+ "tape_m": 0.025,
+ "pad_m": 0.002,
+ "cut_m": 0.004,
+ "cut_half_m": 0.022,
+ "cut_fade_m": 0.012,
+ "_press": "Share of its height that hair keeps under the tape, metres beside the tape over which it rises again, metres along the leg within which roots are looked at, and how far from the axis, in tie radii, the limb may reach.",
+ "press": 0.1,
+ "rise_m": 0.01,
+ "reach_m": 0.08,
+ "gate": 2.2,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/iv_site.py"
+}

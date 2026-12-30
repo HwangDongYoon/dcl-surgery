@@ -1,0 +1,444 @@
+{
+ "schemaVersion": 1,
+ "source": "docs/ct-splenectomy/design/CT_SCALE_INVENTORY.md",
+ "point": [
+  {
+   "id": "camera.fallback_focus.x",
+   "axis": "x"
+  },
+  {
+   "id": "camera.fallback_focus.y",
+   "axis": "y"
+  },
+  {
+   "id": "camera.fallback_focus.z",
+   "axis": "z"
+  },
+  {
+   "id": "camera.focus_y",
+   "axis": "y"
+  },
+  {
+   "id": "clip.left_x",
+   "axis": "x"
+  },
+  {
+   "id": "clip.right_x",
+   "axis": "x"
+  },
+  {
+   "id": "clip.target_y",
+   "axis": "y"
+  },
+  {
+   "id": "clip.x",
+   "axis": "x"
+  },
+  {
+   "id": "cut.anatomy_y",
+   "axis": "y"
+  },
+  {
+   "id": "cut.surface_y",
+   "axis": "y"
+  },
+  {
+   "id": "drape.fallback_surface_y",
+   "axis": "y"
+  },
+  {
+   "id": "drape.target_caudal.x",
+   "axis": "x"
+  },
+  {
+   "id": "drape.target_caudal.y",
+   "axis": "y"
+  },
+  {
+   "id": "drape.target_cranial.x",
+   "axis": "x"
+  },
+  {
+   "id": "drape.target_cranial.y",
+   "axis": "y"
+  },
+  {
+   "id": "drape.target_left.x",
+   "axis": "x"
+  },
+  {
+   "id": "drape.target_left.y",
+   "axis": "y"
+  },
+  {
+   "id": "drape.target_right.x",
+   "axis": "x"
+  },
+  {
+   "id": "drape.target_right.y",
+   "axis": "y"
+  },
+  {
+   "id": "drape.top_y",
+   "axis": "y"
+  },
+  {
+   "id": "explore.omentum_retract_x",
+   "axis": "x"
+  },
+  {
+   "id": "explore.peritoneum_retract_x",
+   "axis": "x"
+  },
+  {
+   "id": "fallback.drape_caudal_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "fallback.drape_caudal_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "fallback.drape_caudal_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "fallback.drape_cranial_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "fallback.drape_cranial_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "fallback.drape_cranial_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "fallback.drape_left_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "fallback.drape_left_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "fallback.drape_left_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "fallback.drape_right_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "fallback.drape_right_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "fallback.drape_right_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "fallback.pad_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "fallback.pad_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "fallback.pad_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "fallback.table_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "fallback.table_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "fallback.table_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "field.ventral_high",
+   "axis": "y"
+  },
+  {
+   "id": "field.ventral_low",
+   "axis": "y"
+  },
+  {
+   "id": "gesture.plane_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "gesture.plane_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "gesture.plane_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "pedicle.end_x",
+   "axis": "x"
+  },
+  {
+   "id": "pedicle.end_y",
+   "axis": "y"
+  },
+  {
+   "id": "pedicle.start_x",
+   "axis": "x"
+  },
+  {
+   "id": "pedicle.start_y",
+   "axis": "y"
+  },
+  {
+   "id": "pedicle.target_x",
+   "axis": "x"
+  },
+  {
+   "id": "pedicle.target_y",
+   "axis": "y"
+  },
+  {
+   "id": "prep.target_y",
+   "axis": "y"
+  },
+  {
+   "id": "source.layout.close_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "source.layout.close_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "source.layout.close_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "source.layout.fill_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "source.layout.fill_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "source.layout.fill_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "source.layout.key_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "source.layout.key_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "source.layout.key_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "source.layout.rim_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "source.layout.rim_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "source.layout.rim_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "specimen.position.x",
+   "axis": "x"
+  },
+  {
+   "id": "specimen.position.z",
+   "axis": "z"
+  },
+  {
+   "id": "spleen.initial_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "spleen.initial_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "spleen.initial_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "spleen.operative_x",
+   "axis": "x"
+  },
+  {
+   "id": "spleen.operative_y",
+   "axis": "y"
+  },
+  {
+   "id": "support.centre.x",
+   "axis": "x"
+  },
+  {
+   "id": "support.centre.y",
+   "axis": "y"
+  },
+  {
+   "id": "suture.left_x",
+   "axis": "x"
+  },
+  {
+   "id": "suture.right_x",
+   "axis": "x"
+  },
+  {
+   "id": "suture.surface_y",
+   "axis": "y"
+  },
+  {
+   "id": "target.surface_y",
+   "axis": "y"
+  },
+  {
+   "id": "tool.plane_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "tool.plane_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "tool.plane_position.z",
+   "axis": "z"
+  },
+  {
+   "id": "tray.position.x",
+   "axis": "x"
+  },
+  {
+   "id": "tray.position.z",
+   "axis": "z"
+  },
+  {
+   "id": "tumor.initial_position.x",
+   "axis": "x"
+  },
+  {
+   "id": "tumor.initial_position.y",
+   "axis": "y"
+  },
+  {
+   "id": "tumor.initial_position.z",
+   "axis": "z"
+  }
+ ],
+ "length": [
+  "camera.closure_distance",
+  "camera.detail_distance",
+  "camera.exploration_distance",
+  "camera.fallback_distance",
+  "camera.fallback_lateral",
+  "camera.hilar_detail_distance",
+  "camera.home_lateral",
+  "camera.max_distance",
+  "camera.min_distance",
+  "camera.operative_distance",
+  "camera.operative_lateral",
+  "camera.overview_distance",
+  "camera.zoom_step",
+  "cavity.display_depth",
+  "clip.target_z_start",
+  "clip.target_z_step",
+  "clip.z_start",
+  "clip.z_step",
+  "cut.half_length",
+  "cut.half_width",
+  "drape.aperture_x",
+  "drape.aperture_z",
+  "drape.target_caudal.z",
+  "drape.target_cranial.z",
+  "drape.target_left.z",
+  "drape.target_right.z",
+  "explore.omentum_follow.reach",
+  "fallback.drape_caudal_scale.x",
+  "fallback.drape_caudal_scale.y",
+  "fallback.drape_caudal_scale.z",
+  "fallback.drape_cranial_scale.x",
+  "fallback.drape_cranial_scale.y",
+  "fallback.drape_cranial_scale.z",
+  "fallback.drape_left_scale.x",
+  "fallback.drape_left_scale.y",
+  "fallback.drape_left_scale.z",
+  "fallback.drape_right_scale.x",
+  "fallback.drape_right_scale.y",
+  "fallback.drape_right_scale.z",
+  "fallback.pad_scale.x",
+  "fallback.pad_scale.y",
+  "fallback.pad_scale.z",
+  "fallback.table_scale.x",
+  "fallback.table_scale.y",
+  "fallback.table_scale.z",
+  "field.half_x",
+  "field.half_z",
+  "finish.maximum_displacement",
+  "hilar.bleed_diameter",
+  "hilar.fat_lobe_length",
+  "hilar.tie_pull_full",
+  "layer.depth_step",
+  "layer.former_depth_step",
+  "needle.influence_x",
+  "needle.influence_z",
+  "organ.cavity_depth",
+  "organ.slice_cap_radius",
+  "organ.slice_cap_tolerance",
+  "pedicle.end_z",
+  "pedicle.end_z_step",
+  "pedicle.lateral_bow",
+  "pedicle.start_z",
+  "pedicle.start_z_step",
+  "pedicle.target_step",
+  "pedicle.target_z",
+  "pedicle.width",
+  "prep.target_x_step",
+  "prep.target_z_step",
+  "prep.x_step",
+  "prep.z_step",
+  "skin.rim_width",
+  "spleen.contour_bow",
+  "spleen.hilum_indent",
+  "spleen.lesion_bulge",
+  "spleen.lesion_length",
+  "spleen.lesion_z",
+  "spleen.operative_z",
+  "spleen.scale.x",
+  "spleen.scale.y",
+  "spleen.scale.z",
+  "stroke.zone_radius",
+  "support.centre.z",
+  "suture.z_end",
+  "suture.z_start",
+  "sweep.prep_half_x",
+  "sweep.prep_half_z",
+  "target.diameter",
+  "target.end_diameter",
+  "target.start_diameter",
+  "target.z_end",
+  "target.z_start",
+  "tray.scale.x",
+  "tray.scale.z",
+  "tumor.scale.x",
+  "tumor.scale.y",
+  "tumor.scale.z"
+ ]
+}

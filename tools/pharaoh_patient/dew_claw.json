@@ -1,0 +1,20 @@
+{
+ "_src": "dew_claw.py input (N752, 2026-12-29), Pharaoh. Display only: declared assumptions judged on player pictures, not measured on a dog; clinicalValidation=false. Anatomy: the first digit of the forepaw ends in a claw that points toward the toes and curves back to the leg.",
+ "root_m": [-0.1830, 0.2393, 0.5403],
+ "_root": "Middle of the claw's root on the inner side of the near forepaw, tied pose, model metres; mirrored for the other leg. It lies just inside the end of the knob.",
+ "way": [0.25, 0.3, 0.92],
+ "curve": [-0.8, -0.85, 0.0],
+ "_way": "Direction at the root and how much it turns by the tip (x is mirrored).",
+ "length_m": 0.0082,
+ "wide_m": 0.0018,
+ "deep_m": 0.0025,
+ "_size": "Length, and half the width and half the depth at the root, metres.",
+ "blunt": 1.35,
+ "_blunt": "How late the claw narrows toward its tip: higher is blunter.",
+ "rings": 16,
+ "around": 14,
+ "colour_from": "fore-x",
+ "_colour_from": "The claw takes the picture point of the darkest skin within 15 mm of the middle of this sole.",
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/dew_claw.py"
+}

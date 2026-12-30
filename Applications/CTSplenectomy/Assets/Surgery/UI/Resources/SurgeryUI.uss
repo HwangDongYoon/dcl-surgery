@@ -1,0 +1,511 @@
+.app {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    color: #182E32; font-size: 16px;
+}
+Label { white-space: normal; -unity-text-align: upper-left; }
+Button {
+    margin: 0; padding: 0; border-width: 0; border-radius: 0;
+    background-color: transparent; color: #182E32;
+    -unity-font-style: normal; -unity-text-align: middle-center;
+}
+Button:focus { border-color: #176B60; }
+Button:disabled { opacity: 0.4; }
+.header {
+    position: absolute; left: 40px; right: 40px; top: 28px;
+    height: 60px; flex-direction: row; justify-content: space-between; align-items: center;
+}
+.brand { flex-direction: row; align-items: center; }
+.brand-mark {
+    font-size: 44px; -unity-font-style: bold; letter-spacing: -3px;
+    margin-right: 18px; -unity-text-align: middle-left; height: 56px;
+}
+.brand-text { border-left-width: 1px; border-left-color: #B9C9C2; padding-left: 18px; }
+.brand-title { font-size: 12px; -unity-font-style: bold; letter-spacing: 3px; }
+.brand-subtitle { font-size: 11px; color: #637774; margin-top: 5px; }
+.header-meta { flex-direction: row; align-items: center; }
+.eyebrow { font-size: 12px; -unity-font-style: bold; color: #637774; }
+.accent-text { color: #176B60; }
+.text-button { color: #176B60; font-size: 12px; padding: 12px 16px; border-radius: 8px; }
+.text-button:hover { background-color: #E7F0EC; }
+.home, .workspace, .review { position: absolute; left: 0; right: 0; top: 112px; bottom: 0; }
+.home-card {
+    position: absolute; left: 40px; top: 28px; width: 500px;
+    padding: 32px; border-radius: 12px; background-color: #F7F8F3;
+    border-width: 1px; border-color: rgba(221, 229, 223, 0.55);
+}
+.hero-title { font-size: 44px; -unity-font-style: bold; letter-spacing: -2px; color: #182E32; }
+.hero-subtitle { font-size: 18px; color: #637774; margin-top: 18px; }
+.case-block { margin-top: 24px; padding-top: 24px; border-top-width: 1px; border-top-color: #DDE5DF; }
+.case-title { font-size: 17px; -unity-font-style: bold; margin-top: 10px; }
+.body-copy { font-size: 14px; color: #637774; margin-top: 12px; }
+.provenance { margin-top: 24px; padding: 14px 16px; border-radius: 12px; background-color: #E7F0EC; }
+.muted-small { color: #637774; font-size: 11px; margin-top: 6px; }
+.primary-button { height: 52px; border-radius: 8px; background-color: #176B60; color: #FFFFFF; font-size: 15px; -unity-font-style: bold; padding-left: 24px; padding-right: 24px; }
+.primary-button:hover { background-color: #125A50; }
+.primary-button:active { background-color: #0E4C44; }
+.secondary-button { height: 44px; border-width: 1px; border-color: #DDE5DF; border-radius: 8px; color: #182E32; font-size: 13px; }
+.secondary-button:hover { background-color: #E7F0EC; border-color: #176B60; }
+.home-start { margin-top: 24px; }
+.home-independent { margin-top: 10px; }
+.home-footnote { font-size: 10px; color: #637774; margin-top: 18px; -unity-text-align: middle-center; }
+.patient-label { position: absolute; right: 56px; bottom: 40px; align-items: flex-end; }
+.patient-caption { color: #637774; font-size: 12px; margin-top: 8px; }
+.stage-bar { position: absolute; left: 40px; right: 40px; top: 0; padding: 18px 22px; background-color: #F7F8F3; border-radius: 12px; border-width: 1px; border-color: #DDE5DF; }
+.stage-top { flex-direction: row; justify-content: space-between; align-items: center; }
+.stage-info { flex-direction: row; align-items: center; }
+.stage-number { font-size: 13px; color: #176B60; -unity-font-style: bold; margin-right: 18px; }
+.stage-name { font-size: 17px; -unity-font-style: bold; }
+.mode-badge { font-size: 11px; color: #637774; padding: 6px 10px; background-color: #E7F0EC; border-radius: 8px; }
+.stage-segments { flex-direction: row; margin-top: 14px; height: 4px; }
+.stage-segment { flex-grow: 1; height: 4px; background-color: #DDE5DF; margin-right: 4px; border-radius: 2px; }
+.stage-segment.done { background-color: #91B6A9; }
+.stage-segment.current { background-color: #176B60; }
+.instruction-card { position: absolute; left: 40px; top: 112px; width: 280px; padding: 24px; border-radius: 12px; background-color: #F7F8F3; border-width: 1px; border-color: #DDE5DF; }
+.instruction { margin-top: 16px; font-size: 18px; -unity-font-style: bold; }
+.action-progress { height: 4px; margin-top: 24px; border-radius: 2px; background-color: #DDE5DF; overflow: hidden; }
+.action-progress-fill { height: 4px; background-color: #176B60; }
+.action-count { font-size: 11px; margin-top: 10px; color: #637774; }
+.status-message { margin-top: 20px; padding-top: 16px; border-top-width: 1px; border-top-color: #DDE5DF; font-size: 13px; color: #176B60; }
+.interaction-hint { font-size: 10px; margin-top: 24px; color: #637774; }
+.view-controls { position: absolute; right: 40px; top: 112px; padding: 12px; border-radius: 12px; background-color: #F7F8F3; border-width: 1px; border-color: #DDE5DF; align-items: stretch; }
+.view-button { height: 40px; width: 64px; border-radius: 8px; font-size: 12px; margin-bottom: 4px; }
+.view-button:hover { background-color: #E7F0EC; }
+.view-button.selected { background-color: #176B60; color: #FFFFFF; }
+.anatomy-button { border-top-width: 1px; border-top-color: #DDE5DF; margin-top: 8px; }
+.anatomy-caption { position: absolute; right: 40px; bottom: 220px; width: 300px; align-items: stretch; padding: 14px 18px; border-radius: 12px; background-color: #182E32; }
+.anatomy-label { font-size: 12px; color: #FFFFFF; }
+.anatomy-note { font-size: 11px; color: #ACCCC0; margin-top: 6px; }
+.organ-display-choices { flex-direction: row; margin-top: 10px; }
+.organ-display-button { flex-grow: 1; flex-basis: 0; height: 40px; border-radius: 8px; font-size: 11px; color: #ACCCC0; border-width: 1px; border-color: #637774; }
+.organ-display-button:hover { background-color: #637774; color: #FFFFFF; }
+.organ-display-button.selected { background-color: #E7F0EC; border-color: #E7F0EC; color: #176B60; }
+.bottom-area { position: absolute; left: 40px; right: 40px; bottom: 28px; align-items: center; }
+.instrument-dock { padding: 16px 18px; border-width: 1px; border-color: #DDE5DF; background-color: #F7F8F3; border-radius: 12px; max-width: 900px; }
+.dock-title-row { flex-direction: row; justify-content: space-between; align-items: center; padding: 0 8px; margin-bottom: 12px; }
+.dock-hint { color: #637774; font-size: 10px; margin-left: 32px; }
+.tool-row { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+.tool-button { min-width: 72px; min-height: 72px; margin: 3px; padding: 10px; border-width: 1px; border-color: transparent; border-radius: 8px; align-items: center; justify-content: center; }
+.tool-button:hover { background-color: #EDF2ED; border-color: #C7D9D0; }
+.tool-button.selected { background-color: #E0EDE7; border-color: #176B60; }
+.tool-icon { width: 24px; height: 24px; margin-bottom: 6px; }
+.tool-label { font-size: 11px; -unity-text-align: middle-center; }
+.navigation { flex-direction: row; align-items: center; margin-top: 12px; padding: 4px; border-radius: 12px; background-color: #F7F8F3; }
+.back-button { height: 44px; min-width: 88px; font-size: 12px; border-radius: 8px; }
+.back-button:hover { background-color: #E7F0EC; }
+.next-button { height: 44px; min-width: 180px; font-size: 13px; }
+.navigation-note { color: #637774; font-size: 10px; max-width: 200px; margin-left: 18px; margin-right: 14px; }
+.review-card { position: absolute; left: 40px; top: 40px; bottom: 28px; width: 540px; padding: 36px; border-radius: 12px; background-color: #F7F8F3; border-width: 1px; border-color: #DDE5DF; }
+.review-title { font-size: 36px; -unity-font-style: bold; }
+.review-subtitle { font-size: 16px; color: #637774; margin-top: 18px; }
+.review-count { margin-top: 32px; padding-top: 24px; border-top-width: 1px; border-top-color: #DDE5DF; font-size: 24px; color: #176B60; -unity-font-style: bold; }
+.review-actions { margin-top: 32px; }
+.review-actions .text-button { margin-top: 10px; }
+.compact .header { left: 24px; right: 24px; }
+.compact .home-card { left: 24px; top: 18px; width: 420px; padding: 24px; }
+.compact .hero-title { font-size: 36px; }
+.compact .hero-subtitle { font-size: 16px; margin-top: 14px; }
+.compact .case-block { margin-top: 24px; }
+.compact .stage-bar { left: 24px; right: 24px; }
+.compact .instruction-card { left: 24px; width: 260px; padding: 20px; }
+.compact .view-controls { right: 24px; }
+.compact .anatomy-caption { right: 24px; width: 260px; }
+.compact .bottom-area { left: 24px; right: 24px; bottom: 18px; }
+.compact .tool-button { min-width: 64px; padding: 8px; min-height: 64px; }
+.compact .dock-hint, .compact .navigation-note { display: none; }
+.compact .review-card { left: 24px; width: 460px; top: 16px; padding: 24px; }
+/* Compact result page (N88): at 1280x720 only a row and a half of the stage list showed and the link touched the edge of the card. */
+.compact .review-title { font-size: 30px; }
+.compact .review-subtitle { margin-top: 8px; }
+.compact .review-count { margin-top: 14px; padding-top: 14px; font-size: 20px; }
+.compact .review-actions { margin-top: 16px; }
+.case-review-button { height: 36px; margin-top: 12px; padding-left: 12px; padding-right: 12px; border-radius: 8px; background-color: #E7F0EC; color: #176B60; font-size: 12px; align-self: flex-start; }
+.case-review-button:hover { background-color: #E0EDE7; }
+.case-modal { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgba(24, 46, 50, 0.55); align-items: center; justify-content: center; }
+.case-modal-card { width: 90%; max-width: 1120px; height: 88%; max-height: 840px; padding: 28px 32px; background-color: #F7F8F3; border-radius: 12px; border-width: 1px; border-color: #DDE5DF; }
+.case-modal-heading { flex-direction: row; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+.case-modal-title { font-size: 24px; -unity-font-style: bold; }
+.modal-close { width: 88px; height: 40px; }
+.case-modal-content { flex-direction: row; flex-grow: 1; min-height: 0; }
+.ct-scan { flex-grow: 1; flex-shrink: 1; flex-basis: 0; min-width: 0; }
+.ct-image-frame { flex-grow: 1; min-height: 200px; max-height: 600px; background-color: #101A1C; border-radius: 12px; overflow: hidden; align-items: stretch; justify-content: center; }
+.ct-image { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.ct-availability { color: #ACCCC0; font-size: 13px; padding: 24px; -unity-text-align: middle-center; }
+.ct-scan-header { flex-direction: row; justify-content: space-between; align-items: center; margin-top: 18px; }
+.ct-slice-label { color: #176B60; font-size: 13px; -unity-font-style: bold; }
+.ct-slice-slider { height: 28px; margin-top: 6px; margin-left: 0; margin-right: 0; }
+.ct-slice-slider .unity-base-slider__tracker { background-color: #C7D9D0; height: 4px; border-radius: 2px; }
+.ct-slice-slider .unity-base-slider__dragger { background-color: #176B60; border-color: #176B60; width: 16px; height: 16px; border-radius: 8px; }
+.ct-scan-controls { flex-direction: row; align-items: center; margin-top: 8px; }
+.ct-playback { min-width: 128px; height: 40px; font-size: 13px; }
+.ct-control-note { margin-left: 16px; color: #637774; font-size: 11px; flex-shrink: 1; }
+.ct-window-controls { flex-direction: row; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+.ct-window-label { color: #637774; font-size: 10px; margin-right: 10px; }
+.ct-window-button { background-color: #E7F0EC; color: #176B60; border-radius: 8px; padding: 8px 12px; font-size: 11px; margin-right: 6px; }
+.ct-window-button:hover { background-color: #E0EDE7; }
+.ct-window-note { color: #637774; font-size: 10px; margin-left: 4px; }
+.case-details { width: 380px; flex-shrink: 0; margin-left: 28px; padding: 8px 4px 8px 0; }
+.case-detail-title { font-size: 28px; -unity-font-style: bold; margin-top: 16px; }
+.case-detail-body { font-size: 14px; color: #637774; margin-top: 10px; }
+.case-detail-section { margin-top: 24px; padding-top: 24px; border-top-width: 1px; border-top-color: #DDE5DF; }
+.case-detail-label { font-size: 14px; -unity-font-style: bold; }
+.case-detail-provenance { margin-top: 24px; padding: 18px; border-radius: 12px; background-color: #E7F0EC; }
+.case-detail-provenance .case-detail-label { color: #176B60; }
+.case-detail-provenance .case-detail-body { font-size: 12px; }
+.case-detail-footnote { font-size: 11px; color: #637774; margin-top: 20px; }
+.compact .case-modal-card { width: 94%; padding: 24px; }
+.compact .case-details { width: 300px; margin-left: 20px; }
+.compact .case-detail-title { font-size: 24px; }
+.compact .ct-control-note { display: none; }
+.compact .ct-window-note { display: none; }
+.home-resume { margin-top: 4px; }
+.semantic-checklist { margin-top: 18px; }
+.checklist-row { padding: 12px 0; border-top-width: 1px; border-top-color: #DDE5DF; }
+.checklist-label { font-size: 12px; -unity-font-style: bold; }
+.checklist-actions { flex-direction: row; justify-content: flex-end; margin-top: 10px; }
+.checklist-row.one-line { flex-direction: row; align-items: center; padding: 8px 0; }
+.checklist-row.one-line .checklist-label { flex-grow: 1; flex-shrink: 1; flex-basis: 0; }
+.checklist-row.one-line .checklist-actions { flex-shrink: 0; margin-top: 0; margin-left: 8px; }
+.checklist-inspect { padding: 8px; font-size: 10px; color: #176B60; border-radius: 8px; margin-right: 6px; }
+.checklist-inspect:hover { background-color: #E7F0EC; }
+.checklist-confirm { padding: 8px 12px; font-size: 11px; color: #176B60; background-color: #E7F0EC; border-radius: 8px; }
+.checklist-confirm:hover { background-color: #E0EDE7; }
+.checklist-confirm.confirmed { background-color: transparent; color: #637774; opacity: 1; }
+.checklist-row.confirmed .checklist-label { color: #637774; }
+.stage-review { height: 220px; min-height: 112px; flex-shrink: 1; flex-grow: 1; margin-top: 20px; border-top-width: 1px; border-top-color: #DDE5DF; }
+.stage-review-fade { position: absolute; left: 0; right: 14px; bottom: 0; height: 40px; color: #F7F8F3; }
+.stage-review-row { flex-direction: row; justify-content: space-between; align-items: center; padding: 10px 4px; border-bottom-width: 1px; border-bottom-color: #DDE5DF; }
+.stage-review-name { font-size: 12px; margin-right: 12px; flex-shrink: 0; }
+.stage-review-result { font-size: 11px; color: #176B60; flex-shrink: 1; -unity-text-align: middle-right; }
+.stage-review-detail { font-size: 12px; color: #176B60; white-space: normal; padding: 2px 4px 8px 16px; border-bottom-width: 1px; border-bottom-color: #DDE5DF; }
+
+.header { background-color: #F7F8F3; border-radius: 12px; padding-left: 18px; padding-right: 18px; }
+.patient-label { background-color: #F7F8F3; border-radius: 12px; padding: 6px 18px 14px 18px; }
+.procedure-detail { font-size: 13px; color: #176B60; margin-top: 12px; }
+.interaction-progress-label { font-size: 11px; color: #176B60; margin-top: 8px; }
+.guides-button { border-top-width: 1px; border-top-color: #DDE5DF; margin-top: 8px; }
+.drape-preparation { margin-top: 18px; }
+.drape-tray-hint { color: #637774; font-size: 11px; margin-top: 8px; }
+.drape-cards { flex-direction: row; flex-wrap: wrap; margin-top: 10px; }
+.drape-card { width: 68px; min-height: 88px; margin: 3px; padding: 7px 4px; align-items: center; border-width: 1px; border-color: #DDE5DF; border-radius: 8px; background-color: #EDF2ED; }
+.drape-card.next-drape { border-color: #176B60; background-color: #E0EDE7; }
+.drape-card.next-drape:hover { background-color: #C7D9D0; }
+.drape-card.placed { opacity: 0.7; }
+.drape-swatch { width: 36px; height: 24px; border-radius: 4px; background-color: #427F75; overflow: hidden; margin-bottom: 6px; }
+.drape-fold { position: absolute; height: 1px; left: 3px; right: 3px; background-color: #91B6A9; }
+.drape-fold-first { top: 8px; }
+.drape-fold-second { top: 16px; }
+.drape-card-name { font-size: 10px; -unity-text-align: middle-center; }
+.drape-card-state { font-size: 9px; color: #637774; margin-top: 4px; -unity-text-align: middle-center; }
+.drape-quick { margin-top: 8px; padding: 8px 4px; color: #176B60; font-size: 10px; border-radius: 8px; }
+.drape-quick:hover { background-color: #E7F0EC; }
+.compact .drape-card { width: 64px; margin: 2px; }
+
+.step-guide-label { position: absolute; }
+.unity-foldout__toggle { color: #176B60; background-color: #F7F8F3; -unity-font-style: bold; }
+.unity-foldout__content { margin-left: 0; }
+
+.unity-foldout__text { white-space: normal; flex-shrink: 1; }
+
+/* Hologram console: translucent dark panels gathered to one side of the operative view, larger high-contrast text. */
+.header { background-color: rgba(8, 24, 28, 0.55); border-width: 1px; border-color: rgba(120, 220, 200, 0.35); }
+.header .brand-title, .header .brand-subtitle, .header .text-button { color: #DDF3EC; }
+/* Readability pass 2026-11-04 (3024 px window via app_zoom): the header's secondary text was 10-12 px and the dark glass over the light drape made it read grey-on-grey. */
+.header .brand-title { font-size: 14px; }
+.header .brand-subtitle { font-size: 13px; color: #CFE8E0; }
+.header .text-button { font-size: 14px; color: #5FE0C8; }
+.header { background-color: rgba(8, 24, 28, 0.68); }
+.header .text-button:hover { background-color: rgba(95, 224, 200, 0.15); }
+.brand-text { border-left-color: rgba(120, 220, 200, 0.35); }
+.stage-bar { left: 40px; right: 420px; background-color: rgba(8, 24, 28, 0.62); border-width: 1px; border-color: rgba(120, 220, 200, 0.35); }
+.stage-name { font-size: 20px; color: #F2FBF8; }
+.stage-number { font-size: 15px; color: #5FE0C8; }
+.mode-badge { font-size: 13px; color: #DDF3EC; background-color: rgba(95, 224, 200, 0.18); }
+.stage-segment { background-color: rgba(221, 229, 223, 0.25); }
+.stage-segment.done { background-color: #91B6A9; }
+.stage-segment.current { background-color: #5FE0C8; }
+/* The room behind is light since N240; the segments keep a dark strip of their own, the glass of the bar stays as light as before. */
+.stage-segments { height: 10px; margin-top: 11px; margin-bottom: -3px; padding: 3px; border-radius: 5px; background-color: rgba(8, 24, 28, 0.78); }
+.workspace Label { color: #EAF6F2; }
+.workspace Button { color: #EAF6F2; }
+.console { position: absolute; right: 40px; top: 112px; bottom: 28px; width: 360px; flex-direction: column; transition-property: opacity; transition-duration: 0.25s; }
+.console-handle { flex-direction: row; align-items: center; padding: 4px 8px; margin-bottom: 8px; border-radius: 12px; background-color: rgba(8, 24, 28, 0.62); border-width: 1px; border-color: rgba(120, 220, 200, 0.35); }
+.console-brief { display: none; font-size: 14px; color: #F2FBF8; flex-shrink: 1; margin-left: 8px; }
+.fold-button { font-size: 13px; color: #5FE0C8; padding: 8px 10px; flex-shrink: 0; }
+.instruction-card { position: relative; left: auto; top: auto; width: auto; flex-grow: 0; flex-shrink: 1; min-height: 0; max-height: 48%; padding: 18px 20px; margin-bottom: 8px; background-color: rgba(8, 24, 28, 0.62); border-width: 1px; border-color: rgba(120, 220, 200, 0.35); }
+.instruction { font-size: 22px; color: #F2FBF8; }
+.procedure-detail { font-size: 16px; color: #5FE0C8; }
+.status-message { font-size: 16px; color: #FFE28A; border-top-color: rgba(120, 220, 200, 0.3); }
+.action-count, .interaction-progress-label { font-size: 14px; color: #CFE8E0; }
+.interaction-hint { font-size: 13px; color: #CFE8E0; }
+.muted-small { font-size: 13px; color: #CFE8E0; }
+.body-copy { font-size: 15px; color: #CFE8E0; }
+.dock-hint, .navigation-note, .drape-tray-hint, .anatomy-note { color: #CFE8E0; }
+.eyebrow { color: #9FD8CA; }
+.accent-text { color: #5FE0C8; }
+.action-progress { background-color: rgba(221, 229, 223, 0.25); }
+.action-progress-fill { background-color: #5FE0C8; }
+.checklist-row, .case-block, .status-message, .stage-review { border-top-color: rgba(120, 220, 200, 0.3); }
+.checklist-label { font-size: 14px; }
+.checklist-confirm, .checklist-inspect, .drape-quick { color: #5FE0C8; background-color: rgba(95, 224, 200, 0.14); font-size: 13px; }
+.view-controls { position: relative; right: auto; top: auto; padding: 4px; margin-bottom: 8px; background-color: rgba(8, 24, 28, 0.62); border-width: 1px; border-color: rgba(120, 220, 200, 0.35); border-radius: 12px; }
+.view-controls .unity-foldout__content { flex-direction: row; flex-wrap: wrap; align-items: center; }
+.view-button { font-size: 14px; height: 46px; width: 76px; margin: 3px; color: #F2FBF8; background-color: rgba(255, 255, 255, 0.06); }
+.view-button:hover { background-color: rgba(95, 224, 200, 0.15); }
+.view-button.selected { background-color: #5FE0C8; color: #0B2A2C; }
+.anatomy-button, .guides-button { border-top-width: 0; margin-top: 3px; }
+.view-controls .muted-small { display: none; }
+.anatomy-caption { position: relative; right: auto; bottom: auto; width: auto; margin-bottom: 8px; background-color: rgba(8, 24, 28, 0.72); border-width: 1px; border-color: rgba(120, 220, 200, 0.35); }
+.bottom-area { position: relative; left: auto; right: auto; bottom: auto; align-items: stretch; }
+.instrument-dock { padding: 10px 12px; background-color: rgba(8, 24, 28, 0.62); border-color: rgba(120, 220, 200, 0.35); }
+.dock-title-row { display: none; }
+.tool-button { min-width: 74px; min-height: 74px; margin: 3px; background-color: rgba(255, 255, 255, 0.05); border-color: transparent; }
+.tool-button:hover { background-color: rgba(95, 224, 200, 0.15); border-color: rgba(95, 224, 200, 0.5); }
+.tool-button.selected { background-color: rgba(95, 224, 200, 0.22); border-color: #5FE0C8; }
+.tool-label { font-size: 13px; color: #F2FBF8; }
+.navigation { background-color: rgba(8, 24, 28, 0.62); border-width: 1px; border-color: rgba(120, 220, 200, 0.35); }
+.navigation-note { display: none; }
+/* Step card height (#293, Windows UISWEEP-413 2026-12-22): the 48% cap cut the last guide line at p1 and p9 while the console still
+   had room below. The card now takes the height its text needs; when the console runs out of room it shrinks (flex-shrink 1 above)
+   and shows its scroller (ScrollerVisibility.Auto in SurgeryUI.cs) instead of ending mid-line. */
+.console > .instruction-card { max-height: none; }
+/* Console rows (#293, Windows GUIDE293-434 2026-12-22): without a cap the step card took all free height and the other rows shrank with
+   it (handle a thin strip, view menu cut in half, navigation over the view menu; dock down to one tool row). Only the step card gives up
+   height now and scrolls; the handle, view menu, organ display panel, bottom area, tool dock and navigation keep their content height. */
+.console > .console-handle, .console > .view-controls, .console > .anatomy-caption, .console .navigation { flex-shrink: 0; }
+/* Option 가 (#293, user 2026-12-23): the bottom area and tool dock give up height too, and the tool rows scroll (.tool-scroll in
+   SurgeryUI.cs). FitConsoleRows sets the floors: the open step guide keeps 3 lines (2, then 1, on a short console) and the open dock
+   keeps its title and one tool row. The dock title row never shrinks. */
+.console .instrument-dock .unity-foldout__toggle { flex-shrink: 0; }
+.back-button { font-size: 14px; }
+.back-button:hover { background-color: rgba(95, 224, 200, 0.15); }
+.next-button { font-size: 15px; flex-grow: 1; background-color: #5FE0C8; color: #0B2A2C; }
+.next-button:hover { background-color: #4BC9B2; }
+.next-button:active { background-color: #3DB39E; }
+.workspace .unity-foldout__toggle { color: #5FE0C8; background-color: transparent; font-size: 14px; }
+.workspace .unity-base-field__label { color: #EAF6F2; font-size: 14px; }
+.step-guide-label { font-size: 14px; color: #0B2A2C; background-color: rgba(255, 255, 255, 0.92); }
+/* Operating: the console recedes while a gesture is held outside it; folded keeps only the handle strip. */
+.working .console { opacity: 0.28; }
+.folded .console > .instruction-card, .folded .console > .view-controls, .folded .console > .anatomy-caption, .folded .console > .bottom-area { display: none; }
+.folded .console-brief { display: flex; }
+.compact .console { width: 320px; right: 24px; }
+.compact .stage-bar { right: 360px; }
+.compact .instruction-card { left: auto; width: auto; padding: 16px; }
+.compact .view-controls { right: auto; }
+.compact .anatomy-caption { right: auto; width: auto; }
+.compact .bottom-area { left: auto; right: auto; bottom: auto; }
+/* Wound visibility (user 2026-11-21, Windows HILUM-CAPTURE-153/154: the step card and right menu covered the wound edges at 1280x900).
+   Transparency first, camera shift only if text contrast falls short: the operative cards keep their outline but show more of the
+   field through a lighter glass, text carries a dark outline for contrast, and while a gesture is held the step card recedes like
+   the console. */
+.stage-bar, .instruction-card, .view-controls, .navigation, .console-handle, .instrument-dock { background-color: rgba(8, 24, 28, 0.36); }
+.stage-bar Label, .console Label, .console Button { -unity-text-outline-width: 1px; -unity-text-outline-color: rgba(4, 14, 16, 0.9); }
+/* Text rows over bright tissue (wound edge, peritoneum) keep a darker strip behind the words; the card body between rows stays glass. */
+.console .unity-foldout__toggle, .back-button { background-color: rgba(8, 24, 28, 0.5); border-radius: 8px; }
+.stage-bar { transition-property: opacity; transition-duration: 0.25s; }
+.working .stage-bar { opacity: 0.28; }
+
+/* Light-filled controls keep plain dark text: the outline only serves text drawn over the glass. */
+.console .next-button, .stage-bar .mode-badge, .console .view-button.selected, .console .checklist-confirm, .console .checklist-inspect, .step-guide-label { -unity-text-outline-width: 0; }
+/* Contrast pass (Windows HILUM-CAPTURE-180 per-glyph WCAG, 1280x900, stages 6-10; body >= 4.5, large >= 3.0). The glass stays for the
+   card bodies over the wound; only the rows and controls whose glyphs failed get a firmer backing or darker text. */
+.console-handle { background-color: rgba(8, 24, 28, 0.74); }
+.fold-button { color: #DDF3EC; }
+.stage-bar { background-color: rgba(8, 24, 28, 0.5); }
+.stage-number { color: #F2FBF8; }
+.stage-bar .mode-badge { color: #F2FBF8; background-color: rgba(8, 24, 28, 0.72); }
+.console .unity-foldout__toggle, .back-button { background-color: rgba(8, 24, 28, 0.72); }
+.back-button { color: #F2FBF8; }
+/* The next button sat disabled (Button:disabled opacity 0.4) as pale text on teal; it keeps dark text on a solid teal and shows
+   unavailability by a darker fill instead of fading the label. */
+.console .next-button:disabled { opacity: 1; background-color: #2F7F72; color: #F2FBF8; }
+/* The header keeps plain text (an outline muddied its small teal links) and gets a firmer backing instead (HILUM-CAPTURE-180 item 6).
+   Nearly solid since the room is furnished: the numbers of its monitor stand behind the header on the start page and in the overview. */
+.header { background-color: rgba(8, 24, 28, 0.98); }
+.console .fold-button { -unity-text-outline-width: 0; }
+/* Drag-guide marker labels ("비장문 잡기" / "당겨서 놓기", under the root .app, not .workspace): thin 14 px regular glyphs measured
+   3.48/2.53 (HILUM-CAPTURE-213 item 4) although dark on a light pill; bold, larger glyphs on a near-opaque pill. */
+.app .step-guide-label { color: #0B2A2C; background-color: rgba(255, 255, 255, 0.96); font-size: 15px; -unity-font-style: bold; -unity-text-outline-width: 0; }
+/* HILUM-CAPTURE-213: ".workspace Button" (#EAF6F2) outranked ".next-button" and ".back-button", so the active next button drew pale
+   text on light teal (1.46) and the back button grey on its strip. Restate them at the workspace's specificity; keep the menu rows bold
+   for VR readability. */
+.workspace .next-button { color: #0B2A2C; }
+.workspace .back-button { color: #F2FBF8; }
+.console .unity-foldout__toggle, .console .unity-foldout__toggle *, .console .unity-foldout__text { -unity-font-style: bold; }
+/* s7 단계 안내 row kept one glyph at 3.80 over the wound rim (HILUM-CAPTURE-213); a firmer strip behind the row titles. */
+.console .unity-foldout__toggle { background-color: rgba(8, 24, 28, 0.82); }
+/* HILUM-CAPTURE-214 follow-ups. The back button drew faint grey because Button:disabled fades it to 0.4 at preview stages; it keeps a
+   light label instead. The menu titles and back label lose the dark text outline, which thinned their light strokes to about 1 px
+   (208 drew 2 px), now that solid strips sit behind them. The drag-guide labels go pure black on an opaque pill, a size up. */
+.console .back-button:disabled { opacity: 1; color: #CFE8E0; }
+.console .unity-foldout__toggle *, .console .back-button, .console .fold-button { -unity-text-outline-width: 0; }
+.console .unity-foldout__toggle { background-color: rgba(8, 24, 28, 0.9); }
+.app .step-guide-label { color: #000000; background-color: rgb(255, 255, 255); font-size: 16px; }
+/* SCREEN-CHECK-224: the completion card stays light, but it inherited the light-on-dark glass colours (eyebrow 1.5:1, body copy 1.2:1) and
+   12 px teal rows measured 2.8:1 once anti-aliased. Text inside the card is now dark ink at 14 px or more (theory 7.6-14:1 on #F7F8F3). */
+.review-card .body-copy { color: #2E3D3B; }
+.review-card .review-subtitle { color: #2E3D3B; }
+.review-card .stage-review-name { font-size: 14px; color: #0B2A2C; }
+.review-card .exam-summary { font-size: 17px; color: #16302C; -unity-text-align: upper-left; white-space: normal; margin-bottom: 18px; }
+.review-card .stage-review-result { font-size: 14px; color: #0B4A42; -unity-font-style: bold; }
+.review-card .stage-review-detail { font-size: 14px; color: #0B2A2C; -unity-font-style: bold; }
+/* SCREEN-CHECK-227: thin 14 px Hangul strokes anti-alias toward the card colour, so the result and detail rows are bold. */
+/* SCREEN-CHECK-227 follow-up: the review link measured 3.46:1 as 12 px button text; its child label uses the result-row ink, size and weight. */
+.review-card .review-link-text { font-size: 14px; color: #0B4A42; -unity-font-style: bold; -unity-text-align: middle-center; }
+
+/* Live judgement gauge beside the cursor while a hilar drag is held (user 2026-11-28 "D"). */
+.live-gauge { position: absolute; padding: 4px 6px; background-color: rgba(255, 255, 255, 0.94); border-radius: 8px; }
+.live-gauge-label { font-size: 14px; color: #0B2A2C; -unity-font-style: bold; -unity-text-outline-width: 0; }
+.live-gauge.out-of-band .live-gauge-label { color: #7A3A00; }
+.live-gauge-bar { width: 140px; height: 10px; margin-top: 3px; }
+.patient-choice { margin-top: 14px; margin-bottom: 4px; }
+.patient-choice-row { flex-direction: row; margin-top: 6px; }
+.patient-choice-button { flex-grow: 1; flex-basis: 0; height: 36px; margin: 0 3px; border-radius: 8px; font-size: 12px; color: #176B60; background-color: #FFFFFF; border-width: 1px; border-color: #B9CEC6; }
+.patient-choice-button:hover { border-color: #176B60; }
+.patient-choice-button.selected { background-color: #176B60; border-color: #176B60; color: #FFFFFF; }
+/* TEXT293-491 (#293 PR A, 2026-12-24): text that measured below 4.5:1 against what lies behind it. Ratios are WCAG 2.x relative-luminance
+   contrast of the stated ink on the stated backing, display-only, no clinical value. The home card is light (#F7F8F3, provenance box
+   #E7F0EC) but its body, provenance and patient-choice heading inherited the light glass inks (#CFE8E0, #9FD8CA: about 1.2-1.6:1); they
+   take the review card's dark inks (#2E3D3B about 10:1, #176B60 about 6:1). The "dcl" mark kept the root dark ink (#182E32) on the dark
+   header; it takes the header's light ink (#DDF3EC). The foldout arrows kept the theme's dark tint on the 0.9 dark strip; they take the
+   row-title teal (#5FE0C8, 8.5:1 on that strip even over white). */
+.home-card .body-copy, .home-card .muted-small { color: #2E3D3B; }
+.fault-recovery .case-modal-card { height: auto; }
+.fault-recovery .body-copy { color: #2E3D3B; }
+.fault-recovery .primary-button { margin-top: 24px; }
+.fault-recovery .secondary-button { margin-top: 12px; }
+.home-card .eyebrow { color: #176B60; }
+.header .brand-mark { color: #DDF3EC; }
+.workspace .unity-foldout__checkmark { -unity-background-image-tint-color: #5FE0C8; }
+/* #293 PR B (Windows TEXT293-491/TEXT293A-502, Mac order 2026-12-24): the cards keep the user's see-through glass (2026-11-21 above, 0.36
+   body, step bar 0.5) so the wound edge still shows through them; only the words get a dark strip, the header's 0.82, the way the menu
+   rows above already do: the step bar title (it sat on the pink wound edge at p6-p8) and the text rows of the guide and console (fur, white
+   table, hemostat rings behind them, N2/N10). Light ink #F2FBF8 on 0.82 dark over white is about 10:1, the faintest console ink #5FE0C8
+   about 6.5:1 (WCAG 2.x, display only, no clinical or physical value). */
+.stage-bar .stage-number, .stage-bar .stage-name,
+.console .instruction, .console .procedure-detail, .console .body-copy, .console .muted-small, .console .checklist-label, .console .status-message,
+.console .action-count, .console .interaction-progress-label, .console .interaction-hint, .console .drape-tray-hint, .console .console-brief
+{ background-color: rgba(8, 24, 28, 0.82); border-radius: 6px; padding-left: 6px; padding-right: 6px; }
+/* Compact text floor (#293 PR B): compact keeps the panel scale at 0.85 or more (SurgeryUI.cs FitPanelScale), and text below 13 units is raised to
+   13 there, so the smallest text draws at about 11 px (13 x 0.85). */
+.compact .home-footnote, .compact .patient-caption, .compact .eyebrow, .compact .muted-small, .compact .patient-choice-button,
+.compact .anatomy-note, .compact .organ-display-button, .compact .ct-control-note, .compact .ct-window-label, .compact .ct-window-button,
+.compact .ct-window-note, .compact .case-detail-footnote, .compact .case-detail-provenance .case-detail-body, .compact .drape-tray-hint,
+.compact .drape-card-name, .compact .drape-card-state, .compact .drape-quick, .compact .checklist-inspect, .compact .checklist-confirm,
+.compact .tool-label, .compact .interaction-hint, .compact .secondary-button { font-size: 13px; }
+/* TEXT369-503/504 (operator and Mac 2026-12-24): the step-guide pills carry the mode-badge class, so the compact floor above took them from
+   16 to 13 at 1280x900 (compact since PR B); .mode-badge left the floor list (the stage-bar badge is 13 already). At 1024x768 the CT case
+   window covered the header and the 다음 button; while compact the window and its dim layer stay between the header (top 28 + height 60)
+   and the console navigation row (bottom 28 + 44 button + 4+4 padding + 2 border), with 8 units clear of each. Display only. */
+.compact .case-modal { top: 96px; bottom: 90px; }
+/* Faint small text (Mac real-window check 2026-12-24, Windows TEXT369-506/507). (1) Rows that already lie on the dark word strip drop the
+   1 px dark text outline (.console Label above): at 13 units it ate the thin strokes of "1 / 9 · 우측 쿼터 드레이프", "준비 확인 기록 …" and
+   the drape hints. (2) The contamination report (text-button in the preparation checklist; the fold button keeps its look) had no strip and kept the light theme's dark teal #176B60 (1.65:1 on the
+   strip over white): it takes the strip and the row-title teal #5FE0C8 (6.5:1 over white, 11.6:1 over black). (3) Disabled 직접 확인
+   buttons faded to opacity 0.4 (Button:disabled) and almost vanished on the light table at 1024 p1: like the back button they stay opaque,
+   in a quieter grey-teal #9FB7B0 on the strip (4.9:1 over white, 8.8:1 over black), apart from the active teal-on-glass button.
+   (4) The strip's 6-unit side padding narrowed the guide paragraph, which at 1280 p9 wrapped two lines longer than in 368 and pushed the
+   직접 확인 rows below the card: the card's side padding gives up those 6 units (20 to 14, compact 16 to 10), so the paragraph and the
+   strip rows keep their 368 text width and the strip still has its padding. (A negative margin on the guide text box overflowed the card,
+   which then showed a horizontal scroller, FAINT377-516.) Display only (WCAG 2.x contrast, sRGB), no clinical or physical value. */
+.stage-bar .stage-number, .stage-bar .stage-name,
+.console .instruction, .console .procedure-detail, .console .body-copy, .console .muted-small, .console .checklist-label, .console .status-message,
+.console .action-count, .console .interaction-progress-label, .console .interaction-hint, .console .drape-tray-hint, .console .console-brief,
+.console .semantic-checklist .text-button, .console .semantic-checklist .secondary-button
+{ -unity-text-outline-width: 0; }
+.console .semantic-checklist .text-button, .console .semantic-checklist .secondary-button { color: #5FE0C8; background-color: rgba(8, 24, 28, 0.82); border-radius: 6px; }
+.console .semantic-checklist .secondary-button { border-color: rgba(95, 224, 200, 0.45); font-size: 14px; }
+/* N597: the active button had pale words on see-through teal, hard to read before the green drape: the same strip as the rest, teal words, an edge. */
+.console .checklist-confirm { color: #5FE0C8; background-color: rgba(8, 24, 28, 0.82); border-width: 1px; border-color: rgba(95, 224, 200, 0.45); }
+.console .checklist-confirm:hover { background-color: rgba(23, 70, 66, 0.9); }
+.console .checklist-confirm.confirmed { color: #9FB7B0; border-color: rgba(95, 224, 200, 0); }
+.console .checklist-confirm:disabled { opacity: 1; color: #9FB7B0; background-color: rgba(8, 24, 28, 0.82); }
+.console > .instruction-card { padding-left: 14px; padding-right: 14px; }
+.compact .console > .instruction-card { padding-left: 10px; padding-right: 10px; }
+/* The drape cards give the 6 units back (Mac 2026-12-24, PR 378): their row keeps the base width, so they stay three per row and the names do not
+   wrap further at 1024 (FAINT377-519 showed four per row). */
+.console .drape-cards { margin-left: 6px; margin-right: 6px; }
+/* The names in the tool dock were hollow: the outline of the console text is wider than these small strokes. */
+.console .tool-button { background-color: rgba(8, 24, 28, 0.6); }
+.console .tool-button:hover { background-color: rgba(8, 24, 28, 0.85); }
+.console .tool-button.selected { background-color: rgba(23, 107, 96, 0.9); }
+.console .tool-label { -unity-text-outline-width: 0; }
+.workspace .tool-icon { color: #5FE0C8; }
+/* The tool that starts the next part takes the colour of the "다음 단계" button, whose place it takes (practice only). */
+.console .tool-button.next-tool { background-color: #5FE0C8; border-color: #5FE0C8; }
+.console .tool-button.next-tool .tool-label, .console .tool-button.next-tool .tool-icon { color: #0B2A2C; -unity-font-style: bold; }
+.skip-button { margin-top: 10px; align-self: flex-start; }
+/* Start page and CT window, 2026-12-27 (N53, N54, N57). The CT card is light but its headings took the light glass inks (#9FD8CA, #5FE0C8, about
+   1.6:1); they take the dark inks the home card has (#176B60 about 6:1, #2E3D3B about 10:1), and no text there is under 13 px. Display only. */
+.case-modal-card .eyebrow { color: #176B60; font-size: 13px; }
+.case-modal-card .case-detail-body, .case-modal-card .case-detail-footnote, .case-modal-card .ct-control-note, .case-modal-card .ct-window-label,
+.case-modal-card .ct-window-note { color: #2E3D3B; }
+.case-modal-card .case-detail-footnote, .case-modal-card .case-detail-provenance .case-detail-body, .case-modal-card .ct-control-note,
+.case-modal-card .ct-window-label, .case-modal-card .ct-window-note, .case-modal-card .ct-window-button { font-size: 15px; }
+/* The history is read, not glanced at: as large as the guide card's small text (N334). */
+.case-modal-card .case-detail-section .case-detail-body, .case-modal-card .case-detail-section .case-detail-label { font-size: 18px; }
+.compact .case-modal-card .case-detail-section .case-detail-body, .compact .case-modal-card .case-detail-section .case-detail-label { font-size: 16px; }
+.case-modal-card .case-review-button { font-size: 15px; }
+/* The tinted box looked like a button, and the last two buttons touched. */
+.home-card .provenance { margin-top: 14px; padding: 0; background-color: rgba(0, 0, 0, 0); }
+.home-card .home-ultrasound { margin-top: 10px; }
+.home-card .text-button { font-size: 14px; }
+.home-card .home-footnote { font-size: 13px; color: #2E3D3B; }
+/* Scroll bars: the theme's grey bar with arrow buttons becomes a thin rounded handle; the bar stays 12 px wide so that it is easy to catch. */
+.unity-scroller--vertical { width: 12px; border-width: 0; background-color: rgba(0, 0, 0, 0); }
+.unity-scroller--vertical .unity-scroller__low-button, .unity-scroller--vertical .unity-scroller__high-button { display: none; }
+.unity-scroller--vertical .unity-scroller__slider { width: 12px; margin: 0; }
+.unity-scroller--vertical .unity-base-slider__tracker { background-color: rgba(120, 150, 142, 0.25); border-width: 0; border-radius: 3px; width: 6px; left: 3px; }
+.unity-scroller--vertical .unity-base-slider__dragger { background-color: #6FA79A; border-width: 0; border-radius: 3px; width: 6px; left: 3px; }
+.unity-scroller--vertical .unity-base-slider__dragger:hover { background-color: #8FD0C0; }
+.unity-scroller--vertical .unity-base-slider__dragger-border { display: none; }
+.home-card .secondary-button, .case-modal-card .secondary-button { color: #182E32; font-size: 14px; border-color: #8FA8A0; }
+.patient-label .patient-caption { color: #2E3D3B; font-size: 13px; }
+.home-card .patient-choice-button { font-size: 14px; }
+/* The patient's sides on the CT slice (N58): R at the viewer's left. */
+.ct-side { position: absolute; top: 14px; font-size: 18px; -unity-font-style: bold; color: #DDF3EC; }
+.ct-side-right { left: 18px; }
+.ct-side-left { right: 18px; }
+.ct-side-belly, .ct-side-back { left: 0; right: 0; -unity-text-align: upper-center; font-size: 15px; }
+.ct-side-belly { top: 6px; }
+.ct-side-back { top: auto; bottom: 8px; }
+/* The step title lies over the retractor at p7 and p8 of the golden (N153): bright steel showed through the 0.82 strip between the letters.
+   Only the title and its number get the denser strip; the bar itself stays see-through. Display only. */
+.stage-bar .stage-number, .stage-bar .stage-name { background-color: rgba(8, 24, 28, 0.94); }
+
+/* Patient monitor (user decision 2026-12-27): dark window in the corner beside the stage bar, above the console. Teaching values. */
+.vitals { position: absolute; right: 40px; top: 0; width: 360px; height: 108px; flex-direction: row; padding: 3px 12px 21px 12px; border-radius: 12px; border-width: 1px; border-color: rgba(120, 220, 200, 0.35); background-color: rgba(4, 12, 14, 0.90); }
+.vitals .vitals-line { flex-grow: 1; margin-right: 10px; margin-top: 4px; }
+.vitals .vitals-numbers { width: 158px; justify-content: space-between; }
+.vitals .vitals-row { flex-direction: row; align-items: center; }
+.vitals .vitals-name { width: 34px; font-size: 14px; color: #CFE8E0; padding: 0; margin: 0; }
+.vitals .vitals-rate { font-size: 27px; color: #5FE68C; -unity-font-style: bold; padding: 0; margin: 0; }
+.vitals .vitals-pressure { font-size: 21px; color: #FF9C8C; -unity-font-style: bold; padding: 0; margin: 0; }
+.vitals .vitals-mean { font-size: 16px; color: #FF9C8C; padding: 0; margin: 0 0 0 4px; }
+.vitals .vitals-oxygen { width: 52px; font-size: 18px; color: #7FD4FF; -unity-font-style: bold; padding: 0; margin: 0; }
+.vitals .vitals-breaths { font-size: 18px; color: #F2E27A; -unity-font-style: bold; padding: 0; margin: 0; }
+.vitals .vitals-state { position: absolute; right: 12px; top: 10px; padding: 2px 9px; border-radius: 8px; font-size: 15px; -unity-font-style: bold; color: #0B2A2C; background-color: #5FE0C8; }
+.vitals .vitals-state.caution { background-color: #FFD25E; }
+.vitals .vitals-state.danger { background-color: #FF6A5C; color: #1C0604; }
+.vitals .vitals-note { position: absolute; left: 12px; bottom: 3px; font-size: 13px; color: #CFE8E0; padding: 0; margin: 0; }
+.vitals .vitals-sound { position: absolute; right: 8px; bottom: 2px; font-size: 13px; color: #5FE0C8; padding: 1px 6px; margin: 0; border-width: 0; border-radius: 6px; background-color: rgba(4, 20, 22, 0.92); }
+.vitals .vitals-sound:hover { background-color: rgba(95, 224, 200, 0.18); }
+.compact .vitals { width: 320px; right: 24px; }
+.vitals.vitals-room { left: 0; right: 0; top: 0; bottom: 0; width: 448px; height: 320px; flex-direction: column; padding: 20px 26px; border-radius: 0; border-width: 0; background-color: #02080A; }
+.vitals.vitals-room .vitals-line { margin: 44px 0 2px 0; }
+.vitals.vitals-room .vitals-numbers { width: 396px; height: 170px; }
+.vitals.vitals-room .vitals-name { width: 76px; font-size: 30px; }
+.vitals.vitals-room .vitals-rate { font-size: 70px; }
+.vitals.vitals-room .vitals-oxygen { width: 122px; font-size: 42px; }
+.vitals.vitals-room .vitals-breaths { font-size: 42px; }
+.vitals.vitals-room .vitals-pressure { font-size: 56px; }
+.vitals.vitals-room .vitals-mean { font-size: 38px; margin-left: 10px; }
+.vitals.vitals-room .vitals-state { right: 26px; top: 16px; font-size: 26px; padding: 4px 16px; }
+.home-language { width: 220px; align-self: flex-end; margin-bottom: 8px; }
+.home-language .unity-base-field__input { background-color: #FFFFFF; border-color: #B9CBC4; border-radius: 6px; color: #2E3D3B; }
+/* Languages other than Korean: longer words. Localization.cs puts the class on the root. */
+.translated .next-button { white-space: normal; flex-shrink: 1; min-width: 0; height: auto; min-height: 44px; padding: 6px 10px; }
+.translated .back-button { flex-shrink: 0; }
+.translated .hero-title { font-size: 28px; }
+.translated .home-language { margin-bottom: 0; }
+.translated .vitals-name { white-space: nowrap; }

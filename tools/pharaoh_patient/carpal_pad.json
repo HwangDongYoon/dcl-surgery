@@ -1,0 +1,18 @@
+{
+ "_src": "carpal_pad.py input (N728, 2026-12-29), Pharaoh only: the golden's coat covers this pad. Display only: declared assumptions judged on player pictures, not measured on a dog. Anatomy: the carpal pad on the back of the wrist is bare dark leather like the other pads.",
+ "centre_m": [0.229, 0.2455, 0.4938],
+ "_centre": "Middle of the knob behind the wrist in the tied pose, patient-local metres, for the limb at +x; mirrored for the other. Read off the committed skin: it stands 3.3 mm above its surroundings.",
+ "radius_m": 0.0078,
+ "edge_m": 0.0016,
+ "uneven": 0.12,
+ "_size": "Radius of the bare leather, width of its soft edge, and how much the outline wavers as a share of the radius.",
+ "pad_srgb": [56, 47, 44],
+ "grain": 0.22,
+ "grain_m": 0.0007,
+ "_paint": "Colour near pad_srgb of paw_j1.json; brightness change and size of the grain.",
+ "least": 0.15,
+ "_least": "Coat hair that would lie across the pad ends at its edge; smallest share of its length that stays.",
+ "seed": 728,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/carpal_pad.py"
+}

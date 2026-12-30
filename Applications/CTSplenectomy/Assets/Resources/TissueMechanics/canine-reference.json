@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "libraryVersion": "1.0.0",
+  "scope": "CTSplenectomy research references; not a runtime contact, force or sag model",
+  "sources": [
+    {
+      "id": "CANINE-ORGAN-SWE-TAMURA-2019",
+      "title": "Evaluation of liver and spleen stiffness of healthy dogs by use of two-dimensional shear wave elastography",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30919669/",
+      "doi": "10.2460/ajvr.80.4.378",
+      "sourceSpecies": "dog",
+      "site": "healthy canine liver and spleen, in vivo",
+      "test": "2-D shear-wave elastography; eight healthy adult Beagles; repeated within and between days; abstract reviewed",
+      "rights": "Bibliographic citation and numerical facts only",
+      "limitation": "Apparent Young modulus under specific ultrasound measurement conditions; not an independently measured static tensile or large-deformation modulus, viscosity, tumor property, or this patient measurement"
+    },
+    {
+      "id": "CANINE-SKIN-BISMUTH-2014",
+      "title": "The biomechanical properties of canine skin measured in situ by uniaxial extension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24462381/",
+      "doi": "10.1016/j.jbiomech.2013.12.027",
+      "sourceSpecies": "dog",
+      "site": "41 canine cadaver skin sites, in situ and isolated",
+      "test": "Uniaxial loading-unloading cycles on 11 cadavers; 5 N and 10 N loads; abstract reviewed",
+      "rights": "Bibliographic citation and factual summary only",
+      "limitation": "Nonlinear dissipative tensile behavior; abstract gives no suitable abdomen-specific modulus or viscosity for a solver; cadaver data is not this patient"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "canine-spleen-swe-2019-reference",
+      "sourceSpecies": "dog",
+      "targetSpecies": "dog",
+      "isProxy": true,
+      "sourceId": "CANINE-ORGAN-SWE-TAMURA-2019",
+      "propertyId": "canine.spleen.swe_apparent_young_mean",
+      "model": "reference_only",
+      "maximumStrainId": "",
+      "limitation": "Healthy Beagle cohort reference for a different patient; not a static tissue force model or tumor stiffness"
+    },
+    {
+      "id": "canine-liver-swe-2019-reference",
+      "sourceSpecies": "dog",
+      "targetSpecies": "dog",
+      "isProxy": true,
+      "sourceId": "CANINE-ORGAN-SWE-TAMURA-2019",
+      "propertyId": "canine.liver.swe_apparent_young_mean",
+      "model": "reference_only",
+      "maximumStrainId": "",
+      "limitation": "Healthy Beagle cohort reference for a different patient; not a static tissue force model or tumor stiffness"
+    }
+  ],
+  "parameters": [
+    {
+      "id": "canine.spleen.swe_apparent_young_mean",
+      "value": 14660,
+      "unit": "Pa",
+      "classification": "measured",
+      "sourceId": "CANINE-ORGAN-SWE-TAMURA-2019",
+      "originalValue": 14.66,
+      "originalUnit": "kPa",
+      "conversionFactor": 1000,
+      "uncertainty": "Reported cohort SD 3.79 kPa; n=8 healthy adult Beagles; technique and patient differ",
+      "rationale": "2-D SWE apparent Young modulus; reference only; do not infer static contact or large-strain stiffness",
+      "consumer": "reference_only"
+    },
+    {
+      "id": "canine.spleen.swe_apparent_young_sd",
+      "value": 3790,
+      "unit": "Pa",
+      "classification": "measured",
+      "sourceId": "CANINE-ORGAN-SWE-TAMURA-2019",
+      "originalValue": 3.79,
+      "originalUnit": "kPa",
+      "conversionFactor": 1000,
+      "uncertainty": "Reported cohort standard deviation, not a confidence interval",
+      "rationale": "2-D SWE apparent Young modulus; reference only; do not infer static contact or large-strain stiffness",
+      "consumer": "reference_only"
+    },
+    {
+      "id": "canine.liver.swe_apparent_young_mean",
+      "value": 6930,
+      "unit": "Pa",
+      "classification": "measured",
+      "sourceId": "CANINE-ORGAN-SWE-TAMURA-2019",
+      "originalValue": 6.93,
+      "originalUnit": "kPa",
+      "conversionFactor": 1000,
+      "uncertainty": "Reported cohort SD 0.79 kPa; n=8 healthy adult Beagles; technique and patient differ",
+      "rationale": "2-D SWE apparent Young modulus; reference only; do not infer static contact or large-strain stiffness",
+      "consumer": "reference_only"
+    },
+    {
+      "id": "canine.liver.swe_apparent_young_sd",
+      "value": 790,
+      "unit": "Pa",
+      "classification": "measured",
+      "sourceId": "CANINE-ORGAN-SWE-TAMURA-2019",
+      "originalValue": 0.79,
+      "originalUnit": "kPa",
+      "conversionFactor": 1000,
+      "uncertainty": "Reported cohort standard deviation, not a confidence interval",
+      "rationale": "2-D SWE apparent Young modulus; reference only; do not infer static contact or large-strain stiffness",
+      "consumer": "reference_only"
+    }
+  ]
+}

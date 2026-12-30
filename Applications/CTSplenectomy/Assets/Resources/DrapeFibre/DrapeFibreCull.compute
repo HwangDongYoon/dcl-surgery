@@ -1,0 +1,37 @@
+// Marks the points of coat strands V59Fibre.shader never shows (DrapeFibreCull): rooted under the drape (RootOutsideDrape 0), under or
+// close to the cloth (FlattenUnderDrape 0), inside the clipped field, here also
+// 0.01 m lower so breathing cannot bring them back, or on the underside of the body.
+// Only for coats without root motion, whose roots stay put.
+#pragma kernel Classify
+#include "Assets/Surgery/Runtime/DrapeFibreRoot.hlsl"
+float _FieldZ;
+#include "Assets/Surgery/Runtime/CoatField.hlsl"
+ByteAddressBuffer _Vertices;uint _Stride,_RootOffset,_PositionOffset,_VertexCount,_RootCount;
+float4x4 _LocalToWorld,_PatientShift;
+StructuredBuffer<float4> _RootPivot;
+uint _HeightSize;float4 _HeightRect;
+RWStructuredBuffer<uint> _Hidden;
+// The root and four points a quarter map texel around it, so a root on a texel border, where the two shaders could round apart, is kept.
+float RootNearOutside(float3 root)
+{
+    float3 x=float3(0.25/(_HeightSize*_HeightRect.z),0,0),z=float3(0,0,0.25/(_HeightSize*_HeightRect.w));
+    return max(RootOutsideDrape(root),max(max(RootOutsideDrape(root+x),RootOutsideDrape(root-x)),max(RootOutsideDrape(root+z),RootOutsideDrape(root-z))));
+}
+bool Clipped(float3 world)
+{
+    float3 p=world+mul(_PatientShift,float4(world,1)).xyz;
+    return min(PreparedFieldAt(p,_DCLClipEdge.y),PreparedFieldAt(p-float3(0,0.01,0),_DCLClipEdge.y))>1-1.0/255; // less than one display step of cover
+}
+[numthreads(64,1,1)]
+void Classify(uint id:SV_DispatchThreadID)
+{
+    if(id>=_VertexCount)return;
+    uint root=(uint)asfloat(_Vertices.Load(id*_Stride+_RootOffset+4));
+    _Hidden[id]=root<_RootCount&&RootNearOutside(mul(_LocalToWorld,float4(_RootPivot[root].xyz,1)).xyz)<0.5?1:0;
+    if(root<_RootCount&&_RootPivot[root].w<0.5)_Hidden[id]=1; // underside of the body (PatientFibreWoundSync)
+    if(_Hidden[id])return;
+    float3 p=mul(_LocalToWorld,float4(asfloat(_Vertices.Load3(id*_Stride+_PositionOffset)),1)).xyz,flat=p;
+    if(FlattenUnderDrape(flat)==0){_Hidden[id]=1;return;}
+    // A triangle goes only when all its points are hidden. The clipped field is convex once every area is clipped, so nothing between them shows.
+    if(all(_ClipA>=1)&&all(_ClipB.xy>=1)&&Clipped(p))_Hidden[id]=1;
+}

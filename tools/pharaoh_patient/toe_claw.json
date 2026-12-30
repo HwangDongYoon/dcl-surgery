@@ -1,0 +1,12 @@
+{
+ "_src": "toe_claw.py input (N933, 2026-12-30), both patients. Display only: declared assumptions judged on player pictures, not measured on a dog; clinicalValidation=false. Anatomy: each of the four weight-bearing digits ends in a claw that leaves the front of the toe above its pad and curves down to the ground side.",
+ "_frame": "Directions in the frame of each sole: across, toward the toes, out of the sole.",
+ "way": [0.0, 0.95, -0.1], "curve": [0.0, -0.35, 1.0],
+ "length_m": 0.0155, "wide_m": 0.0021, "deep_m": 0.0031, "blunt": 1.2, "rings": 16, "around": 14,
+ "_size": "Length, and half the width and half the depth at the root, metres. The dew claw of the Pharaoh is 0.0082 long.",
+ "middle": 0.5, "depth_m": [-0.024, 0.0], "sunk_m": 0.003, "above_m": -0.001, "near_m": 0.006,
+ "_place": "Share of the pad's half width that is searched for the front of the toe; depth behind the sole, metres; how far the root lies inside; its height against the foremost skin; reach of the skin that carries the claw to the other poses.",
+ "paint_near_m": 0.05, "dark": [0.20, 0.32], "toes_from_m": 0.008, "pale": [0.56, 0.66], "pad_back_m": [-0.005, -0.009], "coat_back_m": -0.022, "horn_srgb": [62, 50, 43], "waver_m": 0.0015, "grain": 0.15,
+ "_paint": "Reach of the paint round the sole, metres; mean linear picture values between which skin counts as pad, and above which it counts as a pale smear; from here toward the toes; depth behind the sole over which a pad ends, and how much that line wavers; from this depth on the coat colour is taken; colour of the claw, dark horn; share of light and dark in the new coat colour.",
+ "version": "1", "consumer": "tools/pharaoh_patient/toe_claw.py"
+}

@@ -1,0 +1,15 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+Builds/
+obj/
+*.csproj
+*.sln
+# Unity regenerates untouched defaults; retain only configured project inputs.
+ProjectSettings/*.asset
+!ProjectSettings/ProjectSettings.asset
+!ProjectSettings/InputManager.asset
+!ProjectSettings/QualitySettings.asset
+!ProjectSettings/GraphicsSettings.asset
+

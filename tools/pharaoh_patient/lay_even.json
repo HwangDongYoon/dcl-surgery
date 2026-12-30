@@ -1,0 +1,14 @@
+{
+ "_src": "lay_even.py input (N694, 2026-12-29). Used for the Pharaoh. Display only: declared assumptions judged on player pictures, not measured on a dog.",
+ "_where": "Hair whose root lies within near_m of an eye, metres. Elsewhere crossing lays are folds and partings and stay.",
+ "near_m": 0.09,
+ "_order": "Length of the mean direction of the neighbours (1 = all alike). The coat round the eyes has 0.99, the tangled brow 0.78 to 0.87. Hair below this is laid anew.",
+ "order_below": 0.94,
+ "neighbours": 16,
+ "rounds": 400,
+ "_uneven": "Spread left in the new direction, as a share of the length, so that the brow is not combed.",
+ "uneven": 0.08,
+ "seed": 694,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/lay_even.py"
+}

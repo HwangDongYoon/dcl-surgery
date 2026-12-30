@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "reviewStatus": "ENGINEERING_TIP_SURFACE_CANDIDATES_NOT_CERTIFIED_PADS",
+  "sourceSha256": "7e550646a303b5cc307ef0dc57f851f1966856bdb8538917fbf4a060ef62a8ef",
+  "sourceWitnessSha256": "99317bbdb599278573c464b0cfac84e776d050c052ab169b32a39c2da2fdd2ad",
+  "fixtureSha256": "4c87eb740fd180e4315ec4018dedf2ea66af9a764a1002f69175e9ae1174c075",
+  "unit": "metre",
+  "coordinateSystem": "Unity_world_metres_XZY_from_native",
+  "sourceFrame": 1,
+  "hands": [
+    {
+      "renderer": "CC0 LEFT operative glove248",
+      "candidates": [
+        {
+          "digit": "thumb",
+          "distalBone": "finger1-3.L",
+          "sourceVertexIndex": 19613,
+          "unityVertexIndex": 18662,
+          "unityVertexAliases": [
+            18662,
+            23578
+          ],
+          "source1UnityWorldPosition": {
+            "x": -0.054625317454338074,
+            "y": 0.149672731757164,
+            "z": -0.07520154118537903
+          },
+          "sourceDistanceToBoneTailMetres": 0.0009950300573462016
+        },
+        {
+          "digit": "index",
+          "distalBone": "finger2-3.L",
+          "sourceVertexIndex": 29,
+          "unityVertexIndex": 5101,
+          "unityVertexAliases": [
+            5101
+          ],
+          "source1UnityWorldPosition": {
+            "x": -0.052121613174676895,
+            "y": 0.13770058751106262,
+            "z": -0.00402473658323288
+          },
+          "sourceDistanceToBoneTailMetres": 0.0007719854288585025
+        }
+      ]
+    },
+    {
+      "renderer": "CC0 RIGHT operative glove248",
+      "candidates": [
+        {
+          "digit": "thumb",
+          "distalBone": "finger1-3.R",
+          "sourceVertexIndex": 19611,
+          "unityVertexIndex": 17974,
+          "unityVertexAliases": [
+            17974,
+            24665
+          ],
+          "source1UnityWorldPosition": {
+            "x": 0.04686699062585831,
+            "y": 0.22284752130508423,
+            "z": -0.1406920850276947
+          },
+          "sourceDistanceToBoneTailMetres": 0.0009950316997558266
+        },
+        {
+          "digit": "index",
+          "distalBone": "finger2-3.R",
+          "sourceVertexIndex": 29,
+          "unityVertexIndex": 4013,
+          "unityVertexAliases": [
+            4013
+          ],
+          "source1UnityWorldPosition": {
+            "x": 0.06128130480647087,
+            "y": 0.1764451563358307,
+            "z": -0.07792148739099503
+          },
+          "sourceDistanceToBoneTailMetres": 0.0007719797499108942
+        }
+      ]
+    }
+  ],
+  "rejectedAnchorWitness": "HandContact-v323-b/source-hand-contact-candidates.json",
+  "limits": "Closest actual distal-bone-influenced source surface vertices to original CC0 bone tails. Existing DCL named anchors belong to old thumb_3/index_3 rig and are not reused. Original topology mapping only; actual Unity pose/candidate geometry and grip closure remain review gates."
+}

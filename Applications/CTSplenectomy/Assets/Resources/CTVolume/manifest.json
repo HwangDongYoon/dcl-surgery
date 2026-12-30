@@ -1,0 +1,86 @@
+{
+  "source": "work/abdomen/source/abdomen_66053.nrrd",
+  "source_sha256": "27ab4711941a4d7e1466583095aeeea44ac766dca117e56b20e6b70965424302",
+  "width": 512,
+  "height": 512,
+  "depth": 174,
+  "chunk_depth": 24,
+  "spacing_mm": [
+    0.36300000000000004,
+    0.36300000000000004,
+    2.0
+  ],
+  "origin": "(92.96869999999997,40.625,-1381.5000000000002)",
+  "directions": "(-0.36300000000000004,0,0) (0,-0.36300000000000004,0) (0,0,2)",
+  "encoding": "signed 16-bit little-endian original intensity; no resampling",
+  "window_centre": 40,
+  "window_width": 400,
+  "window_source": "Existing source helper soft-tissue display preset; visualization assumption, not diagnostic validation",
+  "playback_slices_per_second": 6,
+  "chunks": [
+    {
+      "file": "chunk_000",
+      "path": "chunk_000.bytes",
+      "bytes": 12582912,
+      "start": 0,
+      "count": 24,
+      "sha256": "2f115fa4be3b50abfc624f2af558db67b0aa37e06fb582679225e756c08f3e60"
+    },
+    {
+      "file": "chunk_001",
+      "path": "chunk_001.bytes",
+      "bytes": 12582912,
+      "start": 24,
+      "count": 24,
+      "sha256": "d8f019f61ec97bba5c02d716699e6c24c5b898fcca717ee5e499c474aa3ebabe"
+    },
+    {
+      "file": "chunk_002",
+      "path": "chunk_002.bytes",
+      "bytes": 12582912,
+      "start": 48,
+      "count": 24,
+      "sha256": "c2409eb2280f486ddd9c0a18fb96c95681ce065667d9a6ba22703b6c466db12b"
+    },
+    {
+      "file": "chunk_003",
+      "path": "chunk_003.bytes",
+      "bytes": 12582912,
+      "start": 72,
+      "count": 24,
+      "sha256": "4887affb46b6d6cb8bfc6444efb0607c9ef0730ee963080178101d1f8d3099d2"
+    },
+    {
+      "file": "chunk_004",
+      "path": "chunk_004.bytes",
+      "bytes": 12582912,
+      "start": 96,
+      "count": 24,
+      "sha256": "e958e3ef6d18ed8556ff66494f7cc37b3a08bd684d5b970852c89d44d9358075"
+    },
+    {
+      "file": "chunk_005",
+      "path": "chunk_005.bytes",
+      "bytes": 12582912,
+      "start": 120,
+      "count": 24,
+      "sha256": "83503e2d4e91538e1719a8f5d82466ac97b1c980b294e30f4247310b6bb133b7"
+    },
+    {
+      "file": "chunk_006",
+      "path": "chunk_006.bytes",
+      "bytes": 12582912,
+      "start": 144,
+      "count": 24,
+      "sha256": "83c2ff1db4421264fd26418b48edde0ae76621dbb6d2b15b217e0e3207c109d4"
+    },
+    {
+      "file": "chunk_007",
+      "path": "chunk_007.bytes",
+      "bytes": 3145728,
+      "start": 168,
+      "count": 6,
+      "sha256": "a26f2ad50f770e5c5424b0d8b68e32cdbae7153524b0aec5029734d2066b6e18"
+    }
+  ]
+}

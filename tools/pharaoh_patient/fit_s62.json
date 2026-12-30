@@ -1,0 +1,26 @@
+{
+ "s": 1.345,
+ "ty": -0.01,
+ "pivot": [
+  0.0,
+  -0.04996449275362319,
+  0.0
+ ],
+ "offset": [
+  0.0,
+  -0.079,
+  0.2162
+ ],
+ "sink": 0.0,
+ "column_points": 21618,
+ "column_misses": 0,
+ "margin_all": 0.010000366758484916,
+ "organ_floor_above_table": 0.07187176961021552,
+ "incision_cranial_end_local_z": 0.013000000000000012,
+ "xiphoid_z": 0.013,
+ "wall": 0.01,
+ "sink_max": 0.0,
+ "liver_volume_scale": 2.4331386249999998,
+ "liver_cm3": 642.5919108625,
+ "_src": "fit_ct.py window fit: s from a 22.5 kg dog liver (3% body weight, 1.05 g/cm3) over the CT liver 264 cm3; incision cranial end on the xiphoid; lift so the organs under the window column sit 0.010 m under the ventral skin; organs liver/stomach/bowel/kidneys/candidate50/artery/vein, 4000 samples each"
+}

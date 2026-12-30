@@ -1,0 +1,9 @@
+{
+ "_src": "nose_hair.py input (N665, 2026-12-29). Display only, same values for both patients: a dog's nose leather carries no hair; the values below only say which skin counts as leather.",
+ "_near": "Metres from the tip of the nose within which hair is looked at. Same value as near_m in nose_tidy.json; farther out the Pharaoh's light muzzle is near the leather's colour. Plausible range 0.025 to 0.035.",
+ "near_m": 0.03,
+ "_toward": "Share of the way from the leather's colour to that of the skin under the coat beside it, below which skin counts as leather. Same value as toward_coat in nose_tidy.json. Plausible range 0.2 to 0.5.",
+ "toward_coat": 0.3,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/nose_hair.py"
+}

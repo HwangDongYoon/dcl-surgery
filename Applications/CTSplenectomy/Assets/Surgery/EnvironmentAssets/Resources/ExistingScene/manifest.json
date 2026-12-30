@@ -1,0 +1,2996 @@
+{
+  "source_file": "ct_patient_on_dcl_table_v004.blend",
+  "source_sha256": "68caad4230ffb3ad38c2038183924638922268010072d8ac0fe5effcf6b4e3a1",
+  "source_body_sha256": "04c1fd5ad9daece7cd7e778102a1f2366aa73cd23cbec79387f8a0aa46a80fe0",
+  "source_bone_sha256": "3bd29b229fb4b7fb0a8f77c40d381117da1da9872ef59a608346a2f0cc2a0d35",
+  "source_role": "Own look-dev scene, visual source only; clinical validation pending",
+  "units": "m",
+  "blender_world_to_unity_ct": [
+    [
+      -1.0,
+      0.0,
+      0.0,
+      -4.804815790358796e-05
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -0.029053192530393616
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0674113950729372
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "recovered_rotation": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "recovered_shift": [
+    -0.00027024815790355206,
+    1.141088604927063,
+    -0.0198013074696064
+  ],
+  "cloth_only_translation_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "operative_field_center_unity_m": [
+    -4.804815790358796e-05,
+    -0.029053192530393616,
+    0.0674113950729372
+  ],
+  "cloth_adjustment_reason": "No independent cloth translation: preserve baked cloth-body collision relationship; program field follows original fenestration",
+  "records": [
+    {
+      "name": "CT patient body (66053, solid)",
+      "file": "mesh_000",
+      "category": "skin",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.8500000238418579,
+      "metallic": 0.0,
+      "vertices": 101716,
+      "triangles": 155959,
+      "sha256": "738ba7e31b1c27b628945add439f57aeb36ac8ba441f4399f4fc683a39bf3501"
+    },
+    {
+      "name": "CT patient body (66053, solid)",
+      "file": "mesh_001",
+      "category": "skin",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.44999998807907104,
+      "metallic": 0.0,
+      "vertices": 101716,
+      "triangles": 47489,
+      "sha256": "616c89e00c0b73bb01a364ab40d8b3045c04722a6cc63a7138d4feb5f3f89535"
+    },
+    {
+      "name": "fenestrated drape (DCL style, cloth)",
+      "file": "mesh_002",
+      "category": "drape",
+      "color": [
+        0.03500000014901161,
+        0.2199999988079071,
+        0.2199999988079071,
+        1.0
+      ],
+      "roughness": 0.8100000023841858,
+      "metallic": 0.0,
+      "vertices": 340088,
+      "triangles": 680176,
+      "sha256": "2f57e2b1e0fa42ccd0e5e03829faf4296710c525cc3362d1946e7129eaa445de"
+    },
+    {
+      "name": "forelimb proxy -1",
+      "file": "mesh_003",
+      "category": "proxy",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.8500000238418579,
+      "metallic": 0.0,
+      "vertices": 314,
+      "triangles": 620,
+      "sha256": "f8d0305e4eeb4a7b2e88b3abf2910b87d200057aac3cced5c81b6eb790097ebe"
+    },
+    {
+      "name": "forelimb proxy 1",
+      "file": "mesh_004",
+      "category": "proxy",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.8500000238418579,
+      "metallic": 0.0,
+      "vertices": 314,
+      "triangles": 620,
+      "sha256": "296081f82cf1f8c6b287fa55a530711ace2dc4b2f0adf324ce4d635c52a12c81"
+    },
+    {
+      "name": "head proxy (non-CT, under drape)",
+      "file": "mesh_005",
+      "category": "proxy",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.8500000238418579,
+      "metallic": 0.0,
+      "vertices": 482,
+      "triangles": 960,
+      "sha256": "d93a7104ab7f7f9a3926ce8ec20e5501f4c9ccd9879f46049e1e421994d914ff"
+    },
+    {
+      "name": "hindlimb proxy -1",
+      "file": "mesh_006",
+      "category": "proxy",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.8500000238418579,
+      "metallic": 0.0,
+      "vertices": 314,
+      "triangles": 620,
+      "sha256": "d908a89dbb2b5a6a1f6835af43b71e8b763f8a363a7d05c46e1fc5bc464f7173"
+    },
+    {
+      "name": "hindlimb proxy 1",
+      "file": "mesh_007",
+      "category": "proxy",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.8500000238418579,
+      "metallic": 0.0,
+      "vertices": 314,
+      "triangles": 620,
+      "sha256": "c486800a3f28f3f9a03e6ba0cb87348dc70d3cf7426af920d1c3c6c73edfbc05"
+    },
+    {
+      "name": "Mayo stand base chrome",
+      "file": "mesh_054",
+      "category": "environment",
+      "color": [
+        0.35,
+        0.4,
+        0.42,
+        1.0
+      ],
+      "roughness": 0.35,
+      "metallic": 0.65,
+      "vertices": 4227,
+      "triangles": 5508,
+      "sha256": "80167db5341c00f9e5e79a0871b15828d49c9e6b92febac199e40b21322f4976"
+    },
+    {
+      "name": "Mayo stand feet dark",
+      "file": "mesh_055",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 2824,
+      "triangles": 3464,
+      "sha256": "3f0b9a39cce8c98a24eae622d2d02df3b16626d46bd2144247df01f58d7c86e0"
+    },
+    {
+      "name": "Mayo stand pole (v004)",
+      "file": "mesh_009",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 64,
+      "triangles": 124,
+      "sha256": "dac6cd10ad73f9cf876f17ff4846096d4e4897ec965eccb81d0e8be2f6e2311f"
+    },
+    {
+      "name": "Mayo stand tray (v004)",
+      "file": "mesh_010",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "a0857ac042609f4252cf668c957bc16b46942e96ad6a55b36ca58c21665bf010"
+    },
+    {
+      "name": "Own neutral working tabletop270",
+      "file": "mesh_011",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 96,
+      "triangles": 188,
+      "sha256": "bb45e62a6087ffe8b482d56c47deb8e4f2ab7d5acaa267b187cf157bb3b2c3b6"
+    },
+    {
+      "name": "Own OR326 back trim",
+      "file": "mesh_012",
+      "category": "environment",
+      "color": [
+        0.11999999731779099,
+        0.23999999463558197,
+        0.25,
+        1.0
+      ],
+      "roughness": 0.6499999761581421,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "43ce7050bc2e71c1dd886922cf82d4c64810af98ddc3edc9d92d8a5d2553de65"
+    },
+    {
+      "name": "Own OR326 back wall",
+      "file": "mesh_013",
+      "category": "environment",
+      "color": [
+        0.6200000047683716,
+        0.699999988079071,
+        0.6800000071525574,
+        1.0
+      ],
+      "roughness": 0.800000011920929,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "a6a57b8d0926f238a8e3d2bf452b7d22aef62cc69e417da3d8e31c65c3873c80"
+    },
+    {
+      "name": "Own OR326 cabinet body",
+      "file": "mesh_014",
+      "category": "environment",
+      "color": [
+        0.6499999761581421,
+        0.699999988079071,
+        0.7200000286102295,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0.05000000074505806,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "71ca61ab268359ceee41d3d8ba0f45733a1461a1583478d4d766b45723a27a7a"
+    },
+    {
+      "name": "Own OR326 cabinet front one",
+      "file": "mesh_015",
+      "category": "environment",
+      "color": [
+        0.6200000047683716,
+        0.699999988079071,
+        0.6800000071525574,
+        1.0
+      ],
+      "roughness": 0.800000011920929,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "af60ce109810719ed307ddd693b8662c7db27a9ccc04de61997f0ff021749931"
+    },
+    {
+      "name": "Own OR326 cabinet front two",
+      "file": "mesh_016",
+      "category": "environment",
+      "color": [
+        0.6200000047683716,
+        0.699999988079071,
+        0.6800000071525574,
+        1.0
+      ],
+      "roughness": 0.800000011920929,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "f5ae5bd691db08fca3c04bdeb518db30213263c1a2acadb6a63a17ba361c8a84"
+    },
+    {
+      "name": "Own OR326 cabinet handle one",
+      "file": "mesh_017",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "8df5afc07e0554ff936a2c9b496dd1f69647b5ec95dc897139b668f92071a5a4"
+    },
+    {
+      "name": "Own OR326 cabinet handle two",
+      "file": "mesh_018",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "372d8becac9743e2a6c54e6cfc694e0f2cee3c7b166d36d61c3007d2334ef78f"
+    },
+    {
+      "name": "Own OR326 cabinet top",
+      "file": "mesh_019",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "154986de9c7ab187438e35db89b3c21e2054f747f0489993de1b43d2a1bca2bf"
+    },
+    {
+      "name": "Own OR326 door frame",
+      "file": "mesh_020",
+      "category": "environment",
+      "color": [
+        0.11999999731779099,
+        0.23999999463558197,
+        0.25,
+        1.0
+      ],
+      "roughness": 0.6499999761581421,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "57f2548d6b0e80b0bf08caa7a69d0efe70456e15794b99de179a354771844e60"
+    },
+    {
+      "name": "Own OR326 door handle",
+      "file": "mesh_021",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "2e0142636a5923af6e2a6b1d5d83e9bc628f5103a666c6ba5ebfcb95318095f0"
+    },
+    {
+      "name": "Own OR326 door panel",
+      "file": "mesh_022",
+      "category": "environment",
+      "color": [
+        0.6499999761581421,
+        0.699999988079071,
+        0.7200000286102295,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0.05000000074505806,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "055d0515aa3de365c4635f9d7e9cdd492043b822db6c990c65fe3027e4383fdd"
+    },
+    {
+      "name": "Own OR326 door window",
+      "file": "mesh_023",
+      "category": "environment",
+      "color": [
+        0.12999999523162842,
+        0.27000001072883606,
+        0.3100000023841858,
+        1.0
+      ],
+      "roughness": 0.4000000059604645,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "ece5ac2c1ea757370335035b4e7c8629ded2c5090682da2aaff288247285af03"
+    },
+    {
+      "name": "Own OR326 floor",
+      "file": "mesh_024",
+      "category": "environment",
+      "color": [
+        0.25,
+        0.30000001192092896,
+        0.3100000023841858,
+        1.0
+      ],
+      "roughness": 0.75,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "d1704230235871c56679b1500985b026c9758011168d555c08526e1678334812"
+    },
+    {
+      "name": "Own OR326 left trim",
+      "file": "mesh_025",
+      "category": "environment",
+      "color": [
+        0.11999999731779099,
+        0.23999999463558197,
+        0.25,
+        1.0
+      ],
+      "roughness": 0.6499999761581421,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "daae21733cc7c5e733a8f7baeeaf7bc911ac6893774691f44ed82dd3d9373a04"
+    },
+    {
+      "name": "Own OR326 left wall",
+      "file": "mesh_026",
+      "category": "environment",
+      "color": [
+        0.6200000047683716,
+        0.699999988079071,
+        0.6800000071525574,
+        1.0
+      ],
+      "roughness": 0.800000011920929,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "edd40e70853372217d3c12da53438a0138d7c44cc9a05f62628729631c346d9e"
+    },
+    {
+      "name": "Own OR326 right trim",
+      "file": "mesh_027",
+      "category": "environment",
+      "color": [
+        0.11999999731779099,
+        0.23999999463558197,
+        0.25,
+        1.0
+      ],
+      "roughness": 0.6499999761581421,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "ddf74b74f3a068822cebf0111cc0490adf170c0d61375e6612f1d8d3409f236c"
+    },
+    {
+      "name": "Own OR326 right wall",
+      "file": "mesh_028",
+      "category": "environment",
+      "color": [
+        0.6200000047683716,
+        0.699999988079071,
+        0.6800000071525574,
+        1.0
+      ],
+      "roughness": 0.800000011920929,
+      "metallic": 0.0,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "8b55f390efa96db3b7f9212d0ee3ecf721d909c11c238bc7afab969c0b5c7502"
+    },
+    {
+      "name": "Own OR326 table foot",
+      "file": "mesh_029",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "bc1b474836ca05f655fe732321ba892de158db5b5c7d2bd6e5e130b2beefa04e"
+    },
+    {
+      "name": "Own OR326 table pedestal",
+      "file": "mesh_030",
+      "category": "environment",
+      "color": [
+        0.6499999761581421,
+        0.699999988079071,
+        0.7200000286102295,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0.05000000074505806,
+      "vertices": 8,
+      "triangles": 12,
+      "sha256": "ee80bbe335e279f58d11d3b109a476d737db956ca4710ee9cf7c7c183c857692"
+    },
+    {
+      "name": "Own OR328 table side rail -1",
+      "file": "mesh_031",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 96,
+      "triangles": 188,
+      "sha256": "58119edce8b5cd13e878abf67fcb0963474a420032645c2ff601a406830caffb"
+    },
+    {
+      "name": "Own OR328 table side rail 1",
+      "file": "mesh_032",
+      "category": "environment",
+      "color": [
+        0.3499999940395355,
+        0.4000000059604645,
+        0.41999998688697815,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "metallic": 0.6499999761581421,
+      "vertices": 96,
+      "triangles": 188,
+      "sha256": "e293d6741da0714126f0ce944269a742c3e6bb9072e92b88b32006825d0e1f99"
+    },
+    {
+      "name": "Own OR328 table under housing",
+      "file": "mesh_033",
+      "category": "environment",
+      "color": [
+        0.6499999761581421,
+        0.699999988079071,
+        0.7200000286102295,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0.05000000074505806,
+      "vertices": 96,
+      "triangles": 188,
+      "sha256": "b7cbbb62cb304bce162ce90487a6f53ad03beb2d4cc0865e175c9156aed4dd38"
+    },
+    {
+      "name": "torso continuation (non-CT, under drape)",
+      "file": "mesh_034",
+      "category": "proxy",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.8500000238418579,
+      "metallic": 0.0,
+      "vertices": 1986,
+      "triangles": 3968,
+      "sha256": "be0325e630323b0717690010e6f1c76c87b93ccc4b5a92fdc93503e0ee116f60"
+    },
+    {
+      "name": "Anaesthesia chrome",
+      "file": "mesh_035",
+      "category": "environment",
+      "color": [
+        0.52,
+        0.53,
+        0.55,
+        1.0
+      ],
+      "roughness": 0.12,
+      "metallic": 1,
+      "vertices": 10577,
+      "triangles": 14904,
+      "sha256": "32f5fd4074ff23a38d2add34a9f77c4c45390b3664d0f5eb53067931fc9f0867"
+    },
+    {
+      "name": "Anaesthesia chrome shade",
+      "file": "mesh_036",
+      "category": "environment",
+      "color": [
+        0.11,
+        0.115,
+        0.125,
+        1.0
+      ],
+      "roughness": 0.16,
+      "metallic": 0.9,
+      "vertices": 184,
+      "triangles": 152,
+      "sha256": "dd96808d172ed82662fa0be98c3cb6a648224c70f2c5cb5ac0dfb8538e02dbe0"
+    },
+    {
+      "name": "Anaesthesia metal",
+      "file": "mesh_037",
+      "category": "environment",
+      "color": [
+        0.55,
+        0.57,
+        0.58,
+        1.0
+      ],
+      "roughness": 0.28,
+      "metallic": 0.9,
+      "vertices": 9682,
+      "triangles": 11940,
+      "sha256": "ac9f5990ac1432bc91041d1bd11b2d293dc2c0a99ae8907d6b59b4021d1fee5d"
+    },
+    {
+      "name": "Anaesthesia aluminium",
+      "file": "mesh_038",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.61,
+        0.62,
+        1.0
+      ],
+      "roughness": 0.42,
+      "metallic": 0.6,
+      "vertices": 2908,
+      "triangles": 3064,
+      "sha256": "0e8c67484072d392f3acacc2a2af459cf047c953b71ee13d1729db45cdc9358e"
+    },
+    {
+      "name": "Anaesthesia black",
+      "file": "mesh_039",
+      "category": "environment",
+      "color": [
+        0.016,
+        0.017,
+        0.019,
+        1.0
+      ],
+      "roughness": 0.38,
+      "metallic": 0,
+      "vertices": 10996,
+      "triangles": 14836,
+      "sha256": "6baa48e17ebe5df01163552270e5a0a1c3311890c865a6f509b40e508bad0214"
+    },
+    {
+      "name": "Anaesthesia rubber",
+      "file": "mesh_040",
+      "category": "environment",
+      "color": [
+        0.02,
+        0.02,
+        0.022,
+        1.0
+      ],
+      "roughness": 0.62,
+      "metallic": 0,
+      "vertices": 2619,
+      "triangles": 4820,
+      "sha256": "53f6d023bf8e7058aa21edebff917c0376da13160cf33f9a089df411fbd55c4d"
+    },
+    {
+      "name": "Anaesthesia housing",
+      "file": "mesh_041",
+      "category": "environment",
+      "color": [
+        0.5,
+        0.51,
+        0.5,
+        1.0
+      ],
+      "roughness": 0.42,
+      "metallic": 0,
+      "vertices": 1342,
+      "triangles": 2475,
+      "sha256": "d1b7d8f3c0a2a0cdca21133a64d5bb5cbe40e681cf0af73eb54cd5079d9ccd44"
+    },
+    {
+      "name": "Anaesthesia granules",
+      "file": "mesh_042",
+      "category": "environment",
+      "color": [
+        0.42,
+        0.42,
+        0.405,
+        1.0
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "vertices": 50004,
+      "triangles": 83340,
+      "sha256": "1d541c0010e0f7ded5c61da337f3e9684af21213fd2081f5a596fa61c334a04e"
+    },
+    {
+      "name": "Anaesthesia canister",
+      "file": "mesh_043",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.27,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 1244,
+      "triangles": 1376,
+      "sha256": "c911785b5112cb0256608488a71fda8ef9486757670978e9302b0b5f99b1e704"
+    },
+    {
+      "name": "Anaesthesia white",
+      "file": "mesh_044",
+      "category": "environment",
+      "color": [
+        0.48,
+        0.49,
+        0.48,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 1864,
+      "triangles": 2249,
+      "sha256": "4e03f08875ebb08ebce3f343625eeb920c46de6b4987576cd951835f054926b5"
+    },
+    {
+      "name": "Anaesthesia cuff",
+      "file": "mesh_045",
+      "category": "environment",
+      "color": [
+        0.36,
+        0.41,
+        0.42,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0,
+      "vertices": 966,
+      "triangles": 960,
+      "sha256": "42cacc63c28d993083d6836e218308ea5e07144828301e07e0d0c38dbeebb546"
+    },
+    {
+      "name": "Anaesthesia blue",
+      "file": "mesh_046",
+      "category": "environment",
+      "color": [
+        0.05,
+        0.38,
+        0.7,
+        1.0
+      ],
+      "roughness": 0.35,
+      "metallic": 0,
+      "vertices": 9625,
+      "triangles": 15316,
+      "sha256": "674a7dcaf7f321e8323c20fdb53fab80cc3b33e2fdcd76ecc92a1dc57ad05172"
+    },
+    {
+      "name": "Anaesthesia purple",
+      "file": "mesh_047",
+      "category": "environment",
+      "color": [
+        0.12,
+        0.018,
+        0.18,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0,
+      "vertices": 641,
+      "triangles": 704,
+      "sha256": "4b2addc4aa56c7dd625594f40fb7d318e57c9c68a186381dab3776bf42386602"
+    },
+    {
+      "name": "Anaesthesia green",
+      "file": "mesh_048",
+      "category": "environment",
+      "color": [
+        0.015,
+        0.27,
+        0.13,
+        1.0
+      ],
+      "roughness": 0.35,
+      "metallic": 0,
+      "vertices": 1248,
+      "triangles": 1708,
+      "sha256": "7d84c3261c5d44beee87e10ba8ff3c34a21f092b7353f38fe61823d1961b15c5"
+    },
+    {
+      "name": "Anaesthesia keys",
+      "file": "mesh_049",
+      "category": "environment",
+      "color": [
+        0.035,
+        0.2,
+        0.4,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 961,
+      "triangles": 1648,
+      "sha256": "2e7d1a340b5589113886a12e3ae38691e1cb58fd69ff2411b3ae4c3b9dc37560"
+    },
+    {
+      "name": "Anaesthesia print",
+      "file": "mesh_050",
+      "category": "environment",
+      "color": [
+        0.012,
+        0.012,
+        0.014,
+        1.0
+      ],
+      "roughness": 0.6,
+      "metallic": 0,
+      "vertices": 3136,
+      "triangles": 1972,
+      "sha256": "0ee41e0f30fe1881418ffa5808a6a7f17bc33c6ca63d1dcdc09cf8b1f4b3dab1"
+    },
+    {
+      "name": "Anaesthesia glass",
+      "file": "mesh_051",
+      "category": "environment",
+      "color": [
+        0.02,
+        0.024,
+        0.026,
+        0.13
+      ],
+      "roughness": 0.04,
+      "metallic": 0,
+      "vertices": 928,
+      "triangles": 1176,
+      "sha256": "3259613d8ab2937f0cdebc49b8ecba932039f72fb2168268174a01e623595080"
+    },
+    {
+      "name": "Anaesthesia grey",
+      "file": "mesh_052",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 336,
+      "triangles": 444,
+      "sha256": "bb656373092b469f1b1ce7581f1c19c543190d69bf42171e5b6b17558ed3ca9a"
+    },
+    {
+      "name": "Anaesthesia monitor screen",
+      "file": "mesh_053",
+      "category": "environment",
+      "color": [
+        0.004,
+        0.006,
+        0.008,
+        1.0
+      ],
+      "roughness": 0.25,
+      "metallic": 0,
+      "vertices": 4,
+      "triangles": 2,
+      "sha256": "6af2ed811b0669cb810500489569d058fdeb2cefe000c9842b21b6c4f32ad571"
+    },
+    {
+      "name": "Room above white",
+      "file": "mesh_060",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.283,
+        0.283,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 194,
+      "triangles": 192,
+      "sha256": "8019579bb80eba7342feb33df7d255542bbf3285ced9500c1bb443a4c7a6780c"
+    },
+    {
+      "name": "Room lamp one white",
+      "file": "mesh_061",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.283,
+        0.283,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 1793,
+      "triangles": 2076,
+      "sha256": "5ac9101c044aed7f4256c20c41e6b690e91073aea28323a8e9d9df0e7817b000"
+    },
+    {
+      "name": "Room lamp one blue",
+      "file": "mesh_062",
+      "category": "environment",
+      "color": [
+        0.03,
+        0.16,
+        0.45,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 224,
+      "triangles": 336,
+      "sha256": "2906408297485f8b705e3b2928ef5848dd83fc88644e3dea7bb7508f6061a864"
+    },
+    {
+      "name": "Room lamp one lit",
+      "file": "mesh_063",
+      "category": "environment",
+      "color": [
+        12.5,
+        11.8,
+        10.4,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 226,
+      "triangles": 224,
+      "sha256": "25eb243a1effd7fa88311742e5f8b2bfd2a178d07754d27c6dc1877735280e3a"
+    },
+    {
+      "name": "Room lamp one grey",
+      "file": "mesh_064",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 457,
+      "triangles": 456,
+      "sha256": "b71ee60f2a0564ca4a5c565c584286c7589443f4546d0e65d1e54bb7b45d5c45"
+    },
+    {
+      "name": "Room lamp one steel",
+      "file": "mesh_065",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 2940,
+      "triangles": 2940,
+      "sha256": "57628cd0631640048ed13dcebf345c6b66b91a84a34cefd2623cbb72cca117da"
+    },
+    {
+      "name": "Room lamp one bright",
+      "file": "mesh_066",
+      "category": "environment",
+      "color": [
+        25,
+        23.5,
+        20,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 2030,
+      "triangles": 1960,
+      "sha256": "2402ed4b11d2a084b9fbed876a0dcbeb587986dbc0904ebd6aac6b3488fb3e05"
+    },
+    {
+      "name": "Room lamp one dark",
+      "file": "mesh_067",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 161,
+      "triangles": 180,
+      "sha256": "b4e323bf46fa189ce63519f458da8d25015e437ea76667c823ed03ddadb8cd35"
+    },
+    {
+      "name": "Room lamp two white",
+      "file": "mesh_068",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.283,
+        0.283,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 1793,
+      "triangles": 2076,
+      "sha256": "4fb6d479e3cc6c79a7951a6e8872d1c9e9a1806e1012b8a2eafebbc21e9f67b9"
+    },
+    {
+      "name": "Room lamp two blue",
+      "file": "mesh_069",
+      "category": "environment",
+      "color": [
+        0.03,
+        0.16,
+        0.45,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 224,
+      "triangles": 336,
+      "sha256": "15e91573f3c8ca1404e62b45c10cd8ea34a750b28fd596654d6a9e8766e94b83"
+    },
+    {
+      "name": "Room lamp two lit",
+      "file": "mesh_070",
+      "category": "environment",
+      "color": [
+        12.5,
+        11.8,
+        10.4,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 226,
+      "triangles": 224,
+      "sha256": "935f3e0c556c1ea5029aedb3fa94cff4275051353c35221083dc41c1d8bfe3d8"
+    },
+    {
+      "name": "Room lamp two grey",
+      "file": "mesh_071",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 457,
+      "triangles": 456,
+      "sha256": "62a969fd3c72d3b78f47b02bb22fa2ba2ea5606988ac891c5c6548aaacfd334a"
+    },
+    {
+      "name": "Room lamp two steel",
+      "file": "mesh_072",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 2940,
+      "triangles": 2940,
+      "sha256": "e44aedb5ea88302a391888efedf745d812eaf93ec430ec6637e1498180673f1b"
+    },
+    {
+      "name": "Room lamp two bright",
+      "file": "mesh_073",
+      "category": "environment",
+      "color": [
+        25,
+        23.5,
+        20,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 2030,
+      "triangles": 1960,
+      "sha256": "1f0bd73f61a24598e3901018b744ebefe37212c3b4aa06ec11e1f406550cb0d9"
+    },
+    {
+      "name": "Room lamp two dark",
+      "file": "mesh_074",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 161,
+      "triangles": 180,
+      "sha256": "d216f5fe91bc3fab67b7d9befa933d65ea45754ee2346ec74608a1bf6e326d59"
+    },
+    {
+      "name": "Room drip steel",
+      "file": "mesh_075",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 2976,
+      "triangles": 3032,
+      "sha256": "42ae25fde173bf2ed1b5145bdf715c9af63e885bcd4ba3a4c3c47fd827cf4c18"
+    },
+    {
+      "name": "Room drip dark",
+      "file": "mesh_076",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 2925,
+      "triangles": 3980,
+      "sha256": "266cdabd2a49a9fed35ad594ed089fd1ebb78dcceba6bedc4e869abd8f8f31ef"
+    },
+    {
+      "name": "Room drip grey",
+      "file": "mesh_077",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 910,
+      "triangles": 900,
+      "sha256": "11f728a6f6ea45cb5606b2a05e599674c8808026c7ea92c868759c0703a16070"
+    },
+    {
+      "name": "Room drip saline film",
+      "file": "mesh_078",
+      "category": "environment",
+      "color": [
+        0.16,
+        0.18,
+        0.19,
+        0.12
+      ],
+      "roughness": 0.14,
+      "metallic": 0,
+      "vertices": 482,
+      "triangles": 892,
+      "sha256": "0027bed5c84ec20609dd1b2e816498970c881451dd3757079af3e5aa19bdefaf"
+    },
+    {
+      "name": "Room drip film",
+      "file": "mesh_079",
+      "category": "environment",
+      "color": [
+        0.16,
+        0.18,
+        0.19,
+        0.12
+      ],
+      "roughness": 0.14,
+      "metallic": 0,
+      "vertices": 2547,
+      "triangles": 4588,
+      "sha256": "bb0da6a8b1afd7c8aeb9ee7b4a2620804378861c26a5f5c311ed1e6177cbd834"
+    },
+    {
+      "name": "Room drip blue",
+      "file": "mesh_080",
+      "category": "environment",
+      "color": [
+        0.03,
+        0.16,
+        0.45,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 1563,
+      "triangles": 1449,
+      "sha256": "ba7ede79da9b2425708a286e9eedfd38f57d6fb67f21fedb7fdf388b6d09fb37"
+    },
+    {
+      "name": "Room drip glass",
+      "file": "mesh_081",
+      "category": "environment",
+      "color": [
+        0.085,
+        0.095,
+        0.1,
+        0.32
+      ],
+      "roughness": 0.08,
+      "metallic": 0,
+      "vertices": 334,
+      "triangles": 356,
+      "sha256": "9170dc7225cc5b025309da93c751f4089050dbfaf2cada4f4cbd76a49fba1758"
+    },
+    {
+      "name": "Room drip white",
+      "file": "mesh_082",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.283,
+        0.283,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 226,
+      "triangles": 224,
+      "sha256": "34def65ef501c0125650386466817db459714c59d251721141bac1e60951c7a4"
+    },
+    {
+      "name": "Room drip paper",
+      "file": "mesh_083",
+      "category": "environment",
+      "color": [
+        0.62,
+        0.64,
+        0.62,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 96,
+      "triangles": 188,
+      "sha256": "dacbae4b9667d26dc665db36f0a4b0cf397ac1eb3d1903ea6c2efc0cf1afa5e6"
+    },
+    {
+      "name": "Room trolley steel",
+      "file": "mesh_084",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 5828,
+      "triangles": 6604,
+      "sha256": "e3abb51ad1f605556af91e6eae177a577fab313ad6b0137fa7120a1b9f9e57b1"
+    },
+    {
+      "name": "Room trolley dark",
+      "file": "mesh_085",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 3418,
+      "triangles": 4784,
+      "sha256": "bcc3deb719918d8ea14b42169165a5fcebd632070afdd38826e3c01340536fe2"
+    },
+    {
+      "name": "Room trolley grey",
+      "file": "mesh_086",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 4472,
+      "triangles": 4866,
+      "sha256": "00c1b4ff639a0223d1ddac81555046cd424b3e927b66f6fdd874121635663628"
+    },
+    {
+      "name": "Room trolley knob",
+      "file": "mesh_087",
+      "category": "environment",
+      "color": [
+        0.13,
+        0.14,
+        0.15,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 1008,
+      "triangles": 1256,
+      "sha256": "af7d9a7600d0831d871a2f9816313ef88ccb64b760398450281c278241c203fb"
+    },
+    {
+      "name": "Room trolley socket",
+      "file": "mesh_088",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.283,
+        0.283,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 1024,
+      "triangles": 1280,
+      "sha256": "519e0ddd88bdcef6bbe69481f40fc4fa694db1a41d3ee4e84a797f002adc7f1e"
+    },
+    {
+      "name": "Room trolley orange",
+      "file": "mesh_089",
+      "category": "environment",
+      "color": [
+        0.62,
+        0.2,
+        0.025,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 118,
+      "triangles": 114,
+      "sha256": "c97ccaeca50372f956feec4e08e3b3a005d88edc28f1f0e1a448fd53101b0e67"
+    },
+    {
+      "name": "Room trolley blue",
+      "file": "mesh_090",
+      "category": "environment",
+      "color": [
+        0.03,
+        0.16,
+        0.45,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 5719,
+      "triangles": 11050,
+      "sha256": "39550197a3c104d0efa69218732c6eade56da6311cc96439bebafd280a60ce6c"
+    },
+    {
+      "name": "Room trolley white",
+      "file": "mesh_091",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.283,
+        0.283,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 384,
+      "triangles": 764,
+      "sha256": "ac988b29e55c79e26ae62453e5989c426c10460372a9af99df078e759714b230"
+    },
+    {
+      "name": "Room trolley paper",
+      "file": "mesh_092",
+      "category": "environment",
+      "color": [
+        0.62,
+        0.64,
+        0.62,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 114,
+      "triangles": 112,
+      "sha256": "6480d1e126ef4fe06564cf6215483b81b46e3d2516e1a1e5bc7b5a2fcc1fc6e7"
+    },
+    {
+      "name": "Room trolley red",
+      "file": "mesh_093",
+      "category": "environment",
+      "color": [
+        0.45,
+        0.02,
+        0.02,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 3535,
+      "triangles": 6652,
+      "sha256": "166800595690719870e9f3386dfe37e9bf70eec3bb1e02ab0793b2779e426cd2"
+    },
+    {
+      "name": "Room trolley glass",
+      "file": "mesh_094",
+      "category": "environment",
+      "color": [
+        0.085,
+        0.095,
+        0.1,
+        0.32
+      ],
+      "roughness": 0.08,
+      "metallic": 0,
+      "vertices": 1156,
+      "triangles": 1280,
+      "sha256": "29abacacb2c05b69783085af359a54b24dd0f98ecaa3ec530ed53d75e3b80264"
+    },
+    {
+      "name": "Room trolley fluid fluid",
+      "file": "mesh_095",
+      "category": "environment",
+      "color": [
+        0.17,
+        0.016,
+        0.012,
+        1.0
+      ],
+      "roughness": 0.25,
+      "metallic": 0,
+      "vertices": 258,
+      "triangles": 256,
+      "sha256": "efa3ac629e13f56b7fbe14fcc94459fb6c7da70079c5453c527c8b8984599949"
+    },
+    {
+      "name": "Room trolley tubing",
+      "file": "mesh_096",
+      "category": "environment",
+      "color": [
+        0.4,
+        0.44,
+        0.43,
+        1.0
+      ],
+      "roughness": 0.26,
+      "metallic": 0,
+      "vertices": 2112,
+      "triangles": 4120,
+      "sha256": "fb56339fd96bba8c8492e747fd1f14d3754a534da1a71b6bf3736783922e42f7"
+    },
+    {
+      "name": "Room set table cloth",
+      "file": "mesh_097",
+      "category": "environment",
+      "color": [
+        0.03,
+        0.17,
+        0.2,
+        1.0
+      ],
+      "roughness": 0.92,
+      "metallic": 0,
+      "vertices": 16090,
+      "triangles": 28502,
+      "sha256": "38faf96ff9bdd88d2c2a398304f7ba3738040ec24be409b8d8330febfeae551b"
+    },
+    {
+      "name": "Room set table steel",
+      "file": "mesh_098",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 4338,
+      "triangles": 5852,
+      "sha256": "317f387e608c1801f50b3768eaad934878371f9efb2fc39d41e77a1a4ef48f47"
+    },
+    {
+      "name": "Room set table dark",
+      "file": "mesh_099",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 1984,
+      "triangles": 2488,
+      "sha256": "f2c0156796d7ce5b3fdfea2404d65d9d903d43ad0bf529df23ded706ee36c4ba"
+    },
+    {
+      "name": "Room set table grey",
+      "file": "mesh_100",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 728,
+      "triangles": 720,
+      "sha256": "efe7889eb5354e9fd0768e75d6045b4b6364d9c4939c7600cae0686ba5b39510"
+    },
+    {
+      "name": "Room set table linen",
+      "file": "mesh_101",
+      "category": "environment",
+      "color": [
+        0.05,
+        0.2,
+        0.13,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 4456,
+      "triangles": 7640,
+      "sha256": "f8ef417597492260fc015644939cc238a1ee725faa5d0ac60a636636cd4b2943"
+    },
+    {
+      "name": "Room far side white",
+      "file": "mesh_102",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.283,
+        0.283,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 4614,
+      "triangles": 7218,
+      "sha256": "4783fc59fc3bf805a149da8ec866d6a3424ddb617b2e21846eb592bb0a35927e"
+    },
+    {
+      "name": "Room far side teal",
+      "file": "mesh_103",
+      "category": "environment",
+      "color": [
+        0.015,
+        0.2,
+        0.21,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 504,
+      "triangles": 952,
+      "sha256": "debc4a2cf3a17ee562739a0a41869bd1583d71de4395cf07d4a14e8218cf6f2e"
+    },
+    {
+      "name": "Room far side steel",
+      "file": "mesh_104",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 5692,
+      "triangles": 5912,
+      "sha256": "1a4f758c142a1cc9a5354eae5c658f5762bcb71e39289ab86e1ce2f338a9fcf2"
+    },
+    {
+      "name": "Room far side dark",
+      "file": "mesh_105",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 6777,
+      "triangles": 7015,
+      "sha256": "1c99b89c6e327a5ec821b8b733180c3445bdf67c58ee6f436e6c57f754fde9b8"
+    },
+    {
+      "name": "Room far side grey",
+      "file": "mesh_106",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 4578,
+      "triangles": 4386,
+      "sha256": "9d149396a133c0b9cd9fe0a5c984c95cdadd0519ce5c39cd05b4fe29fdf945ed"
+    },
+    {
+      "name": "Room far side wire",
+      "file": "mesh_107",
+      "category": "environment",
+      "color": [
+        0.25,
+        0.265,
+        0.27,
+        1.0
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "vertices": 2232,
+      "triangles": 4196,
+      "sha256": "edf2b0dbbea39f7508dac813374c90fd9b586ac9bea16255c49312ebf1537bc7"
+    },
+    {
+      "name": "Room far side glass",
+      "file": "mesh_108",
+      "category": "environment",
+      "color": [
+        0.085,
+        0.095,
+        0.1,
+        0.32
+      ],
+      "roughness": 0.08,
+      "metallic": 0,
+      "vertices": 4544,
+      "triangles": 7108,
+      "sha256": "d6ab5c829f41fc4aed26bc81ae18ad413da23b0b6e138dd805da8789ce5465fc"
+    },
+    {
+      "name": "Room far side paper",
+      "file": "mesh_109",
+      "category": "environment",
+      "color": [
+        0.62,
+        0.64,
+        0.62,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 1966,
+      "triangles": 1486,
+      "sha256": "3d9f3cd133dca28e3f55255160342268238e804d89f1c2d8788b10092b068732"
+    },
+    {
+      "name": "Room far side seam",
+      "file": "mesh_110",
+      "category": "environment",
+      "color": [
+        0.16,
+        0.175,
+        0.175,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 742,
+      "triangles": 578,
+      "sha256": "cc676d21ccc8b63201866526fde0915f036ec7e067530bc532d4b1ad21877171"
+    },
+    {
+      "name": "Room far side linen",
+      "file": "mesh_111",
+      "category": "environment",
+      "color": [
+        0.05,
+        0.2,
+        0.13,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 7300,
+      "triangles": 13992,
+      "sha256": "6071c82eed661d8cd0f52eee23e5ec4fa1964051e9ae4cf1bd67e123366281f2"
+    },
+    {
+      "name": "Room far side orange",
+      "file": "mesh_112",
+      "category": "environment",
+      "color": [
+        0.62,
+        0.2,
+        0.025,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 1006,
+      "triangles": 1314,
+      "sha256": "573b542dbf4ffa2b0c7f97d09d48f014ebbed013955c27c26a5e4f566a60f9cc"
+    },
+    {
+      "name": "Room far side blue",
+      "file": "mesh_113",
+      "category": "environment",
+      "color": [
+        0.03,
+        0.16,
+        0.45,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 1382,
+      "triangles": 1232,
+      "sha256": "7fdd74c2f9fd05f5024943f033f1cc07b3642a2a18b767fbc5b7ffb503f58810"
+    },
+    {
+      "name": "Room far side red",
+      "file": "mesh_114",
+      "category": "environment",
+      "color": [
+        0.45,
+        0.02,
+        0.02,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 3128,
+      "triangles": 4796,
+      "sha256": "f42e2cf564ddd8d404e85cd602d13d08e82ad3797f2173e4898a9536bff9b8c9"
+    },
+    {
+      "name": "Room far side carton",
+      "file": "mesh_115",
+      "category": "environment",
+      "color": [
+        0.78,
+        0.79,
+        0.76,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 2402,
+      "triangles": 3640,
+      "sha256": "7b6143edf865dd1e03ca0ff2c605a245f6a5bc89c5dfa697e179f224125b36bc"
+    },
+    {
+      "name": "Room far side card",
+      "file": "mesh_116",
+      "category": "environment",
+      "color": [
+        0.38,
+        0.38,
+        0.36,
+        1.0
+      ],
+      "roughness": 0.85,
+      "metallic": 0,
+      "vertices": 1440,
+      "triangles": 2820,
+      "sha256": "667fa4549ff1cef2109a21c9bb6c65d36ec5ee8b3c1ee7a6feb4e086e5fc7b15"
+    },
+    {
+      "name": "Room far side cloth",
+      "file": "mesh_117",
+      "category": "environment",
+      "color": [
+        0.03,
+        0.17,
+        0.2,
+        1.0
+      ],
+      "roughness": 0.92,
+      "metallic": 0,
+      "vertices": 2520,
+      "triangles": 4992,
+      "sha256": "deb7ef080fc70555083f21cd2b0d76c6af74b079bfcb1b5f2037ee67f641b95e"
+    },
+    {
+      "name": "Room far side front",
+      "file": "mesh_118",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.66,
+        0.65,
+        1.0
+      ],
+      "roughness": 0.55,
+      "metallic": 0,
+      "vertices": 960,
+      "triangles": 1880,
+      "sha256": "c1b6b0b29d03432fee60da745b9ee0c57bb0136263cf89bb9670893302c196e7"
+    },
+    {
+      "name": "Room far side brushed",
+      "file": "mesh_119",
+      "category": "environment",
+      "color": [
+        0.55,
+        0.57,
+        0.58,
+        1.0
+      ],
+      "roughness": 0.46,
+      "metallic": 0.85,
+      "vertices": 6270,
+      "triangles": 6848,
+      "sha256": "8d1bca1fc36fd4594af0448d8c2df00e610d46a0bfb3d3456482cdef88690e76"
+    },
+    {
+      "name": "Room far side satin",
+      "file": "mesh_120",
+      "category": "environment",
+      "color": [
+        0.5,
+        0.52,
+        0.53,
+        1.0
+      ],
+      "roughness": 0.42,
+      "metallic": 0.45,
+      "vertices": 1210,
+      "triangles": 1524,
+      "sha256": "6798f70c40ebc9cc28ff9f8dbb3c9860e78f7c834e2814ecaff79ec14ea30f94"
+    },
+    {
+      "name": "Room far side nitrile",
+      "file": "mesh_121",
+      "category": "environment",
+      "color": [
+        0.045,
+        0.16,
+        0.4,
+        1.0
+      ],
+      "roughness": 0.95,
+      "metallic": 0,
+      "vertices": 1765,
+      "triangles": 2880,
+      "sha256": "c97c1f34ddc2d919cb34557ed22918822f5c931e9626188c88939d87cc90a725"
+    },
+    {
+      "name": "Room far side dial",
+      "file": "mesh_122",
+      "category": "environment",
+      "color": [
+        0.84,
+        0.85,
+        0.82,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 194,
+      "triangles": 192,
+      "sha256": "9e902ae9085e44d08a379f0bb014f72800ed9af2300c5d0d747e3c8a4bfc23e3"
+    },
+    {
+      "name": "Room clock hour dark",
+      "file": "mesh_123",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 106,
+      "triangles": 92,
+      "sha256": "d817dbcd4ad669c43a653ad8150d3a9545b17a8ac68bf653b93409f57e23ce52"
+    },
+    {
+      "name": "Room clock minute dark",
+      "file": "mesh_124",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 106,
+      "triangles": 92,
+      "sha256": "49d29b523492f95b3039a1daf3f9162a3314bceed3de02c23160a12b84f1c820"
+    },
+    {
+      "name": "Room clock second red",
+      "file": "mesh_125",
+      "category": "environment",
+      "color": [
+        0.45,
+        0.02,
+        0.02,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 106,
+      "triangles": 92,
+      "sha256": "e391d46dc0760ee4e994f9f2d7dff52f2ca4d1aff36b251291fe34bed510f8ad"
+    },
+    {
+      "name": "Room tail entrance leaf",
+      "file": "mesh_126",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.66,
+        0.65,
+        1.0
+      ],
+      "roughness": 0.55,
+      "metallic": 0,
+      "vertices": 24,
+      "triangles": 12,
+      "sha256": "05d608be31ee7e48293568f036f32a0c7b8ec3cdc846fc338229d0c1b1091968"
+    },
+    {
+      "name": "Room tail entrance brushed",
+      "file": "mesh_127",
+      "category": "environment",
+      "color": [
+        0.55,
+        0.57,
+        0.58,
+        1.0
+      ],
+      "roughness": 0.46,
+      "metallic": 0.85,
+      "vertices": 176,
+      "triangles": 228,
+      "sha256": "96fab60985206a0df8535975f7f1b331900c9ef106116488a573091ee5645ec3"
+    },
+    {
+      "name": "Room tail entrance grey",
+      "file": "mesh_128",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 238,
+      "triangles": 174,
+      "sha256": "d82b033277a0000000ced8b1a4a0e43b15618bfe2bc903ceaaf1e1e2d320c56d"
+    },
+    {
+      "name": "Room tail entrance pane",
+      "file": "mesh_129",
+      "category": "environment",
+      "color": [
+        0.2,
+        0.25,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.16,
+      "metallic": 0,
+      "vertices": 24,
+      "triangles": 12,
+      "sha256": "995f407524cd3192289959f4bf167808561cba456f6b09c76f699fd5229eaa80"
+    },
+    {
+      "name": "Room tail entrance steel",
+      "file": "mesh_130",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 294,
+      "triangles": 288,
+      "sha256": "25c66515b2be87c435d0230607762a7eafbef67eb9b014f766b76cc9e6e0b820"
+    },
+    {
+      "name": "Room tail entrance carton",
+      "file": "mesh_131",
+      "category": "environment",
+      "color": [
+        0.78,
+        0.79,
+        0.76,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 196,
+      "triangles": 378,
+      "sha256": "d48700b0d6f284baf99bd1d37a5f8689fdfb6c4d14fb571b3f6d4b8f7cce0068"
+    },
+    {
+      "name": "Room tail band trim",
+      "file": "mesh_132",
+      "category": "environment",
+      "color": [
+        0.12,
+        0.24,
+        0.25,
+        1.0
+      ],
+      "roughness": 0.55,
+      "metallic": 0,
+      "vertices": 192,
+      "triangles": 376,
+      "sha256": "b2f55ae7ddb5ff9859c345deeaa817ef6932b0ecaf21122c52966413bcb1b903"
+    },
+    {
+      "name": "Room bucket steel",
+      "file": "mesh_133",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 3834,
+      "triangles": 4520,
+      "sha256": "bf2cbe09a2d6c11e14c21e8c28ffc84719ca922266d796fa8187c3d5870b694d"
+    },
+    {
+      "name": "Room bucket dark",
+      "file": "mesh_134",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 2925,
+      "triangles": 3980,
+      "sha256": "b82f4e412618c14c4b72a1f6a7244e93bef54de6ef575cb24d2523cf0c969bdc"
+    },
+    {
+      "name": "Room bucket grey",
+      "file": "mesh_135",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 910,
+      "triangles": 900,
+      "sha256": "4371ecc8db21e83d118bf14fd41a3fe388c93ce79a17732cabbe987f2dab1419"
+    },
+    {
+      "name": "Room bucket cloth",
+      "file": "mesh_136",
+      "category": "environment",
+      "color": [
+        0.03,
+        0.17,
+        0.2,
+        1.0
+      ],
+      "roughness": 0.92,
+      "metallic": 0,
+      "vertices": 2813,
+      "triangles": 4918,
+      "sha256": "533c2d6668cee95edd6c58f5389ec1832c4a0837c97c722db194279f58cbc426"
+    },
+    {
+      "name": "Room stool steel",
+      "file": "mesh_137",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 2206,
+      "triangles": 1792,
+      "sha256": "7a0c37f532d78a7df5cefcd1327cb2726304240b29839a25a48f88efc834876e"
+    },
+    {
+      "name": "Room stool dark",
+      "file": "mesh_138",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 4297,
+      "triangles": 5964,
+      "sha256": "2f4c7312cd32c6e403995911ef963ec6def2c08d3ed9df9a8d24bdcfff37b6f2"
+    },
+    {
+      "name": "Room stool grey",
+      "file": "mesh_139",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 910,
+      "triangles": 900,
+      "sha256": "b6f6fece4706731ae69856fc486f332ec47b079cfdf5c9a1b45a28a901f5b6da"
+    },
+    {
+      "name": "Room floor mat",
+      "file": "mesh_140",
+      "category": "environment",
+      "color": [
+        0.012,
+        0.013,
+        0.014,
+        1.0
+      ],
+      "roughness": 0.97,
+      "metallic": 0,
+      "vertices": 1728,
+      "triangles": 3384,
+      "sha256": "b55d937def27e48d1f31b3b8fa55347246cd835fd3e9a4ba8308397cce2da51a"
+    },
+    {
+      "name": "Room table brushed",
+      "file": "mesh_141",
+      "category": "environment",
+      "color": [
+        0.55,
+        0.57,
+        0.58,
+        1.0
+      ],
+      "roughness": 0.46,
+      "metallic": 0.85,
+      "vertices": 384,
+      "triangles": 752,
+      "sha256": "c7d6beb3ebf7fe5412f6850976dcf19ca87f6afa847737e20c8d647f2670a004"
+    },
+    {
+      "name": "Room table dark",
+      "file": "mesh_142",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 1912,
+      "triangles": 2852,
+      "sha256": "d90ef94acd5514bba81dc85f329a5f2d39521b62ac95a40fa0a7d8ca903cadba"
+    },
+    {
+      "name": "Room table steel",
+      "file": "mesh_143",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 3390,
+      "triangles": 3492,
+      "sha256": "612c69cf235706d23323e58142446e152d491f3c3d9c813a9ccc0ead43b1f487"
+    },
+    {
+      "name": "Room table satin",
+      "file": "mesh_144",
+      "category": "environment",
+      "color": [
+        0.5,
+        0.52,
+        0.53,
+        1.0
+      ],
+      "roughness": 0.42,
+      "metallic": 0.45,
+      "vertices": 1056,
+      "triangles": 2068,
+      "sha256": "7be5b2c4c32be4572f859b8539cad558806f1d1648f05063d91a7d1eaf23af03"
+    },
+    {
+      "name": "Room table grey",
+      "file": "mesh_145",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 776,
+      "triangles": 768,
+      "sha256": "93eed48cb5f5e8e307c6fde060e0d1956d12719d037c5f0369bf906ba5e9b4fa"
+    },
+    {
+      "name": "Room leads white",
+      "file": "mesh_146",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.283,
+        0.283,
+        1.0
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "vertices": 96,
+      "triangles": 188,
+      "sha256": "04b592c114b7839ffe9eb88bf5965593535758b52eb468203df0e02198bbec23"
+    },
+    {
+      "name": "Room leads paper",
+      "file": "mesh_147",
+      "category": "environment",
+      "color": [
+        0.62,
+        0.64,
+        0.62,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 864,
+      "triangles": 1140,
+      "sha256": "aedad62700d692edddf14426350afdd2dc55cd488c943aece40d278726f3debd"
+    },
+    {
+      "name": "Room leads grey",
+      "file": "mesh_148",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 2453,
+      "triangles": 4436,
+      "sha256": "72a16fb12529e5f8d10942388d9b75833abec5f97f3c8d79c139f5696212ca0b"
+    },
+    {
+      "name": "Room leads dark",
+      "file": "mesh_149",
+      "category": "environment",
+      "color": [
+        0.022,
+        0.024,
+        0.027,
+        1.0
+      ],
+      "roughness": 0.45,
+      "metallic": 0,
+      "vertices": 2728,
+      "triangles": 4796,
+      "sha256": "fc43c157b7da8b0b649d0d60f04b4e72573221def60231c6d0225fe5dbd82070"
+    },
+    {
+      "name": "Room leads steel",
+      "file": "mesh_150",
+      "category": "environment",
+      "color": [
+        0.6,
+        0.615,
+        0.625,
+        1.0
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "vertices": 576,
+      "triangles": 1128,
+      "sha256": "266cf1294945a6dd274ce41bdcfecbecac11ce4d6c37561f46dc51386e2245d3"
+    },
+    {
+      "name": "Room floor cove",
+      "file": "mesh_151",
+      "category": "environment",
+      "color": [
+        0.078,
+        0.094,
+        0.097,
+        1.0
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "vertices": 16,
+      "triangles": 8,
+      "sha256": "1a82e1b42a1520e3d312186bdcf7bcfd9a42d6c0157dac3dfb8c46a15a6bbf76"
+    },
+    {
+      "name": "Room back entrance grey",
+      "file": "mesh_152",
+      "category": "environment",
+      "color": [
+        0.22,
+        0.24,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0,
+      "vertices": 238,
+      "triangles": 150,
+      "sha256": "fd48486c5473da8d63e98514ff9710380a03007c626cf2f19de8c1efcb391e3e"
+    },
+    {
+      "name": "Room back entrance pane",
+      "file": "mesh_153",
+      "category": "environment",
+      "color": [
+        0.2,
+        0.25,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.16,
+      "metallic": 0,
+      "vertices": 24,
+      "triangles": 12,
+      "sha256": "df222825543f95a5175f3ded308363a22fd040c29beb7b5b7303c9e9841fd0c2"
+    },
+    {
+      "name": "Room joints left wall grout",
+      "file": "mesh_154",
+      "category": "environment",
+      "color": [
+        0.4,
+        0.47,
+        0.46,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 148,
+      "triangles": 74,
+      "sha256": "e4be81af503505b9644c0903bcc9cc24d9e69843db4c1e7a0fe971cff507cc92"
+    },
+    {
+      "name": "Room joints left wall cove",
+      "file": "mesh_155",
+      "category": "environment",
+      "color": [
+        0.078,
+        0.094,
+        0.097,
+        1.0
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "vertices": 18,
+      "triangles": 16,
+      "sha256": "1239ac7f203d9960d1f1a45b3fa89273a0d215ec160dc9d3b9026d5db6b5a09c"
+    },
+    {
+      "name": "Room joints right wall grout",
+      "file": "mesh_156",
+      "category": "environment",
+      "color": [
+        0.4,
+        0.47,
+        0.46,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 148,
+      "triangles": 74,
+      "sha256": "a9bb9575f15522ee921580b13205d5ba4bfc3804c6da48a5306cc6c27301311d"
+    },
+    {
+      "name": "Room joints right wall cove",
+      "file": "mesh_157",
+      "category": "environment",
+      "color": [
+        0.078,
+        0.094,
+        0.097,
+        1.0
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "vertices": 18,
+      "triangles": 16,
+      "sha256": "59411646bd8b114b56f0821c2483a5de837f2484962c66e814284914d74e8787"
+    },
+    {
+      "name": "Room joints back wall grout",
+      "file": "mesh_158",
+      "category": "environment",
+      "color": [
+        0.4,
+        0.47,
+        0.46,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 208,
+      "triangles": 104,
+      "sha256": "e6683bd55c3fef041a1273b6a292873432c1100e8c013ccd02227a2510fbeb91"
+    },
+    {
+      "name": "Room joints back wall cove",
+      "file": "mesh_159",
+      "category": "environment",
+      "color": [
+        0.078,
+        0.094,
+        0.097,
+        1.0
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "vertices": 36,
+      "triangles": 32,
+      "sha256": "ad06609392860791572bab6d91899d60b8a7fbbecce51d81ec4da328d8ca19a7"
+    },
+    {
+      "name": "Room joints tail wall grout",
+      "file": "mesh_160",
+      "category": "environment",
+      "color": [
+        0.4,
+        0.47,
+        0.46,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 148,
+      "triangles": 74,
+      "sha256": "0b9052c4e51a50a3549c33ce9a25858f5c12098888280c404a033ab84461b005"
+    },
+    {
+      "name": "Room joints tail wall cove",
+      "file": "mesh_161",
+      "category": "environment",
+      "color": [
+        0.078,
+        0.094,
+        0.097,
+        1.0
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "vertices": 18,
+      "triangles": 16,
+      "sha256": "bc5a5fd40f0053529aa6ac615f9d778b2bc2d21d33816e65143998c87546c090"
+    },
+    {
+      "name": "Room tail wall",
+      "file": "mesh_162",
+      "category": "environment",
+      "color": [
+        0.62,
+        0.7,
+        0.68,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 405,
+      "triangles": 728,
+      "sha256": "cc4904d0d162845c44909e31f50f384a7837b6ddcea780d886f8facc0968fd38"
+    },
+    {
+      "name": "Room above ceiling",
+      "file": "mesh_163",
+      "category": "environment",
+      "color": [
+        6.0,
+        6.2,
+        6.1,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 4,
+      "triangles": 2,
+      "sha256": "e3009f95cdb313a5241267621ddcd9da2fd59ac5ad6fb4c39b537877ddff88ff"
+    },
+    {
+      "name": "Room above bright",
+      "file": "mesh_164",
+      "category": "environment",
+      "color": [
+        25,
+        23.5,
+        20,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 24,
+      "triangles": 12,
+      "sha256": "2a3866d654e93683071ce2199c1087eca3ae5d3e03abea03e4dfb07462c2e5b6"
+    },
+    {
+      "name": "Room above gridline",
+      "file": "mesh_165",
+      "category": "environment",
+      "color": [
+        2.6,
+        2.75,
+        2.8,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 512,
+      "triangles": 256,
+      "sha256": "19c62e4e0c6a0ff0f40138b4e564a3540925873704f50fb7071fb75ddc25c2c2"
+    },
+    {
+      "name": "Room lamp one glow",
+      "file": "mesh_166",
+      "category": "environment",
+      "color": [
+        15.5,
+        14.7,
+        13.0,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 200,
+      "triangles": 190,
+      "sha256": "4e7cf2ddf86c811ca823f7ecd0ae71c15831198f6c233a3406032e0740b90c96"
+    },
+    {
+      "name": "Room lamp one gleam",
+      "file": "mesh_167",
+      "category": "environment",
+      "color": [
+        19.5,
+        18.4,
+        16.0,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 200,
+      "triangles": 190,
+      "sha256": "0abebdce38b13b5c27a00527c53e973f85d1198fcad6648d21ad6f738d835d12"
+    },
+    {
+      "name": "Room lamp two glow",
+      "file": "mesh_168",
+      "category": "environment",
+      "color": [
+        15.5,
+        14.7,
+        13.0,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 200,
+      "triangles": 190,
+      "sha256": "61699825e4cb5e69ad67640e8ca315332ec5a1e46136df52edb35fb2f86cc8ae"
+    },
+    {
+      "name": "Room lamp two gleam",
+      "file": "mesh_169",
+      "category": "environment",
+      "color": [
+        19.5,
+        18.4,
+        16.0,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 200,
+      "triangles": 190,
+      "sha256": "99c2f4c1b0d8de6c3e427e2cc85a2b26a44966f8d6435cfbbcdf9c0036bce690"
+    },
+    {
+      "name": "Room trolley seam",
+      "file": "mesh_170",
+      "category": "environment",
+      "color": [
+        0.16,
+        0.175,
+        0.175,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 1094,
+      "triangles": 1054,
+      "sha256": "52eec58fa64335255c62316d81073dd447d114aa61adc08ad014f21a98f53df3"
+    },
+    {
+      "name": "Room trolley display",
+      "file": "mesh_171",
+      "category": "environment",
+      "color": [
+        4.0,
+        4.3,
+        4.3,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 20,
+      "triangles": 10,
+      "sha256": "c43d52094a3aca5b1be73f7161b7ff6962356233a00c5884a47d99fd586d61cd"
+    },
+    {
+      "name": "Room trolley dial",
+      "file": "mesh_172",
+      "category": "environment",
+      "color": [
+        0.84,
+        0.85,
+        0.82,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 12,
+      "triangles": 6,
+      "sha256": "019a86abde0ef6d6ceadb611fbc50e5b0c9951655144120332db5ebf49fa473c"
+    },
+    {
+      "name": "Room set table card",
+      "file": "mesh_173",
+      "category": "environment",
+      "color": [
+        0.38,
+        0.38,
+        0.36,
+        1.0
+      ],
+      "roughness": 0.85,
+      "metallic": 0,
+      "vertices": 20,
+      "triangles": 16,
+      "sha256": "2bf6ed02eaee0fa35c89453789e2aa2a7c1607e5e593582d01a425059c169cc4"
+    },
+    {
+      "name": "Room far side screen",
+      "file": "mesh_174",
+      "category": "environment",
+      "color": [
+        0.006,
+        0.007,
+        0.009,
+        1.0
+      ],
+      "roughness": 0.25,
+      "metallic": 0,
+      "vertices": 4,
+      "triangles": 2,
+      "sha256": "4c0a1cefa62a606eb18c81c820798d35bf1ab765618e630adb791fce18a6fbd2"
+    },
+    {
+      "name": "Room far side key",
+      "file": "mesh_175",
+      "category": "environment",
+      "color": [
+        0.065,
+        0.07,
+        0.076,
+        1.0
+      ],
+      "roughness": 0.6,
+      "metallic": 0,
+      "vertices": 208,
+      "triangles": 104,
+      "sha256": "63e53295a8c3443ed62e7415f5c0e81c25326125e114738aaeaa3f0aee72b3f7"
+    },
+    {
+      "name": "Room far side socket",
+      "file": "mesh_176",
+      "category": "environment",
+      "color": [
+        0.27,
+        0.283,
+        0.283,
+        1.0
+      ],
+      "roughness": 0.9,
+      "metallic": 0,
+      "vertices": 40,
+      "triangles": 20,
+      "sha256": "efae4704e7418d5bae4218402e9989ee4be6900b6937ed2b5375753569c2b7e6"
+    },
+    {
+      "name": "Room back entrance carton",
+      "file": "mesh_177",
+      "category": "environment",
+      "color": [
+        0.78,
+        0.79,
+        0.76,
+        1.0
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "vertices": 4,
+      "triangles": 2,
+      "sha256": "bd07c545cc4a4315a73c14cab155794e17af722570abe49604c77095aaa8a095"
+    },
+    {
+      "name": "Room set table instrument",
+      "file": "mesh_178",
+      "category": "environment",
+      "color": [
+        0.24,
+        0.25,
+        0.26,
+        1.0
+      ],
+      "roughness": 0.36,
+      "metallic": 0.9,
+      "vertices": 7494,
+      "triangles": 12368,
+      "sha256": "1ab2fe3e669404b4a92600ef0751bacd35e3bfbea270159d2083ba773f46ea49"
+    },
+    {
+      "name": "Room set table cotton",
+      "file": "mesh_179",
+      "category": "environment",
+      "color": [
+        0.31,
+        0.315,
+        0.305,
+        1.0
+      ],
+      "roughness": 0.95,
+      "metallic": 0,
+      "vertices": 624,
+      "triangles": 1224,
+      "sha256": "7e88fadd7c9e63ddf212a4dd6d794f50a5130ad13a1ccbd4dfa522317bec84af"
+    },
+    {
+      "name": "Room floor shade",
+      "file": "mesh_180",
+      "category": "environment",
+      "color": [
+        0.008,
+        0.01,
+        0.01,
+        0.062
+      ],
+      "roughness": 1.0,
+      "metallic": 1,
+      "vertices": 9044,
+      "triangles": 6538,
+      "sha256": "7e52c685784ba29123d75de26eecd226b1ec7b2df70924d82f5e80d2913467ad"
+    },
+    {
+      "name": "Room far side shade",
+      "file": "mesh_181",
+      "category": "environment",
+      "color": [
+        0.008,
+        0.01,
+        0.01,
+        0.062
+      ],
+      "roughness": 1.0,
+      "metallic": 1,
+      "vertices": 560,
+      "triangles": 532,
+      "sha256": "7791123e67fcc8fd8860b7afc19b1807d5e6eba4bbbbeb78cd286f69167aac75"
+    },
+    {
+      "name": "Room set table shade",
+      "file": "mesh_182",
+      "category": "environment",
+      "color": [
+        0.008,
+        0.01,
+        0.01,
+        0.062
+      ],
+      "roughness": 1.0,
+      "metallic": 1,
+      "vertices": 7000,
+      "triangles": 4004,
+      "sha256": "ea8c4f1b1d6fdd84f6413eae09342a20ac4c6060f73835b31ca49ff9a784d52a"
+    },
+    {
+      "name": "Room set table basin",
+      "file": "mesh_183",
+      "category": "environment",
+      "color": [
+        0.1,
+        0.3,
+        0.33,
+        1.0
+      ],
+      "roughness": 0.34,
+      "metallic": 0.9,
+      "vertices": 2212,
+      "triangles": 3840,
+      "sha256": "5de07a15184ee40ba8ce0b263952ed797e86f2515c29ea41f5e5b59db4c00919"
+    },
+    {
+      "name": "Room drip tubing",
+      "file": "mesh_184",
+      "category": "environment",
+      "color": [
+        0.4,
+        0.44,
+        0.43,
+        1.0
+      ],
+      "roughness": 0.26,
+      "metallic": 0,
+      "vertices": 780,
+      "triangles": 1256,
+      "sha256": "b9429d8c616b1112daa861d2ba97fc60bd033a0fe4b825a4d617c5e9838d5991"
+    },
+    {
+      "name": "Room trolley mat",
+      "file": "mesh_185",
+      "category": "environment",
+      "color": [
+        0.012,
+        0.013,
+        0.014,
+        1.0
+      ],
+      "roughness": 0.97,
+      "metallic": 0,
+      "vertices": 696,
+      "triangles": 348,
+      "sha256": "b13d9100bf3af352b5096d259d52e2566c82602499681ec2e28876ebc80be58c"
+    }
+  ],
+  "anaesthesia_source": "tools/ct_splenectomy/anaesthesia_station.py: own parametric model, not part of the preserved scene; display only",
+  "breathing_ports_unity_m": [
+    0.47624,
+    -0.227,
+    1.10132,
+    0.49613,
+    -0.227,
+    1.02177
+  ],
+  "breathing_port_directions": [
+    -0.85875,
+    -0.5001,
+    -0.11159,
+    -0.81023,
+    -0.5001,
+    -0.30566
+  ],
+  "monitor_cable_ports_unity_m": [
+    0.76198,
+    0.61954,
+    0.93722,
+    0.78839,
+    0.61564,
+    0.94589
+  ],
+  "room_source": "tools/ct_splenectomy/operating_room.py: own parametric models, not part of the preserved scene; display only",
+  "clock_centre_unity_m": [
+    2.471,
+    1.4009,
+    -0.2
+  ]
+}

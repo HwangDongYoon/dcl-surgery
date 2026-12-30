@@ -1,0 +1,77 @@
+{
+ "_src": "real.py EXPORT, issue #178. Units metres; Unity patient-local frame (see export_unity.py header).",
+ "shape_json": "shape_g9.json",
+ "hair_json": "hair_g7.json",
+ "coat_json": "coat_g5.json",
+ "pose_json": "surg_g9.json",
+ "skin": {
+  "vertices": 476052,
+  "triangles": 813600,
+  "bounds_m": [
+   [
+    -0.2612999975681305,
+    0.0020000000949949026,
+    -0.8216000199317932
+   ],
+   [
+    0.2612999975681305,
+    0.29260000586509705,
+    0.5692999958992004
+   ]
+  ],
+  "texture": 4096
+ },
+ "eyes": {
+  "vertices": 2446,
+  "triangles": 4416
+ },
+ "fibres": {
+  "strands": 300000,
+  "points_per_strand": 7,
+  "radius_root_m": 0.00012,
+  "radius_tip_m": 4e-05,
+  "colour": "Chiang 2016 inverse colour mapping of the Cycles melanin parameters (hair_rgb in export_unity.py); approximation, compare against Cycles renders"
+ },
+ "realtime_grade": {
+  "skin_gain_srgb": [
+   1.1,
+   1.25,
+   1.65
+  ],
+  "fibre_gain_srgb": [
+   1.85,
+   1.96,
+   2.25
+  ],
+  "white_fade": [
+   0.45,
+   0.85
+  ],
+  "note": "export_unity.grade_skin/grade_fibres"
+ },
+ "hashes": {
+  "eye_albedo.png": "0f542dfb74b245b43cf3f1c1d12e5eaa6cd75defc745d7bea5c668e26786b5e5",
+  "eyes.bytes": "5d696bd108c2c99372f88f7cbeaf2529d26959bd83bd2f5cc186b66a66b351ec",
+  "fibres.bytes": "66b5f60724c67dfc70b1e4197d88b59639db8df2239c5eab8f6923e05ee83d38",
+  "skin.bytes": "e41ba5a82b78516e845bc53508485839a7a176b7b5b7716cb1af526a8098f1ca",
+  "skin_albedo.png": "7b422edca7d2dadaacbd34be38c8e664b28e3a73e0eb647983f7819b773ef7f7",
+  "ties.json": "781acf03cd24d4329acf7b6f55a5c63a3f01c176b4e21a98cdea5e18fec84035"
+ },
+ "weight_sag": {
+  "_src": "sag.py (PR #244 review: golden rests on a flat table)",
+  "fade_m": null,
+  "half_x_m": 0.2,
+  "trunk_z_m": [
+   -0.7,
+   0.3
+  ],
+  "taper_m": 0.06,
+  "lift_m": 0.002,
+  "head_drop_m": 0.0461,
+  "max_drop_m": 0.0893
+ },
+ "remap": {
+  "_src": "2026-12-16 golden limb flex (#225 POSTF13 p0): the surg_g9 export was carried onto the committed surg_p7 vertex layout with remap_pose.py before sag.py, so the tied UVs, skin_albedo.png and both ultrasound poses (remapped to that layout) stay valid unchanged.",
+  "layout_from_pose_json": "surg_p7.json"
+ }
+}

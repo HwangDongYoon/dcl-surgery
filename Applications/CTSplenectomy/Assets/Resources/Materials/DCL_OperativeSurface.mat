@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: DCL_OperativeSurface
+  m_Shader: {fileID: 4800000, guid: 8fa8e62ce1be44a49b0b17f5dadcf1d3, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _IncisionMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LampCube:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MovedWound:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Serosa:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SerosaVessels:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Anatomy: 0
+    - _Blood: 0
+    - _BloodLeast: 0
+    - _CavityBackdrop: 0
+    - _CavityDepth: 1
+    - _CavityShade: 1
+    - _EdgeMix: 0
+    - _FibreContrast: 0
+    - _FibreFrequency: 1
+    - _FieldZ: 0
+    - _Film: 0
+    - _Gap: 0
+    - _Glossiness: 0
+    - _HoleCount: 0
+    - _IsOrgan: 0
+    - _LampGlint: 0
+    - _Layer: 0
+    - _Linea: 0
+    - _LobuleSize: 1
+    - _MovedWoundEnabled: 0
+    - _Muscle: 0
+    - _NonuniformWound: 0
+    - _OrganMottle: 0
+    - _OrganMottleScale: 1
+    - _ScatterWrap: 0
+    - _SeamWidth: 0
+    - _SeptumWidth: 0
+    - _Sheen: 0
+    - _StrandCount: 0
+    - _Tissue: 0
+    - _Unclipped: 0
+    - _VesselScale: 1
+    - _VesselStrength: 0
+    - _WetVariation: 0
+    - _WindowSlope: 0
+    m_Colors:
+    - _AboveColor: {r: 1, g: 1, b: 1, a: 1}
+    - _BelowColor: {r: 1, g: 1, b: 1, a: 1}
+    - _BloodColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _FilmColor: {r: 1, g: 0, b: 0, a: 1}
+    - _GapColor: {r: 0, g: 0, b: 0, a: 1}
+    - _GapWidth: {r: 0.002, g: 0.009, b: 0, a: 0}
+    - _HoleColor: {r: 0, g: 0, b: 0, a: 1}
+    - _LampPatch: {r: 0, g: 0, b: 0, a: 0}
+    - _LineaColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MovedWoundRange: {r: 0, g: 0, b: 0, a: 0}
+    - _MuscleBand: {r: 0, g: 0, b: 0, a: 0}
+    - _MuscleColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Relief: {r: 0, g: 0, b: 0, a: 0}
+    - _ScatterColor: {r: 0, g: 0, b: 0, a: 0}
+    - _SeptumColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SerosaForm: {r: 0, g: 0, b: 0, a: 0}
+    - _SerosaSize: {r: 0, g: 0, b: 0, a: 0}
+    - _SheenColor: {r: 1, g: 1, b: 1, a: 1}
+    - _VesselColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Window: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

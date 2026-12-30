@@ -1,0 +1,17 @@
+{
+ "_src": "tail_tip.py input, 2026-12-26 (review of stage 4: single strands reached 180 mm past the end of the golden's tail and over the table end, like drawn lines). Visual assumptions judged on player pictures, not measured on a dog; clinicalValidation=false.",
+ "_past": "Metres that the longest strand may reach past the end of the tail's skin, along the tail. A strand that reached o past the end now reaches p*(1-exp(-o/p)), where p is its own share of past_m, so the plume runs out softly.",
+ "past_m": 0.075,
+ "_least": "Least share of past_m that a single strand gets; the shares are drawn evenly between this and 1 with the given seed.",
+ "past_least": 0.2,
+ "seed": 7,
+ "_side": "Metres from the line of the tail up to which hair stands out to the side unchanged, and the further metres that the widest hair can reach.",
+ "side_m": 0.06,
+ "side_soft_m": 0.03,
+ "_end": "Metres of tail skin before its end that give the direction of the tail in each pose, and the reach around that line in which strands belong to the plume.",
+ "end_m": 0.05,
+ "near_m": 0.12,
+ "_tail": "Roots nearer to the midline than tail_x_m and further back than tail_z_m (metres; the tail lies alike in all three poses) are the tail; the same limits as in unkink_k1.json.",
+ "tail_x_m": 0.05,
+ "tail_z_m": -0.47
+}

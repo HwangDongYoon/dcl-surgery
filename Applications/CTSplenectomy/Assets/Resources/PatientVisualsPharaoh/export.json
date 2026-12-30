@@ -1,0 +1,108 @@
+{
+ "_src": "real.py EXPORT, issue #178. Units metres; Unity patient-local frame (see export_unity.py header).",
+ "shape_json": "shape_s64.json",
+ "hair_json": "hair_c220.json",
+ "coat_json": "coat_c17.json",
+ "pose_json": "surg_p9.json",
+ "skin": {
+  "vertices": 508656,
+  "triangles": 863622,
+  "bounds_m": [
+   [
+    -0.3195,
+    0.0006,
+    -0.7813
+   ],
+   [
+    0.3195,
+    0.3405,
+    0.5954
+   ]
+  ],
+  "texture": 4096
+ },
+ "eyes": {
+  "vertices": 14706,
+  "triangles": 28416
+ },
+ "fibres": {
+  "strands": 300000,
+  "points_per_strand": 4,
+  "radius_root_m": 7e-05,
+  "radius_tip_m": 2e-05,
+  "colour": "Chiang 2016 inverse colour mapping of the Cycles melanin parameters (hair_rgb in export_unity.py); approximation, compare against Cycles renders"
+ },
+ "realtime_grade": {
+  "skin_gain_srgb": [
+   1.55,
+   1.9,
+   1.9
+  ],
+  "fibre_gain_srgb": [
+   1.9,
+   1.75,
+   2.1
+  ],
+  "white_fade": [
+   0.45,
+   0.85
+  ],
+  "note": "export_unity.grade_skin/grade_fibres"
+ },
+ "hashes": {
+  "eye_albedo.png": "524eb5557046d10baa6e9af57ea2808d973093c1d7e53af19946992d9fe74ab6",
+  "eyes.bytes": "fb3a7798b6a940a0976531c74949cb12bda73b59f7bb2a6a2cea9b959798a4e0",
+  "fibres.bytes": "e601982d847b53bda7ea036057d525fa258fb916a0590b40b027f6c44b1d72d8",
+  "skin.bytes": "5baed43062e8d65779464be3aff5547333094d2a68660fa096342dd022413974",
+  "skin_albedo.png": "18ca26cd8e423d9c9adc5b2e47685abf3e8fb41ad84c04d991b1be05ea99a2bd",
+  "ties.json": "a7f8e56fe2907083cd55acb58d11cb4b2bc9d575b9fa0bf668c30761e2b99d68",
+  "eye_gloss.png": "81315ccc7503037adffe65089b276038db2831f8ab272ef5788213ef2d959c02"
+ },
+ "eye_lids": {
+  "_src": "eye_lids.py: half-open lids over the exported eyeballs; eyes.bytes, eye_albedo.png and eye_gloss.png rewritten, no skin or coat point changed",
+  "eye_json": "eye_l2.json",
+  "coat_json": "coat_c17.json"
+ , "rim_json": "eye_rim.json"},
+ "stray_white": {
+  "recoloured_in_all_poses": 12929,
+  "note": "tools/pharaoh_patient/stray_white.py"
+ },
+ "fold_hair": {"_src": "fold_hair.py fold_f1.json: hair on inside-out skin folds, fibres.bytes of all three poses", "strands": 2192},
+ "star_edge": {"_src": "star_edge.py star_s1.json", "strands_recoloured": 1001},
+ "groin_shade": {"_src": "groin_shade.py: vertex normals of groin and flank turned toward their neighbours; no point moved", "json": "groin_shade.json", "poses": {"tied": {"points": 51430, "turned_deg_p50_p95_max": [2.5, 11.1, 20.1]}, "Poses/dorsal_relaxed/": {"points": 68062, "turned_deg_p50_p95_max": [2.4, 12.3, 20.1]}, "Poses/lateral/": {"points": 59586, "turned_deg_p50_p95_max": [2.1, 10.2, 20.1]}}},
+ "rope_fit": {"_src": "rope_fit.py: ropes along the outline of the limb, hair pressed under them", "json": "rope_fit.json", "ties": {"fore+x": {"ring_radius_mm_min_max": [16.3, 24.5], "round_ring_was_mm": 21.2, "strands": 2073, "hair_height_under_rope_mm_p90": [1.9, 0.2]}, "fore-x": {"ring_radius_mm_min_max": [16.2, 24.6], "round_ring_was_mm": 21.3, "strands": 2069, "hair_height_under_rope_mm_p90": [1.8, 0.2]}, "hind+x": {"ring_radius_mm_min_max": [13.6, 26.6], "round_ring_was_mm": 19.7, "strands": 2132, "hair_height_under_rope_mm_p90": [1.7, 0.2]}, "hind-x": {"ring_radius_mm_min_max": [13.6, 26.6], "round_ring_was_mm": 19.7, "strands": 2125, "hair_height_under_rope_mm_p90": [2.1, 0.2]}}},
+ "paw_pads": {"_src": "paw_pads.py pharaoh paw_j1.json: dark pads in skin_albedo.png, hair between them first in fibres.bytes of all three poses", "strands": 6798, "coat strands ended at a pad": 533},
+ "nose_tidy": {"_src": "nose_tidy.py nose_tidy.json: unbaked texels filled and nostrils in the leather colour in skin_albedo.png, hair on the nose leather taken away in all three poses", "texels_filled": 0, "texels_in_nostrils": 4678, "strands_removed": 258},
+ "groin_fold": {"_src": "groin_shade.py: vertex normals of groin and flank turned toward their neighbours; no point moved", "json": "groin_fold.json", "poses": {"tied": {"points": 39195, "turned_deg_p50_p95_max": [1.8, 25.0, 178.9]}, "Poses/dorsal_relaxed/": {"points": 27182, "turned_deg_p50_p95_max": [1.4, 13.7, 177.2]}, "Poses/lateral/": {"points": 36537, "turned_deg_p50_p95_max": [1.1, 17.8, 178.7]}}},
+ "chest_fold": {"_src": "groin_shade.py: vertex normals of groin and flank turned toward their neighbours; no point moved", "json": "chest_fold.json", "poses": {"tied": {"points": 104822, "turned_deg_p50_p95_max": [2.9, 14.7, 69.8]}, "Poses/dorsal_relaxed/": {"points": 186324, "turned_deg_p50_p95_max": [3.7, 14.5, 70.0]}, "Poses/lateral/": {"points": 186296, "turned_deg_p50_p95_max": [3.3, 12.8, 69.9]}}},
+ "nose_leather": {"_src": "nose_leather.py nose_leather_pharaoh.json: colour and border of the nose leather in skin_albedo.png", "leather_texels": 4453, "border_texels": 637, "leather_srgb_before": [153.0, 117.0, 87.0], "leather_srgb_after": [166.0, 110.0, 78.0]},
+ "tail_edge": {"_src": "star_edge.py tail_s1.json", "strands_recoloured": 69},
+ "star_tone": {"_src": "star_edge.py star_tone.json", "texels": 17893},
+ "tail_tone": {"_src": "star_edge.py tail_tone.json", "texels": 2497},
+ "paw_form": {"_src": "paw_form.py pharaoh paw_form.json"},
+ "star_tone_2": {"_src": "star_edge.py star_tone2.json", "texels": 17893},
+ "iv_site": {"_src": "iv_site.py: short hair and limb outlines for the catheter tape", "json": "iv_site.json", "leg": "fore+x", "middle": [0.19941, 0.22776, 0.43667], "outline_mm_min_max": [[22.4, 25.8], [20.2, 23.4], [17.9, 21.4]], "strands": 6465, "hair_length_mm_p50_before_in_the_cut": 5.9, "hair_height_under_tape_mm_p50_p90_p99": [0.1, 0.1, 0.2]},
+ "flank_fold": {"_src": "groin_shade.py: vertex normals of groin and flank turned toward their neighbours; no point moved", "json": "flank_fold.json", "poses": {"tied": {"points": 9016, "turned_deg_p50_p95_max": [1.2, 5.0, 164.4]}, "Poses/dorsal_relaxed/": {"points": 14383, "turned_deg_p50_p95_max": [0.9, 10.4, 173.6]}, "Poses/lateral/": {"points": 11842, "turned_deg_p50_p95_max": [1.2, 7.9, 159.3]}}},
+ "nostrils": {"_src": "nostril.py nostril_pharaoh.json: points and normals of the nose in all poses, skin_albedo.png", "points_moved": 8210, "moved_mm_max": 10.91, "lip_texels": 32930},
+ "mouth_lining": {"_src": "mouth_lining.py mouth_lining.json: skin_albedo.png and strands inside the mouth, all poses", "lining_mm2": 10136, "strands_out": 6013},
+ "nose_hair": {"_src": "nose_hair.py nose_hair.json: strands rooted on the nose leather, all poses", "strands_out": 209, "leather_and_coat_srgb": [[166.0, 110.0, 78.0], [153.0, 90.0, 47.0]]},
+ "lay_even": {"_src": "lay_even.py lay_even.json: direction of the strands between the eyes, all poses", "strands_laid": 8400, "order_before": 0.817, "order_after": 0.993},
+ "skin_room": {"_src": "skin_room.py skin_room.json", "pieces": 12787, "mm_per_texel_head": 0.263, "mm_per_texel_body": 0.526},
+ "under_coat": {"_src": "under_coat.py under_coat_room.json", "texels": 5327379},
+ "nose_edge": {"_src": "nose_edge.py nose_edge.json: border of the nose leather in skin_albedo.png", "texels": 98456, "leather_srgb": [164.0, 109.0, 77.0], "old_border_mm": 12.1},
+ "carpal_pad": {"_src": "carpal_pad.py carpal_pad.json: bare leather on the carpal pads", "texels": 3095, "strands_out": 111, "strands_ended": 40},
+ "chin_hair": {"_src": "chin_hair.py chin_hair.json: short hair on the bare front of the lip", "strands": 947, "texels": 5016, "tone_srgb": [147.0, 88.0, 47.0]},
+ "flank_ridge": {"_src": "groin_shade.py: vertex normals of groin and flank turned toward their neighbours; no point moved", "json": "flank_ridge.json", "poses": {"tied": {"points": 19282, "turned_deg_p50_p95_max": [2.6, 11.6, 124.8]}, "Poses/dorsal_relaxed/": {"points": 27027, "turned_deg_p50_p95_max": [2.5, 20.5, 84.8]}, "Poses/lateral/": {"points": 22890, "turned_deg_p50_p95_max": [2.3, 14.4, 37.6]}}},
+ "paw_lay": {"_src": "tail_lay.py paw_lay.json: hair that stood off the lay turned toward it", "strands": 11759, "_parts": "parts of strands further off the lay than turn_deg before and after, and strands whose tip moved over 5 mm", "tied": [6744, 0, 380], "dorsal_relaxed": [5043, 0, 311], "lateral": [4971, 0, 300]},
+ "pad_grain": {"_src": "pad_grain.py pad_grain.json: leather grain on the pads of the soles", "texels": {"fore+x": 39491, "fore-x": 39497, "hind+x": 10178, "hind-x": 11212}},
+ "sheath_form": {"_src": "sheath_form.py sheath_form.json: round sheath in the tied pose", "points": 25884, "moved_mm_p50_max": [1.6, 17.4], "strands": 1078},
+ "dew_claw": {"_src": "dew_claw.py dew_claw.json: claw on the first digit of the forepaws", "points_added": 450},
+ "pad_fringe": {"_src": "pad_fringe.py pad_fringe.json: hair over the edge of the carpal pads", "strands": 111},
+ "tail_taper": {"_src": "tail_taper.py tail_taper.json: thicker root of the tail, tail on the table", "points": 8683, "strands": 5078, "length_m": 0.341},
+ "skin_unfold": {"_src": "skin_unfold.py: skin folded over itself by the pose laid open (N834, N835)", "json": "skin_unfold.json", "poses": {"tied": {"folded_before": 921, "folded_after": 39, "rounds": 5, "points_moved": 11544, "moved_mm_p50_p95_max": [1.4, 5.94, 6.0], "hairs": 17036, "edge_mm": 2.4}, "Poses/dorsal_relaxed/": {"folded_before": 915, "folded_after": 100, "rounds": 5, "points_moved": 9382, "moved_mm_p50_p95_max": [1.71, 5.93, 6.0], "hairs": 10638, "edge_mm": 2.17}, "Poses/lateral/": {"folded_before": 1925, "folded_after": 42, "rounds": 5, "points_moved": 21798, "moved_mm_p50_p95_max": [0.93, 5.53, 6.0], "hairs": 12193, "edge_mm": 1.27}}},
+ "pose_coat": {"_src": "pose_coat.py: coats of the other poses carried over from the tied pose, strand n is one hair in every pose", "strands": 304505},
+ "star_edge_2": {"_src": "star_edge.py star_edge2.json", "strands_recoloured": 522},
+ "star_tone_3": {"_src": "star_edge.py star_tone3.json", "texels": 31135},
+ "toe_claw": {"_src": "toe_claw.py toe_claw.json", "points_added": 3600},
+ "skin_patch": {"_src": "skin_patch.py skin_patch.json", "points_added": 12722, "pieces": 168}
+}

@@ -1,0 +1,15 @@
+{
+ "_src": "skin_room.py input (N686, 2026-12-29). Used for the Pharaoh. Display only: declared assumptions judged on player pictures, not measured on a dog.",
+ "_head": "A piece of the skin picture counts as head when more than head_share of it lies within head_m of the tip of the nose, metres. The camera comes nearest there.",
+ "head_m": 0.25,
+ "head_share": 0.5,
+ "_finer": "How many times finer the head is drawn than the body. Plausible 1 to 3.",
+ "finer": 2.0,
+ "_gap": "Empty texels between two pieces, so that no piece takes the colour of its neighbour in the smaller copies of the picture.",
+ "gap_texels": 6,
+ "_calm": "The old grain of the under-coat, drawn at 0.77 mm per texel, is averaged away over this many old texels before the finer one is drawn. Only under hair.",
+ "calm_texels": 1.6,
+ "coat_m": 0.004,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/skin_room.py"
+}

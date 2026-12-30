@@ -1,0 +1,12 @@
+{
+ "_src": "star_edge.py input, 2026-12-28 (N355). Look of the skin under the white hair; visual assumption judged on player pictures, not measured on a dog.",
+ "_values": "Name of the entry in export.json; box in the patient frame, metres; saturation of tan and white texels; factor on the sRGB colour of the white texels, towards the cream of the white strands (mean sRGB 0.96, 0.86, 0.77).",
+ "entry": "star_tone",
+ "box_m": [
+  [-0.12, 0.15, 0.17],
+  [0.12, 0.3, 0.42]
+ ],
+ "tan_saturation": 0.5,
+ "white_saturation": 0.15,
+ "white_tone": [1.02, 0.94, 0.86]
+}

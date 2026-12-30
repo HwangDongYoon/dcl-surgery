@@ -1,0 +1,33 @@
+{
+ "_src": "star_edge.py input, 2026-12-29 (N355), after star_tone2.json: seen from the head the outline of the star was still a pentagon with straight sides. Wider and longer streaks than star_s1.json. Visual assumptions judged on player pictures, not measured on a dog.",
+ "_values": "Box around the star in the patient frame (x left, y up, z head), metres; saturation of tan and white texels; width of the soft edge and of the mean for the pure white and tan beside it (standard deviations), metres; texels sampled for the share of white; painted hairs, their length and half width in metres; hairs averaged per texel; share of the painted hairs against an even blend; steepness of the edge. grain: the skin picture keeps its own hairs and only the colour changes; shortest painted hair as a share of hair_m. near_m: radius, metres, of the mean brightness the grain is measured against; least and most: limits of that grain as a factor.",
+ "box_m": [
+  [
+   -0.12,
+   0.15,
+   0.17
+  ],
+  [
+   0.12,
+   0.3,
+   0.42
+  ]
+ ],
+ "tan_saturation": 0.52,
+ "white_saturation": 0.36,
+ "soft_m": 0.012,
+ "colour_m": 0.012,
+ "samples": 9000,
+ "hairs": 60000,
+ "hair_m": 0.026,
+ "width_m": 0.0008,
+ "top": 4,
+ "streaks": 0.65,
+ "contrast": 1.3,
+ "entry": "star_edge_2",
+ "grain": true,
+ "shortest": 0.2,
+ "near_m": 0.005,
+ "least": 0.7,
+ "most": 1.25
+}

@@ -1,0 +1,19 @@
+{
+ "_src": "fold_hair.py input, 2026-12-26. Same values for both patients. Visual assumptions judged on player pictures, not measured on a dog.",
+ "_views": "Directions from which a strip counts as seen (x to the patient's left, y up, z to the head): above, head end, both sides, tail end.",
+ "views": [[0, 1, 0], [0, 0.6, 0.8], [0.7, 0.7, 0], [-0.7, 0.7, 0], [0.5, 0.6, 0.6], [-0.5, 0.6, 0.6], [0, 0.7, -0.7], [0.8, 0.3, 0.5], [-0.8, 0.3, 0.5]],
+ "_values": "Cosine by which a triangle must be turned away; smallest strip in m2; coat beside a strip within metres; least strands per m2 there; strands per area against that coat (the coat lies away from the fold on both sides like a parting, so the strip is covered only by the roots on it); longest strand in metres; shortest as a share of that; neighbours for the direction; share by which the direction varies; height of the tip as a share of the length; greatest height in metres of skin over the strip that the hair lies on.",
+ "turned_cos": 0.15,
+ "strip_from_m2": 0.0001,
+ "beside_m": 0.012,
+ "coat_from_per_m2": 100000,
+ "dense": 10,
+ "max_m": 0.008,
+ "_of_coat": "Longest strand as a share of the coat strand it takes its colour from, where that is more than max_m (golden armpit, 2026-12-26: 48 mm coat). Shorter coats keep max_m.",
+ "of_coat": 0.6,
+ "short": 0.5,
+ "neighbours": 40,
+ "uneven": 0.25,
+ "rise": 0.12,
+ "over_m": 0.006
+}

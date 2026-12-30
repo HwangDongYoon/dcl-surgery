@@ -1,0 +1,85 @@
+{
+ "q": {
+  "mandible": -15.0,
+  "scapula_L_extend": -30,
+  "scapula_R_extend": -30,
+  "shoulder_L_extend": -40,
+  "shoulder_R_extend": -40,
+  "elbow_L": -75,
+  "elbow_R": -75,
+  "wrist_L": -50,
+  "wrist_R": -50,
+  "hip_L_extend": 25,
+  "hip_R_extend": 25,
+  "knee_L": 10,
+  "knee_R": 10,
+  "ankle_L": 10,
+  "ankle_R": 10,
+  "C_7_extend": 35.4,
+  "C_5_extend": 11.2,
+  "C_3_extend": 18.3,
+  "C_1_extend": -11.4,
+  "atlas": 30.0,
+  "hip_L_abduct": -25,
+  "hip_R_abduct": -25,
+  "scapula_L_abduct": 20,
+  "shoulder_L_supinate": -30,
+  "scapula_R_abduct": 20,
+  "shoulder_R_supinate": -30,
+  "scapula_L_supinate": 20,
+  "scapula_R_supinate": 20,
+  "Ca_1_extend": -1,
+  "Ca_3_extend": -1,
+  "Ca_5_extend": -1,
+  "Ca_7_extend": -1,
+  "Ca_9_extend": -1,
+  "Ca_11_extend": -1,
+  "Ca_13_extend": -1,
+  "Ca_15_extend": -1,
+  "Ca_17_extend": -1,
+  "Ca_19_extend": -1,
+  "Ca_21_extend": -1,
+  "L_1_extend": 8,
+  "L_3_extend": 8,
+  "L_5_extend": 8,
+  "L_7_extend": 8
+ },
+ "root_rot": [
+  180,
+  0,
+  0
+ ],
+ "shots": [
+  [
+   "surg_top",
+   [
+    0.0,
+    -0.02,
+    1.9
+   ],
+   "body",
+   50
+  ],
+  [
+   "surg_side",
+   [
+    0.0,
+    -2.2,
+    0.25
+   ],
+   "body",
+   55
+  ],
+  [
+   "surg_34",
+   [
+    0.9,
+    -1.4,
+    0.9
+   ],
+   "body",
+   50
+  ]
+ ],
+ "_src": "2026-12-07 issue #178 surgical dorsal recumbency for celiotomy: forelimbs tied extended cranially, hindlimbs extended caudally and slightly abducted (standard positioning for ventral midline celiotomy; Fossum, Small Animal Surgery, 5th ed., positioning chapter). Joint angles are declared visual assumptions within the model's joint ranges, judged on renders. p3: forelimb joints chosen by an FK search (scapula -30, shoulder -30, elbow -10, scapula abduct 20, shoulder supinate -30) for the carpus furthest cranial, lateral to the neck (y >= 0.09 m) and nearest the table; hindlimb hip extend 60, knee 10, ankle 10, abduct -25. p4 (after the p3 render: forelimbs crossed over the throat, tail curled up): forelimbs searched for the carpus 0.15-0.21 m lateral (forearm >= 0.10 m) and furthest cranial/nearest the table (scapula -30, shoulder -40, elbow -20, scapula abduct 20, scapula supinate 20, shoulder supinate -30); tail extend 4 deg per odd caudal joint puts the tip level with the back on the table. p5 (after the p4 side render: pelvis 12 cm off the table, lumbar arched): lumbar L_1/3/5/7_extend 8 deg each raises the pelvis origin 0.096 m toward the table in the FK; hip extend 25 keeps the toe-to-pelvis height of p4; tail -1 deg per odd caudal joint keeps the tail level with the pelvis. p6 (after the p5 app run: the cranial quarter drape stretched 15.9% over forelimbs standing about 0.17 m above the table): FK search with the elbow kept at -40 deg or straighter for the forearm and carpus nearest the table, carpus cranial of the skull and >= 0.10 m lateral: scapula extend -30, shoulder -40, elbow -40, scapula abduct 20, scapula supinate 25, shoulder supinate 10; carpus 0.09 m nearer the table than p5. p7 (p6 made the cranial drape stretch worse, 17.1%; the app view showed the muzzle standing about 0.25 m above the table): forelimbs back to p5; neck searched (5 deg grid inside the model ranges) for the skull long axis nearest 15 deg above the table with the skull origin kept within 1 cm of its p6 rest on the table: C_7 35.4, C_5 11.2, C_3 18.3, C_1 -11.4, atlas 30; muzzle angle 53 -> 23.5 deg (FK). | g9 (golden only, 2026-12-16, #225 POSTF13 p0 overview, user decision: flex the tied forelimbs): the golden's extended fore paws reached 1.9 cm past the head end of the 1.45 m table (DCL_PATIENT_TABLE_SPAN zMaxPast=0.019). Elbow -20 -> -75 and carpus 0 -> -50 (dog.xml ranges -100..30 and -110..10) bring the fore paws behind the muzzle (cranial skin extreme 0.614 -> 0.569 m, patient-local), which sits 2.5 cm inside the table end. Hind limbs unchanged: their skin ends 3.4 cm inside the caudal end, and flexing the stifle/hock lifts the whole posed body (lowest-point rest) by about 5 cm, which would move the CT fit. Declared visual assumptions inside the model ranges."
+}

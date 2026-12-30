@@ -1,0 +1,309 @@
+{
+ "_provenance": "Declared engineering assumptions for a visual exterior trial (clinicalValidation=false). Target words from FCI-St. 248 (2026); magnitudes are visual assumptions checked by independent image evaluation, not measurements. Rest-space metres on dm_control dog_skin.skn. Positions measured from the skin and dog.xml in this folder (2026-11-26).",
+ "mouth": {
+  "_src": "evaluator: sculpted open 'smile'; dog.xml mandible already at -15 deg limit. Hinge = jaw body pos + mandible joint pos from dog.xml. c3: -9 deg (evaluator: drooping open lip gap). c28: every eval 'thin smiling slit': -12 deg",
+  "hinge_m": [
+   0.306,
+   0.0,
+   0.686
+  ],
+  "extra_close_deg": -12.0
+ },
+ "nose": {
+  "_src": "evaluators p1-p6: cone nose, then flat 'pig snout' disc when blunted harder. Assumption: reduce protrusion of the last 12 mm by 40%. c5: evaluator 'bulbous nose knob': keep 0.45",
+  "blunt_depth_m": 0.012,
+  "blunt_keep": 0.45
+ },
+ "foreface": {
+  "_src": "FCI 'Foreface slightly longer than skull ... blunt wedge'. Stop x from eye centre 0.368 + 12 mm. Stretch, taper: visual assumption. c4: evaluator 'rat snout tapering to a point'; FCI 'blunt wedge': no width taper, slightly deeper tip. c6: blind eval c5 'narrow pinched tube; real muzzle stays deep to the end': widen 12% and deepen 15% toward the tip. c19: Laplacian relax of the foreface (30 iterations, lambda 0.5) against bridge lumps. c20: lower jaw 5 mm deeper toward the tip (evaluators: 'lower jaw barely there'), no width change (c17 width made a crease)",
+  "stop_x_m": 0.38,
+  "blend_m": 0.015,
+  "stretch": 1.42,
+  "tip_width": 1.12,
+  "tip_height": 1.15,
+  "axis_z_m": 0.645,
+  "tip_drop_m": 0.008,
+  "smooth_iters": 30,
+  "smooth_lambda": 0.5,
+  "chin_drop_m": 0.005
+ },
+ "eyelid": {
+  "_src": "FCI 'oval, moderately deep-set'. Lid ring radius from eyeball radius 8.5 mm. Strength: visual assumption",
+  "ring_r_m": 0.01,
+  "ring_w_m": 0.004,
+  "close": 0.4,
+  "widen": 0.2
+ },
+ "neck": {
+  "_src": "FCI 'Long, lean ... Clean throat line'. Spine points = dog.xml C_7, C_4, C_1 rest positions. Strength: visual assumption",
+  "spine_x_m": [
+   0.184,
+   0.226,
+   0.263
+  ],
+  "spine_z_m": [
+   0.502,
+   0.571,
+   0.677
+  ],
+  "depth_m": 0.05,
+  "width": 0.86,
+  "throat_lift_m": 0.008
+ },
+ "trunk": {
+  "_src": "FCI 'Chest deep, extending down to point of elbow. Ribs well sprung. Moderate cut up'. Measured: chest bottom 0.299 m, belly 0.322 m at x=-0.06 (almost no cut up). Magnitudes: visual assumption",
+  "mid_z_m": 0.42,
+  "bottom_z_m": 0.3,
+  "brisket_x_m": 0.06,
+  "brisket_s_m": 0.05,
+  "brisket_drop_m": 0.02,
+  "tuck_x_m": -0.15,
+  "tuck_s_m": 0.06,
+  "tuck_lift_m": 0.045,
+  "waist_width": 0.88,
+  "rib_spring": 1.05
+ },
+ "paw": {
+  "_src": "FCI 'well knuckled'; evaluator: mitten paws. Four digits = three grooves. Depth: visual assumption",
+  "groove_w": 0.12,
+  "groove_depth_m": 0.0015,
+  "above_z_m": 0.012
+ },
+ "head": {
+  "_src": "evaluator: head ~15% too small for the body (front view). FCI 'Skull long'. Pivot = skull-neck junction between dog.xml C_1 (0.263,0,0.677) and skull (0.341,0,0.695). Scale: visual assumption",
+  "pivot_m": [
+   0.29,
+   0.0,
+   0.69
+  ],
+  "scale": 1.13
+ },
+ "muscle": {
+  "_src": "evaluator p2: no thigh or shoulder mass. FCI 'Hindquarters strong and muscular, second thigh well developed; shoulder strong'. Outward offset along the skin normal, blended by bone weight. Magnitudes: visual assumption",
+  "bulge_m": {
+   "upper_leg": 0.005,
+   "lower_leg": 0.003,
+   "scapula": 0.007,
+   "upper_arm": 0.009,
+   "lower_arm": 0.005
+  }
+ },
+ "sculpt": {
+  "_src": "2026-11-27 user: '주둥이랑 다리 형상 다시 조각해봐'. Clay renders and slice measurements of shape_c28 (this folder): muzzle top line falls 6 cm over 14 cm while skull line is level; upper lip edge 1.2 cm above lower lip from x 0.43 to 0.49 (open slit); lower jaw ends 2.9 cm behind the nose; nose has no nostrils; pastern as wide as forearm; hock without point. Targets from FCI-St. 248 words ('foreface ... parallel', 'lips tight', 'well knuckled'), canine anatomy (carpus widest, metacarpus/metatarsus narrower, calcaneal tuber behind the hock, Achilles tendon). Magnitudes: visual assumptions, checked by blind image evaluation, not measurements. s3: blind A/B s2 vs c30 tied (3 vs 3, 3.5 vs 3); legs 'no visible difference' under 7 mm coat, so leg landmarks raised above coat length (carpus +18% width, accessory carpal 7 mm, calcaneal point 16 mm, pastern/metatarsus 0.7); nose less blunt (top lift 7 mm), deeper nostrils. s4: calcaneal point 16 mm read as a square spur in the posed side view: 9 mm, wider (t sigma 0.08).",
+  "muzzle": {
+   "x0_m": 0.4,
+   "top_lift_m": 0.007,
+   "lip_overlap_m": 0.001,
+   "lip_max_m": 0.014,
+   "jaw_x0_m": 0.42,
+   "jaw_extend_m": 0.014,
+   "nostril_x_m": 0.002,
+   "nostril_y_m": 0.009,
+   "nostril_z_m": 0.028,
+   "nostril_sigma_m": 0.0032,
+   "nostril_depth_m": 0.007,
+   "slit_x_m": 0.007,
+   "slit_y_m": 0.016,
+   "slit_z_m": 0.023,
+   "slit_sigma_m": 0.0018,
+   "slit_depth_m": 0.004,
+   "philtrum_depth_m": 0.0016,
+   "philtrum_sigma_m": 0.0014,
+   "philtrum_top_m": 0.04,
+   "nose_pull_keep": 0.7,
+   "nose_pull_x_m": 0.505,
+   "nose_pull_zmin_m": 0.636,
+   "_pull_src": "s28: every full-body evaluator: 'round pig-snout disc protruding from the muzzle end'. Milder pull than s17 (which folded between the nostrils): nose ahead of x 0.505 kept at 70 %.",
+   "_nose_src": "s36 (2026-11-30, user: 'nose looks like a mole'). Measured s34: leather spans lip+16..+53 mm, 42 mm wide, flat vertical front; nostrils 7 mm off midline at lip+22 mm (bottom 6 mm of the leather), sigma 2.4 mm. Declared visual assumptions (no measured canine nose dimensions): round the top-front edge back up to 8 mm (quadratic from lip+20 mm), nostrils at the leather's lower-mid height (lip+28 mm), 9 mm off midline, larger and deeper, comma slit sweeping laterally-down, philtrum groove over the full leather height. Range tried: round 0-12 mm.",
+   "nose_round_m": 0,
+   "nose_round_z0_m": 0.02,
+   "nose_round_len_m": 0.015,
+   "slit_steps": 5,
+   "pad_bulge_m": 0.002,
+   "pad_len_m": 0.008,
+   "nose_fwd_m": 0.007,
+   "nose_fwd_z_m": 0.03,
+   "nose_fwd_sz_m": 0.011,
+   "nose_fwd_sy_m": 0.02,
+   "nose_fwd_len_m": 0.012,
+   "_fwd_src": "2026-12-02 (all evaluators on F28: nose 'too flat in side view', should bulge forward over the upper lip). Declared visual assumption, not a measured canine dimension: domed forward push of the leather front, peak 7 mm at lip+30 mm (leather spans lip+16..+53 mm, measured s34), Gaussian sigma 11 mm vertical, 20 mm lateral (leather 42 mm wide), fading over the last 12 mm. Range tried 0-7 mm.",
+   "_round_off_src": "2026-12-02 s45: full-body evaluator read a dark brown crescent on the muzzle top of F29 as dirt. Hair length/radius changes (hair_c59, c60) left it; the same render with nose_round_m 0 removed it, so the top rounding caused it. The forward bulge (nose_fwd_m) keeps the nose from reading as a flat plate.",
+   "alar_bulge_m": 0.002,
+   "alar_x_m": 0.004,
+   "alar_y_m": 0.014,
+   "alar_z_m": 0.027,
+   "alar_sigma_m": 0.0025,
+   "_nr3_src": "2026-12-06 nose rubber round 3. Round 2 rk133/134: F52 7, s57 5 (deeper press, 1st in rk133 but last in rk134), c197 4, s57+c197 4. All four evaluators across rounds 1-2: nostril reads as a flat dark cut, no alar wing curling in. Observation (general canine anatomy): the alar fold is a rounded wing over the lateral slit. Declared visual assumptions, not measured: wing centre 4 mm behind the nose front, 14 mm off midline, lip+27 mm, sigma 2.5 mm; s60 bulge 2 mm + s57 deeper press."
+  },
+  "legs": [
+   [
+    "lower_arm",
+    "hand",
+    [
+     {
+      "op": "caudal",
+      "t": 0.25,
+      "s": 0.15,
+      "m": 0.006
+     },
+     {
+      "op": "scale",
+      "t": 0.8,
+      "s": 0.12,
+      "c": 0.75,
+      "l": 0.75
+     },
+     {
+      "op": "scale",
+      "t": 1.0,
+      "s": 0.05,
+      "c": 1.0,
+      "l": 1.18
+     },
+     {
+      "op": "caudal",
+      "t": 1.02,
+      "s": 0.05,
+      "m": 0.007
+     }
+    ]
+   ],
+   [
+    "hand",
+    "finger",
+    [
+     {
+      "op": "scale",
+      "t": 0.5,
+      "s": 0.25,
+      "c": 0.68,
+      "l": 0.7
+     }
+    ]
+   ],
+   [
+    "lower_leg",
+    "foot",
+    [
+     {
+      "op": "caudal",
+      "t": 0.35,
+      "s": 0.15,
+      "m": 0.006
+     },
+     {
+      "op": "scale",
+      "t": 0.8,
+      "s": 0.12,
+      "c": 0.72,
+      "l": 0.68
+     },
+     {
+      "op": "caudal",
+      "t": 0.97,
+      "s": 0.08,
+      "m": 0.009
+     }
+    ]
+   ],
+   [
+    "foot",
+    "toe",
+    [
+     {
+      "op": "scale",
+      "t": 0.5,
+      "s": 0.25,
+      "c": 0.75,
+      "l": 0.75
+     }
+    ]
+   ]
+  ],
+  "spur_flatten": {
+   "_src": "2026-11-28: every evaluator 'lumpy knob above the wrist like a growth'. Measured (rest space, s28): caudal outline x 0.125 above, 0.136 below, but 0.111 at z 0.08-0.09 m. Caudal side behind x 0.124 kept at 40 % between z 0.065 and 0.115: visual assumption",
+   "y_m": 0.055,
+   "yw_m": 0.035,
+   "z0_m": 0.065,
+   "z1_m": 0.115,
+   "x_back_m": 0.124,
+   "keep": 0.4
+  }
+ },
+ "landmarks": {
+  "_src": "2026-11-28: full-body evaluators fb13-fb16: 'boneless sausage torso, no ribs, shoulder blade, hip bones'. Lean sighthound landmarks: caudal ribs (~22 mm spacing, 1 mm), spine of scapula ridge (dog.xml scapula 0.12,0.02,0.555 toward shoulder joint/upper_arm 0.195,0.053,0.425, offset laterally to the skin), tuber coxae bump near pelvis (-0.308,0,0.476) dorsolateral. Positions from dog.xml/skin, magnitudes visual assumptions. s24: clay s23 ribs read as a regular washboard reaching the shoulder: only the caudal ribs (x -0.11..0), windowed, slanted 0.35, 0.7 mm. s25: F9 won both orders by 0.2; evaluators: ribs 'evenly spaced parallel stamped grooves that do not curve around the ribcage': slant 0.5, quadratic curve 4/m, spacing 25 mm, 0.8 mm. s26: ribs only showed as short stubs mid-flank (lateral mask limited to the widest band): mask from 0.3 of half-width with 0.45 ramp, z 0.31-0.49, 0.6 mm. 2026-12-05 s54-s56: rk119-124 evaluators: side-view rib stripes 'painted on skin' in every candidate; diagnostic c187 (all relief off) kept them, so they come from these sculpted ribs. Visual assumption; range amp 0-0.6 mm, lat_from 0.3-0.5. s54: amp 0.3 mm.",
+  "ribs": {
+   "x_min_m": -0.12,
+   "x_max_m": 0.0,
+   "z_min_m": 0.31,
+   "z_max_m": 0.49,
+   "spacing_m": 0.025,
+   "amp_m": 0.0003,
+   "slant": 0.5,
+   "curve": 4.0,
+   "lat_from": 0.3,
+   "lat_ramp": 0.45
+  },
+  "bumps": [
+   {
+    "_name": "spine of scapula",
+    "p0_m": [
+     0.105,
+     0.075,
+     0.535
+    ],
+    "p1_m": [
+     0.165,
+     0.085,
+     0.455
+    ],
+    "sigma_m": 0.007,
+    "amp_m": 0.0022
+   },
+   {
+    "_name": "tuber coxae",
+    "p0_m": [
+     -0.255,
+     0.055,
+     0.505
+    ],
+    "sigma_m": 0.012,
+    "amp_m": 0.004
+   }
+  ]
+ },
+ "prepuce": {
+  "_src": "Issue #178: the patient is a neutered male (the CT records no sex; user decision 2026-12-07 to model the prepuce caudal to the incision). User decision 2026-12-07: the orifice sits just caudal to the Pharaoh incision's caudal end, so the incision, closure and caches stay as they are; a real prepuce orifice lies nearer the umbilicus, so this placement is a deliberate teaching compromise. Incision caudal end at export z = 0.013 - 2 x 0.103 x 1.345 = -0.264 m (fit_p7: xiphoid z 0.013, cut.half_length 0.103, scale 1.345); rest x equals export z on the rigid torso (fit_ct.py). Sizes are declared visual assumptions for a 20-25 kg male dog (length about 10 cm, diameter about 3 cm), +/-30%, not measured from any dog. User decision 2026-12-08 (\"포피 크기 키워서 진행해\"), after the Windows operator review of PR #183 read the first prepuce (height 0.02 m, half width 0.016 m, half-ellipse section) as a small flat bump: the sheath is now 0.03 m high and 0.04 m wide. Mac Unity captures and Cycles close-ups the same day set the rest: (1) placement: the caudal drape window edge (export z about -0.2905, rest x about -0.228) lay on the dome and the cloth folded sharply up just behind its clamped edge, so the orifice moves to rest x -0.235, 1 cm caudal to that edge; (2) length: caudal of rest x about -0.30 (BONEPelvis ventral rest x -0.31 to -0.39) the posed skin turns over the pubic brim, and a sheath reaching past it folded into a box, so length_m is 0.07 (the visible cranial part of the sheath; its caudal part merges into the inguinal skin); (3) section: p=2 with edge_fillet 0.3 eases the sides into the body wall; (4) push 'ventral': per-vertex normals cross in the concave inguinal valley and creased the sheath, so every vertex moves straight ventrally; (5) ventral_ramp 0.3 replaces the hard normal z < -0.3 cut, which left a fold line on the sheath side. All sizes and these choices are declared visual assumptions for a 20-25 kg male dog, +/-30%, not measured from any dog.",
+  "orifice_x_m": -0.235,
+  "length_m": 0.085,
+  "height_m": 0.033,
+  "half_width_m": 0.011,
+  "ventral_ramp": 0.3,
+  "base_blend_m": 0.06,
+  "_base_blend_src": "User request 2026-12-08 (\"끝부분 검은 틈 다듬어\"): with base_blend_m 0.03 the sheath ended in a near-vertical caudal face where the posed skin turns over the pubic brim (midline drop about 5 cm per cm of export z), which rendered as a dark slit at the tip. 0.07 spreads the caudal fade so the drop is about 2.5 cm per cm and the slit becomes a soft crease; height, half width and length_m are unchanged. Also tried and rejected on Mac captures: capping the orifice dimple, a wider Pharaoh clipped field, the ventral fade and skin shadow casting (none changed the slit), and length_m 0.09 with this blend (slit returned). Declared visual assumption, not measured.",
+  "orifice_depth_m": 0.003,
+  "orifice_radius_m": 0.004,
+  "_gap": "Rest x is not export z here: the tied hip extension pulls the caudal belly skin caudally. Measured midline map rest x -> export z (export_unity PREPUCE_DIAG, p7): -0.22 -> -0.279, -0.21 -> -0.264, -0.32 -> -0.376, -0.33 -> -0.388. orifice_x_m -0.235 puts the orifice at about export z -0.30, about 1 cm caudal to the caudal drape window edge (about -0.2905 in the Pharaoh frame: incision end -0.264 plus (drape.aperture_z - cut.half_length) x 1.345) and 0.036 m caudal to the incision end.",
+  "refine_cuts": 3,
+  "refine_margin_m": 0.015,
+  "_round_tip_src": "User decision 2026-12-11 (\"마감을 더 둥글게 해야지\", relayed by the Windows operator after the s01-03 4x overview crops): the sheath end read as a slanted, pointed wedge. Measured cause on the p17 export: the 3 cm dome sat on the ~4 mm subdivided grid (median edge 4.0 mm, max 25.8 mm inside the sheath), so a few stretched triangles drew it as flat slanted facets. (1) refine_cuts 3 splits every edge whose two ends lie on ventral skin over the sheath footprint plus refine_margin_m 0.015 (real.py, before the shape edit; shape-preserving split of flat triangles, bone weights interpolated): about 1 mm edges there, skin 465165 -> 499479 export vertices. real.py smooths on the coarse edge graph and fills the new vertices from their coarse triangle, so no vertex outside the patch moves by more than 10 micrometres (refining with the fine graph moved skin by up to mm over +/-7 cm, and the Pharaoh wound-follow self-test failed at stage 6 with 0.49 mm). (2) fillet_sides_only: edge_fillet eases only the sides into the body wall, so the orifice end keeps its full dome instead of tapering to a toe. (3) arc_remap: after (1)-(2) the sheath wall still showed vertical streaks, because a height field on a half ellipse stands vertical at the rim and the wall got only a few tall sliver triangles. The vertex at footprint radius r now goes to radius sin(pi r/2) at height H cos(pi r/2) (the same half ellipse for profile_power 2), so the wall vertices spread along the arc; the spread moves skin at most about 4 mm within the footprint, faded like the height. Also tried for the streaks, no visible change: smoothing the ventral-mask normals, rigid posing of the sheath offset, a Loop-style bulge in the split, relaxing the patch skin. The dimple fades out at the rim instead of a hard r<1 cut. Tried and rejected on Mac Workbench and Unity captures: ease-out caudal rise with a 2.5 cm cap (rounder outline but the dark caudal shading grew back toward the #189 slit), a rounded plan-view caudal cap (no visible change on the coarse grid), a 3 mm shallower orifice (no visible change). Height, width, length, base_blend_m and the orifice are unchanged. Declared visual assumptions, not measured from any dog.",
+  "top_height_m": 0.025,
+  "fillet_m": 0.006,
+  "lip_height_m": 0.0,
+  "bare_cap": true,
+  "_tube_src": "Issue #196, user decision 2026-12-11 (\"더 고쳐야 해\", then \"실제 사진들 찾아서 모아보고 판단해서 수정\", relayed by the Windows operator): the round-ended sheath (p28) read as a low, short blister with a dark side crescent and a comb of dark dashes on the cranial rim. Photo references (operator, 2026-12-11, proportions only, no pixels used): Wikimedia Commons File:Balanoposthitis_canine_prepuce_discharge.jpg (K. Bell, CC BY 3.0, end-on view) and Front. Vet. Sci. 2025;12:1613411 Fig 1A (PMC12401979, CC BY, clipped dog in dorsal recumbency). Read from them: a distinct tube about 2.5-3 times as long as wide, near-parallel sides, standing off the belly about as high as wide; a rounded cranial end with a small round orifice facing cranially; the caudal end fading into the belly. shape.add_prepuce now builds a tube (_tube_profile: half-ellipse top half_width_m by top_height_m, short vertical wall, fillet_m into the body wall) with a round cap turned about a vertical axis; each footprint vertex maps to the profile point at the same arc-length fraction. Mac measurement (posed export against an export without the sheath, nearest-surface distance > 3 mm): the tied pose stretches this skin about 1.6 times sideways, so the rest half width 0.011 m and top 0.03 m give a posed sheath about 0.040 m wide (0.048 m with the fillet) and 0.035 m high, raised over about 0.075 m of export z before the skin turns over the pubic brim. Length: the caudal end over the pubic brim folds the posed skin (Mac proxy VERDICT-196c FAIL: black speckles and a dark crease there). Folded posed triangles (face normal against vertex normal) new against the no-sheath export: length_m 0.13 worse, 0.11 708, 0.095 68, 0.085 24 (none at the caudal end), so length_m 0.085 with base_blend_m 0.06; the visible length is set by the brim and stays about 2 times the width, short of the photo 2.5-3. Side shading (Mac proxy re-verify of b4fbee671, s01 before draping): the steep posed side sat in the tube's own shade, mean luminance 110 against about 179 for the earlier round dome at x1325-1370, y628-665. top_height_m 0.03 to 0.025, height_m 0.038 to 0.033 and fillet_m 0.0025 to 0.006 give a lower tube with a wider skirt; this measured 134 and kept the tube read, while top 0.02/height 0.028 measured 128 and read as a dome. Orifice: dimple orifice_radius_m 0.004 and depth 0.003 m, no raised lip (the 1 mm lip on a 3 mm dimple rendered as a cluster of dark dashes at the mesh resolution), at the most cranial point of the cap. bare_cap: real.py gives the cap no coat strands; the caudal coat flow ran along the cap's cranial normal and its strands stood off the rim as the dash comb. All values are declared visual assumptions from photo proportions, +/-30%, not measured from any dog; clinicalValidation=false."
+ },
+ "_src_s62": "2026-12-12 issue #212 body shape: blind 4-way rankings of dorsal surgical renders against s61 chose this moderate step (muscle bulge upper_leg 0.014, lower_leg 0.007, scapula 0.007, upper_arm 0.009, lower_arm 0.005 m; trunk tuck_lift 0.075 m, waist_width 0.82, brisket_drop 0.03 m) as 'lean and athletic' over s61 ('tube-like') and over two stronger steps (0.022-0.030 m thigh, tuck 0.11-0.13 m: 'swollen', 'wasp-like waist', skin creases). Declared visual assumptions judged on renders. Applied here: forelimb and shoulder muscle step only (scapula 0.007, upper_arm 0.009, lower_arm 0.005 m). Trunk and hindlimb stay at s61: every variant that changed them (s62b trunk; trunk at s61 with thigh 0.014 m) made the stage-6 exploration self-test find the wound wall 5.7e-5 to 4.3e-4 m off the pulled skin at a steep skin slope (0.48-0.67), against a 1e-6 m tolerance.",
+ "ear_drop": {
+  "_src": "2026-12-21 issue #212 item 4 (head and neck). In the tied dorsal recumbency of surg_p7 the erect Pharaoh pinna (FCI-St. 248 'very large, erect') pointed straight at the table: in the s62 export both ear tips were the lowest skin points (export y 0.000 at z 0.46, 4 cm below the lowest head skin) and read as horns poking through the vacuum positioner in the overview. A relaxed erect ear on a supine anaesthetised dog falls sideways onto the table beside the head. The pinna (unedited rest z > 0.74, |y| > 0.025, the coat mask real.py uses) is turned outward 60 deg about a cranio-caudal axis through (y +-0.05, z 0.74), blended over 0.06 m (0.02 m folded the root: 384 vs 74 adjacent-face folds over 90 deg in the ear box; #287 Mac verify) from the base so it bends instead of kinking; its size is unchanged (length 1, width 1). Posed result (export): ear tips 4.3 cm above the table beside the skull, nothing below the head skin. Angle and blend: declared visual assumptions chosen from Blender head renders of outward 55/60/65 deg and laid-back 80/100 deg variants (laid back hid most of the pinna under the neck and left a square stub); range 50-70 deg. Not measured from any dog; clinicalValidation=false.",
+  "pre_z_m": 0.74,
+  "pre_min_y_m": 0.025,
+  "blend_m": 0.06,
+  "base_z_m": 0.74,
+  "length": 1.0,
+  "width": 1.0,
+  "angle_deg": 60.0,
+  "pivot_y_m": 0.05,
+  "pivot_z_m": 0.74
+ }
+}

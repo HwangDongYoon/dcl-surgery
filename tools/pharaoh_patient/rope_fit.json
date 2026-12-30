@@ -1,0 +1,14 @@
+{
+ "_src": "Declared visual assumption (display only), work item N83: how close the limb ropes lie and how flat the coat is under them. No measurement.",
+ "_band": "Metres: thickness of one wrap, the value of tie.band_thickness in SurgeryProfile.json.",
+ "band_m": 0.008,
+ "_pad": "Metres of pressed hair between skin and rope.",
+ "pad_m": 0.0015,
+ "_press": "Share of its height over the skin that hair keeps under the wraps, and the metres beside them over which it rises to its full height again.",
+ "press": 0.12,
+ "rise_m": 0.02,
+ "_reach": "Metres along the limb from the tie within which the roots of pressed hair lie.",
+ "reach_m": 0.08,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/rope_fit.py"
+}

@@ -1,0 +1,17 @@
+{
+ "_src": "pad_grain.py input (N753 and the hard edge of N728, 2026-12-29), Pharaoh. Display only: declared assumptions judged on player pictures, not measured on a dog. Anatomy: the leather of a dog's pads is covered with small blunt cones.",
+ "near_m": 0.045,
+ "_near": "How far from the middle of a sole (paw_form.json) painted pads are looked for, metres.",
+ "dark": [0.2, 0.27],
+ "_dark": "Mean of the sRGB channels: below the first it is pad, above the second coat.",
+ "pad_srgb": [54, 46, 43],
+ "even": 0.75,
+ "cone_m": 0.0011,
+ "grain": 0.28,
+ "broad_m": 0.006,
+ "broad": 0.12,
+ "_grain": "Colour near pad_srgb of paw_j1.json; how far the smeared paint is replaced by it; size of a cone and how much its top and groove differ in brightness; size and strength of the broad unevenness.",
+ "seed": 753,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/pad_grain.py"
+}

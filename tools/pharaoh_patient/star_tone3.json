@@ -1,0 +1,30 @@
+{
+ "_src": "star_edge.py input, 2026-12-29 (N355), third step after star_tone2.json: in the cool fill light of the shade the star was still a grey-green plate with mint spots. Look of the skin under the white hair and of that hair; visual assumption judged on player pictures, not measured on a dog.",
+ "_values": "Name of the entry in export.json; box in the patient frame, metres; saturation of tan and white texels (the white is cream since the second step); factor on the sRGB colour of the white texels: light and warm enough to stay a warm grey-white in that light; share of the difference in brightness between white texels that is taken away; factor on the linear colour of the white strands.",
+ "entry": "star_tone_3",
+ "box_m": [
+  [
+   -0.12,
+   0.15,
+   0.17
+  ],
+  [
+   0.12,
+   0.3,
+   0.42
+  ]
+ ],
+ "tan_saturation": 0.5,
+ "white_saturation": 0.35,
+ "white_tone": [
+  1.1,
+  1.04,
+  1.06
+ ],
+ "even": 0.35,
+ "strand_tone": [
+  1.12,
+  1.02,
+  1.0
+ ]
+}

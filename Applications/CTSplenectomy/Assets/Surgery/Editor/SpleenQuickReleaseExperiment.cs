@@ -1,0 +1,17 @@
+using System;
+using System.Collections.Generic;
+using System.Reflection;
+using DCL.Surgery;
+using UnityEngine;
+public static class SpleenQuickReleaseExperiment
+{
+ const BindingFlags H=BindingFlags.Instance|BindingFlags.NonPublic;
+ static T Get<T>(object o,string n)=>(T)o.GetType().GetField(n,H).GetValue(o);
+ static object Call(object o,string n,params object[] a)=>o.GetType().GetMethod(n,H).Invoke(o,a);
+ static void Need(bool condition,string message){if(!condition)throw new Exception(message);}
+ public static void Check(){var root=new GameObject("quick spleen release");var session=root.AddComponent<SurgerySession>();var world=root.AddComponent<SurgeryWorld>();try{
+ world.Initialize(session);typeof(SurgerySession).GetField("world",H).SetValue(session,world);typeof(SurgerySession).GetField("selfTesting",H).SetValue(session,true);typeof(SurgerySession).GetProperty("StageIndex").SetValue(session,7);typeof(SurgerySession).GetProperty("IsHome").SetValue(session,false);Get<HashSet<int>[]>(session,"records")[6].UnionWith(new[]{0,1,2});world.Interaction.FillStage(5);world.SetStage(7,new HashSet<int>(),false,false,false);world.SetView("operative");session.SelectTool(5);
+ for(int i=0;i<200&&!(bool)Call(world,"AuditSpleenGuide",0);i++)System.Threading.Thread.Sleep(10);var start=world.TargetScreenPoint(0);var end=world.SupportScreenPoint;var type=typeof(SurgerySession).GetNestedType("PointerSample",H);void Pointer(Vector2 p,bool held,bool down,bool up){var v=Activator.CreateInstance(type,BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic,null,new object[]{p,held,down,up},null);Call(session,"HandlePointer",v);}
+ var motion=Get<TissueOrganMotion>(world,"spleenMotion");var bad=end+Vector2.right*Screen.width;Pointer(start,true,true,false);Pointer(bad,true,false,false);Pointer(bad,false,false,true);Need(!(bool)motion.GetType().GetProperty("ReleasePending",H).GetValue(motion)&&session.CompletedActions==0,"invalid release queued or earned progress");for(int i=0;i<400&&world.SpleenMotionActive;i++)world.TickSpleenMotion(Time.fixedDeltaTime);Need(!world.SpleenMotionActive&&!world.SpleenSupported,"invalid release did not recover");Pointer(start,true,true,false);Pointer(end,true,false,false);Pointer(end,false,false,true);Need((bool)motion.GetType().GetProperty("ReleasePending",H).GetValue(motion),"final target was not deferred");Need(session.CompletedActions==0,"deposition completed before simulation");session.SelectTool(7);session.SelectTool(5);Need((bool)motion.GetType().GetProperty("ReleasePending",H).GetValue(motion),"tool switch discarded pending release");Need(!(bool)Call(session,"BeginForceps",start,0)&&Get<int>(session,"forcepsGesture")<0&&session.StatusMessage.Contains("반영 중"),"regrab replaced pending motion or lacked pending message");Call(world,"TickSpleenMotion",Time.fixedDeltaTime,Vector3.zero);float max=world.SpleenMeshAudit.maximum;Need(float.IsFinite(max)&&max>0,"final quick drag was not applied to mesh");Need(world.PediclesConnected,"spleen detached from vessels");int ticks=0;while(world.SpleenMotionActive&&ticks++<400){world.TickSpleenMotion(Time.fixedDeltaTime);Need(world.PediclesConnected,"vessels detached during settlement");}Need(session.CompletedActions==1&&world.SpleenSupported,"valid placement did not settle");Debug.Log("DCL_SPLEEN_QUICK_RELEASE_EXPERIMENT PASS firstMaxM="+max.ToString("R")+" ticks="+ticks+" vessels=true synthetic=true gpu=false OSInput=false");
+ }finally{UnityEngine.Object.DestroyImmediate(root);}}
+}

@@ -1,0 +1,125 @@
+{
+ "_src": "real.py EXPORT, issue #178. Units metres; Unity patient-local frame (see export_unity.py header).",
+ "shape_json": "shape_g9.json",
+ "hair_json": "hair_g7.json",
+ "coat_json": "coat_g6.json",
+ "pose_json": "surg_g9.json",
+ "skin": {
+  "vertices": 476052,
+  "triangles": 813600,
+  "bounds_m": [
+   [
+    -0.2612999975681305,
+    0.0020000000949949026,
+    -0.8216000199317932
+   ],
+   [
+    0.2612999975681305,
+    0.29260000586509705,
+    0.5692999958992004
+   ]
+  ],
+  "texture": 4096
+ },
+ "eyes": {
+  "vertices": 14706,
+  "triangles": 28416
+ },
+ "fibres": {
+  "strands": 300000,
+  "points_per_strand": 7,
+  "radius_root_m": 0.00012,
+  "radius_tip_m": 4e-05,
+  "colour": "Chiang 2016 inverse colour mapping of the Cycles melanin parameters (hair_rgb in export_unity.py); approximation, compare against Cycles renders"
+ },
+ "realtime_grade": {
+  "skin_gain_srgb": [
+   1.1,
+   1.25,
+   1.65
+  ],
+  "fibre_gain_srgb": [
+   1.85,
+   1.96,
+   2.25
+  ],
+  "white_fade": [
+   0.45,
+   0.85
+  ],
+  "note": "export_unity.grade_skin/grade_fibres",
+  "tone_gain_linear": [
+   0.58,
+   0.46,
+   0.32
+  ],
+  "inner_ear": "red gain on all channels (tone.py ungrade_ear)"
+ },
+ "hashes": {
+  "eye_albedo.png": "eacfa536d94d89af0ad72d6e5bcad92f1c897b8fd495445364a7ffbee641ed0c",
+  "eyes.bytes": "b091aa19bfbe9b085cbef36a2499b0f04f9b52df2c2570d5b5817500dd8d1312",
+  "fibres.bytes": "6159a6cb1a48744948d80d973d1df0a03727a9474c342817763f427cc026088b",
+  "skin.bytes": "9fe7055ecbc1042a6a384c5dd4bab6df389d457c0cdf8ef7b430cde068264308",
+  "skin_albedo.png": "21542cace3fe40a498cc0930c68ae29abfc09cbef7e6eac96ba23e1116c0c536",
+  "ties.json": "e004a3586f188481b42d4bf10b143b0ecb21d01aa6b18fc7e337d89db3b6a7fd",
+  "eye_gloss.png": "81315ccc7503037adffe65089b276038db2831f8ab272ef5788213ef2d959c02"
+ },
+ "weight_sag": {
+  "_src": "sag.py (PR #244 review: golden rests on a flat table)",
+  "fade_m": null,
+  "half_x_m": 0.2,
+  "trunk_z_m": [
+   -0.7,
+   0.3
+  ],
+  "taper_m": 0.06,
+  "lift_m": 0.002,
+  "head_drop_m": 0.0461,
+  "max_drop_m": 0.0893
+ },
+ "remap": {
+  "_src": "2026-12-16 golden limb flex (#225 POSTF13 p0): the surg_g9 export was carried onto the committed surg_p7 vertex layout with remap_pose.py before sag.py, so the tied UVs, skin_albedo.png and both ultrasound poses (remapped to that layout) stay valid unchanged.",
+  "layout_from_pose_json": "surg_p7.json"
+ },
+ "ear_lay": {
+  "_src": "ear_lay.py: ears laid for the recumbent patient after sag.py, remap_pose.py and tone.py; every other vertex and strand unchanged",
+  "ear_json": "ear_g1.json",
+  "tied": "table",
+  "Poses/dorsal_relaxed": "table",
+  "Poses/lateral": "cheek",
+  "rim": "ear_lay.py rim on all three poses: hair over the ear outline; fibres.bytes only",
+  "cheek_coat": "ear_lay.py back on all three poses: cheek strands that the lay had carried off are where they were; fibres.bytes only"
+ },
+ "eye_lids": {
+  "_src": "eye_lids.py: half-open lids over the exported eyeballs; eyes.bytes, eye_albedo.png and eye_gloss.png rewritten, no skin or coat point changed",
+  "eye_json": "eye_l2.json",
+  "coat_json": "coat_g6.json"
+ , "rim_json": "eye_rim.json"},
+ "fold_hair": {"_src": "fold_hair.py fold_f1.json: hair on inside-out skin folds, fibres.bytes of all three poses", "strands": 5864},
+ "unkink": {"_src": "unkink.py unkink_k1.json: regions of sharply bent strands laid along the skin, fibres.bytes of all three poses"},
+ "warm_cream": {"_src": "warm_cream.py warm_w1.json: colour of the pale hair patches, fibres.bytes of all three poses"},
+ "groin_shade": {"_src": "groin_shade.py: vertex normals of groin and flank turned toward their neighbours; no point moved", "json": "groin_shade.json", "poses": {"tied": {"points": 19055, "turned_deg_p50_p95_max": [2.1, 8.1, 20.0]}, "Poses/dorsal_relaxed/": {"points": 33092, "turned_deg_p50_p95_max": [2.5, 11.9, 20.1]}, "Poses/lateral/": {"points": 25663, "turned_deg_p50_p95_max": [2.0, 9.9, 20.1]}}},
+ "tail_tip": {"_src": "tail_tip.py tail_t1.json: strands past the end of the tail drawn in toward their roots", "strands": {"tied": 1482, "Poses/dorsal_relaxed/": 1588, "Poses/lateral/": 1611}},
+ "rope_fit": {"_src": "rope_fit.py: ropes along the outline of the limb, hair pressed under them", "json": "rope_fit.json", "ties": {"fore+x": {"ring_radius_mm_min_max": [14.8, 27.7], "round_ring_was_mm": 20.1, "strands": 3577, "hair_height_under_rope_mm_p90": [8.6, 1.0]}, "fore-x": {"ring_radius_mm_min_max": [13.3, 28.0], "round_ring_was_mm": 20.2, "strands": 3536, "hair_height_under_rope_mm_p90": [8.9, 1.1]}, "hind+x": {"ring_radius_mm_min_max": [14.6, 27.5], "round_ring_was_mm": 21.9, "strands": 3179, "hair_height_under_rope_mm_p90": [12.4, 1.5]}, "hind-x": {"ring_radius_mm_min_max": [14.6, 27.5], "round_ring_was_mm": 21.9, "strands": 3120, "hair_height_under_rope_mm_p90": [13.1, 1.6]}}},
+ "paw_pads": {"_src": "paw_pads.py golden paw_j1.json: dark pads in skin_albedo.png, hair between them first in fibres.bytes of all three poses", "strands": 7121, "coat strands ended at a pad": 996},
+ "nose_tidy": {"_src": "nose_tidy.py nose_tidy.json: unbaked texels filled and nostrils in the leather colour in skin_albedo.png, hair on the nose leather taken away in all three poses", "texels_filled": 6879, "texels_in_nostrils": 4233, "strands_removed": 138},
+ "bare_hair": {"_src": "bare_hair.py bare_hair.json: hair where the coat parts and shows bare skin, first in fibres.bytes of all three poses", "strands": 12184},
+ "nose_leather": {"_src": "nose_leather.py nose_leather_golden.json: colour and border of the nose leather in skin_albedo.png", "leather_texels": 5826, "border_texels": 1182, "leather_srgb_before": [35.0, 29.0, 30.0], "leather_srgb_after": [35.0, 29.0, 30.0]},
+ "paw_form": {"_src": "paw_form.py golden paw_form.json"},
+ "even_coat": {"_src": "even_coat.py: shade painted into the strand colours taken out; no strand moved", "json": "even_e1.json", "lifted_share": 0.273},
+ "iv_site": {"_src": "iv_site.py: short hair and limb outlines for the catheter tape", "json": "iv_site.json", "leg": "fore+x", "middle": [0.11681, 0.11101, 0.42141], "outline_mm_min_max": [[20.4, 24.1], [18.4, 21.7], [16.4, 19.7]], "strands": 7938, "hair_length_mm_p50_before_in_the_cut": 36.6, "hair_height_under_tape_mm_p50_p90_p99": [0.1, 1.1, 2.0]},
+ "nostrils": {"_src": "nostril.py nostril_golden.json: points and normals of the nose in all poses, skin_albedo.png", "points_moved": 11896, "moved_mm_max": 11.36, "lip_texels": 0},
+ "mouth_lining": {"_src": "mouth_lining.py mouth_lining.json: skin_albedo.png and strands inside the mouth, all poses", "lining_mm2": 12406, "strands_out": 5058},
+ "nose_hair": {"_src": "nose_hair.py nose_hair.json: strands rooted on the nose leather, all poses", "strands_out": 224, "leather_and_coat_srgb": [[35.0, 29.0, 30.0], [148.0, 116.0, 74.0]]},
+ "skin_room": {"_src": "skin_room.py skin_room.json", "pieces": 9639, "mm_per_texel_head": 0.267, "mm_per_texel_body": 0.533},
+ "under_coat": {"_src": "under_coat.py under_coat_room.json", "texels": 5794626},
+ "nose_edge": {"_src": "nose_edge.py nose_edge.json: border of the nose leather in skin_albedo.png", "texels": 108613, "leather_srgb": [37.0, 30.0, 31.0], "old_border_mm": 5.33},
+ "ear_open": {"_src": "ear_open.py ear_open.json: skin and hair of the open face of the laid ears", "right": {"open_mm2": 11521, "texels": 64607, "bare_share": 0.44, "strands": 18815, "strands_out": 3760}, "left": {"open_mm2": 11650, "texels": 72351, "bare_share": 0.54, "strands": 18254, "strands_out": 4045}},
+ "lip_hair": {"_src": "lip_hair.py lip_hair.json: hair over the gap at the corner of the mouth", "right": {"gap_mm2": 99.8, "strands": 198, "middle": [-0.028, 0.152, 0.508]}, "left": {"gap_mm2": 99.5, "strands": 171, "middle": [0.028, 0.152, 0.508]}},
+ "tail_lay": {"_src": "tail_lay.py tail_lay.json: steep hair of the tail turned to the lay", "strands": 3225, "_parts": "parts of strands further off the lay than turn_deg before and after, and strands whose tip moved over 5 mm", "tied": [850, 0, 1705], "dorsal_relaxed": [809, 12, 598], "lateral": [458, 0, 353]},
+ "skin_unfold": {"_src": "skin_unfold.py: skin folded over itself by the pose laid open (N834, N835)", "json": "skin_unfold.json", "poses": {"tied": {"folded_before": 365, "folded_after": 79, "rounds": 5, "points_moved": 5297, "moved_mm_p50_p95_max": [2.75, 6.0, 6.0], "hairs": 24611, "edge_mm": 3.11}, "Poses/dorsal_relaxed/": {"folded_before": 307, "folded_after": 67, "rounds": 5, "points_moved": 8175, "moved_mm_p50_p95_max": [2.24, 5.74, 6.0], "hairs": 20649, "edge_mm": 2.81}, "Poses/lateral/": {"folded_before": 675, "folded_after": 43, "rounds": 5, "points_moved": 17296, "moved_mm_p50_p95_max": [1.45, 5.38, 6.0], "hairs": 22453, "edge_mm": 1.59}}},
+ "own_coat": {"_src": "pose_coat.py --own: colours of the other poses from the tied strand at the same place, no hair where the tied coat is bare", "poses": {"dorsal_relaxed": {"left_out": 1944, "strands": 325264}, "lateral": {"left_out": 4475, "strands": 322733}}},
+ "soft_part": {"_src": "soft_part.py soft_part.json", "strands": 12575},
+ "toe_claw": {"_src": "toe_claw.py toe_claw.json", "points_added": 3600},
+ "toe_hair": {"_src": "bare_hair.py toe_hair.json: hair where the coat parts and shows bare skin, first in fibres.bytes of all three poses", "strands": 3266}
+}

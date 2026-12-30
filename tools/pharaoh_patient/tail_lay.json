@@ -1,0 +1,14 @@
+{
+ "_src": "tail_lay.py input (N673, 2026-12-29). Used for the golden. Display only: declared assumptions judged on player pictures, not measured on a dog.",
+ "tail_x_m": 0.05,
+ "tail_z_m": -0.47,
+ "_tail": "Roots nearer to the midline than tail_x_m and further back than tail_z_m (metres; the tail lies alike in all three poses) are the tail; the same limits as in unkink_k1.json.",
+ "neighbours": 120,
+ "_neighbours": "How many parts of strands round a part give the lay there.",
+ "turn_deg": [10, 28],
+ "keep": 0.15,
+ "_turn": "A part of a strand less than the first angle from the lay stays; from the second angle on only the share keep of its own direction is left.",
+ "rounds": 4,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/tail_lay.py"
+}

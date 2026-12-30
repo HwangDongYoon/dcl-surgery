@@ -1,0 +1,24 @@
+{
+ "_src": "Declared visual assumption (display only), work items N155 and N156: breastbone, throat side of the chest, both armpits and the upper forelimbs of the Pharaoh shade as soft forms. The pose with the forelimbs forward pleats the mesh there; the ridges showed as a hard-edged prow with a bright square corner, and dents of the inner foreleg as dark pits. No measurement of canine skin relief.",
+ "note": "chest_fold",
+ "_zone": "As in groin_shade.json, metres.",
+ "x_m": [
+  -0.03,
+  0.25
+ ],
+ "z_m": [
+  0.08,
+  0.42
+ ],
+ "fade_m": 0.03,
+ "_smooth": "As in groin_fold.json.",
+ "passes": 60,
+ "share": 1.0,
+ "_fold": "Degrees. Where the smoothed normal turns further than this away from the mesh's own, the skin folds back on itself (the lip in front of the shoulders) and keeps its own normal, so that its inner side stays in the shade; between the two values it fades.",
+ "fold_deg": [
+  70,
+  100
+ ],
+ "version": "3",
+ "consumer": "tools/pharaoh_patient/groin_shade.py"
+}

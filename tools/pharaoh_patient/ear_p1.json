@@ -1,0 +1,43 @@
+{
+ "_src": "ear_lay.py press input, Pharaoh, 2026-12-26. The erect pinna of a supine dog bends out of its plane where it meets the table or the positioner; the insides of both ears then show from above and the tips point past the crown. Lengths in metres, angles in degrees, the rest ratios. Declared visual assumptions judged on renders and player pictures, not measured on any dog; clinicalValidation=false. leaf_*: skin of the concave side (N417), 2026-12-28, declared visual assumptions too: flesh ratio and brightness, three shallow cartilage folds [place across, width], coat running in from the rim. Tried: radius 0.02 to 0.04, turn 0 to 8 past level.",
+ "ear_from_m": 0.0001,
+ "root_reach_m": 0.002,
+ "ring_m": 0.012,
+ "press_leaf_from_pct": 40,
+ "press_radius_m": 0.03,
+ "press_deg": 0,
+ "press_axis_m": 0.0,
+ "press_share": {
+  "table": 1.0,
+  "lateral": 0.3
+ },
+ "leaf_luma_from": 0.5,
+ "leaf_red_over_green_to": 1.5,
+ "leaf_ratio": [
+  1.45,
+  1.0,
+  0.86
+ ],
+ "leaf_luma": 0.84,
+ "leaf_pattern": 0.6,
+ "leaf_folds": [
+  [
+   -0.55,
+   0.1
+  ],
+  [
+   -0.1,
+   0.13
+  ],
+  [
+   0.4,
+   0.1
+  ]
+ ],
+ "leaf_fold_dark": 0.13,
+ "leaf_base_dark": 0.22,
+ "leaf_rim_m": 0.006,
+ "leaf_point_m": 0.0024,
+ "leaf_rim_cover": 0.8,
+ "leaf_coat_red_over_green_from": 1.6
+}

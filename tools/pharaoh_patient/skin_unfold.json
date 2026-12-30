@@ -1,0 +1,13 @@
+{
+ "_src": "skin_unfold.py input, version 1, 2026-12-29. Same values for both patients. Mesh repair and visual assumptions, not measured on a dog.",
+ "_values": "Box of the trunk that is looked at, in metres (|x|, z range; head, paws and tail stay); width over which the skin direction is averaged as the reference, in metres; a face turned further than fold_deg from it is folded over; width of skin round a fold that gives way, in metres; relaxing passes per round and most rounds; farthest a point may move, in metres; a moved point keeps its normal up to the first angle from the new surface and takes the new one from the second, in degrees.",
+ "x_m": 0.2,
+ "z_m": [-0.4, 0.4],
+ "around_m": 0.006,
+ "fold_deg": 90,
+ "give_m": 0.005,
+ "passes": 60,
+ "rounds": 5,
+ "most_m": 0.006,
+ "keep_deg": [35, 60]
+}

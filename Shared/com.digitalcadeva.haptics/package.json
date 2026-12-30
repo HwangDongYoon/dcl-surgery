@@ -1,0 +1,12 @@
+{
+  "name": "com.digitalcadeva.haptics",
+  "version": "0.3.0",
+  "displayName": "Digital cadeva lab Haptics",
+  "description": "Hardware-independent haptic output contract, adapters and force proxy loop. Untuned engineering placeholders; no clinical validation.",
+  "unity": "6000.6",
+  "dependencies": {
+    "com.unity.modules.xr": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0"
+  }
+}

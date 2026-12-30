@@ -1,0 +1,6 @@
+{
+ "_src": "warm_cream.py input, 2026-12-26. Visual assumption judged on player pictures, not measured on a dog. The coat's median ratio is 0.18; 0.24 is its 87th percentile, so the rest of the coat stays as it is.",
+ "_values": "Highest ratio of blue to red (linear) of the mean hair colour round a strand, no unit; edge of the cells in which the mean is taken, in metres (27 cells per strand).",
+ "blue_max": 0.24,
+ "cell_m": 0.005
+}

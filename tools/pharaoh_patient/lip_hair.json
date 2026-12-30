@@ -1,0 +1,23 @@
+{
+ "_src": "lip_hair.py input (N714, 2026-12-29), same values for both patients. Display only: declared assumptions judged on player pictures, not measured on a dog.",
+ "view": [-0.30, 0.16, 0.08],
+ "_view": "Direction from the head to the operator at stage 3 (x away from the middle, y up, z toward the nose), from which the gap at the corner of the mouth is seen.",
+ "behind_m": [0.045, 0.095],
+ "height_m": [-0.045, 0.035],
+ "_box": "Where to look, metres behind the tip of the nose and below and above it; as in mouth_lining.json, less the front of the lips.",
+ "dark": 0.27,
+ "_dark": "Mean of the sRGB channels (0 to 1) under which skin seen there is the inside of the mouth or the dark lip.",
+ "cell_m": 0.0004,
+ "least_gap_mm2": 20,
+ "hair_per_mm2": 2.6,
+ "root_back_m": [0.0005, 0.003],
+ "past_m": [0.0, 0.004],
+ "lift_m": [0.0004, 0.0014],
+ "_hair": "Smaller gaps than least_gap_mm2 stay (the Pharaoh: 5 mm2). Strands per mm2 of gap, how far behind its edge they are rooted, how far they reach past the aimed point, and how far they lie above the straight line between its edges.",
+ "beside_m": 0.012,
+ "scatter": 0.16,
+ "bend": 0.08,
+ "seed": 714,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/lip_hair.py"
+}

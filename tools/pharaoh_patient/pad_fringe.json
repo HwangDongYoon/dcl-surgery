@@ -1,0 +1,15 @@
+{
+ "_src": "pad_fringe.py input (2026-12-29, follow-up of N728), Pharaoh. Display only: declared assumptions judged on player pictures, not measured on a dog. The bare leather of the carpal pad met the coat in one clean line, as if cut with a knife.",
+ "ring_m": 0.0055,
+ "share": 0.7,
+ "_ring": "Hair rooted within ring_m outside the leather may lie over its edge; the share of it that does.",
+ "over_m": [0.0003, 0.0028],
+ "_over": "How far past the edge a tip reaches, metres, drawn at random per strand.",
+ "lift_m": [0.0003, 0.0009],
+ "_lift": "Height over the skin at the root end and at the tip, metres.",
+ "swing_deg": 35,
+ "_swing": "Largest random turn away from the straight way to the middle of the pad.",
+ "seed": 754,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/pad_fringe.py"
+}

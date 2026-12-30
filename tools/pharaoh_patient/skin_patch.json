@@ -1,0 +1,10 @@
+{
+ "_src": "skin_patch.py input (N914, 2026-12-30), the Pharaoh. Display only: engineering assumptions judged on pictures, no anatomical claim; clinicalValidation=false.",
+ "from_z_m": -0.30, "to_z_m": 0.55, "middle_m": 0.03, "sheath_to_z_m": 0.0, "stretched_mm": 1.25, "sound_mm": 0.74, "least_cm2": 1.5, "grow": 2,
+ "_where": "Trunk without head, feet and sheath; skin per texel above which a piece is stretched, and below which it is sound; stretched skin a patch must hold; rings of sound triangles it takes along.",
+ "mm_per_texel": 0.56, "gap_texels": 6, "room": [472, 0, 520, 1784], "facing": 0.50,
+ "_room": "Scale of the new pieces, space between them, free place in the picture (x, y, width, height), and the least cosine between a triangle and the direction its piece is seen from.",
+ "tone_m": 0.006, "tone_points": 40, "strand_m": [0.0006, 0.0011], "strand_share": [0.8, 0.6], "strand_long": 5, "calm_m": 0.004, "seed": 914,
+ "_grain": "Reach and number of sound points that give the colour; widths of the drawn streaks, their weights and their half length in widths; reach over which the grain of the sound skin is measured.",
+ "version": "1", "consumer": "tools/pharaoh_patient/skin_patch.py"
+}

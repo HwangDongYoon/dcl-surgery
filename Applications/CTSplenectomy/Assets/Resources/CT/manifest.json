@@ -1,0 +1,338 @@
+{
+  "source": "work/shared-layer-contract-20261002/merged/merged_labels.nrrd",
+  "source_sha256": "12fc40624aaf810c79ffc9e361fc28d47fb4a1a6336c583631da434953f897d4",
+  "source_spacing_mm": [
+    0.36300000000000004,
+    0.36300000000000004,
+    2.0
+  ],
+  "centre_kji": [
+    86.5,
+    246.5,
+    255.5
+  ],
+  "axes": "Unity X=i, Y=j (ventral), Z=k (cranial); origin=labelled-body bounding-box centre; metres",
+  "parameters": {
+    "liver_caudal_contours": "tools/ct_splenectomy/liver_caudal_contours.json",
+    "inplane_stride": 3,
+    "smoothing_iterations": 6,
+    "smoothing_fraction": 0.18,
+    "body_field_sigma_mm": 2.0,
+    "body_field_isovalue": 0.5,
+    "bowel_field_sigma_mm": 1.5,
+    "bowel_field_isovalue": 0.45,
+    "liver_field_sigma_mm": 1.5,
+    "liver_field_pin_labels": [
+      23
+    ],
+    "liver_field_pin_cells": 5,
+    "liver_field_pin_ramp_cells": 2,
+    "weld_precision_voxel_decimals": 4,
+    "joint_organs": {
+      "liver": [
+        20
+      ],
+      "stomach": [
+        23
+      ],
+      "kidneys": [
+        26,
+        27
+      ]
+    },
+    "joint_k_upsample": 4,
+    "joint_sdf_sigma_mm": 1.0,
+    "joint_crop_margin_cells": 4,
+    "joint_tie_offset_mm": 0.001,
+    "joint_limit_labels": {
+      "bowel": [
+        24,
+        25
+      ]
+    },
+    "joint_smoothing_iterations": 6,
+    "joint_union_pairs": [
+      [
+        "liver",
+        "stomach"
+      ]
+    ],
+    "joint_min_component_fraction": 0.1
+  },
+  "parameter_classification": "engineering display mesh only; original voxel labels unchanged",
+  "clinical_validation": false,
+  "field_smoothing_limitation": "Body occupancy Gaussian smoothing changes the display envelope. Post-extraction displacement does not bound total deviation from source. Full surface-distance validation pending. The bowel (stage 11e) also uses occupancy smoothing, at isovalue 0.45: volume +4.4 % (161.4 -> 168.5 cm3, educational approximation). The liver (stage 11f) also uses occupancy smoothing at isovalue 0.5, pinned to the label next to the stomach: volume -0.5 % (262.3 -> 260.9 cm3, educational approximation).",
+  "candidate50_status": "REVIEW/UNCERTAIN; not confirmed spleen",
+  "outputs": [
+    {
+      "name": "body",
+      "label_ids": null,
+      "vertices": 475890,
+      "triangles": 951690,
+      "bounds_m": [
+        [
+          -0.0927517932528108,
+          -0.0789485336025552,
+          -0.174
+        ],
+        [
+          0.09292800000000001,
+          0.07942132785691063,
+          0.174
+        ]
+      ],
+      "maximum_post_extraction_smoothing_mm": 1.1122531009172711,
+      "field_smoothing_applied": true,
+      "sha256": "286cb957dbe34a26b420babbe442eb9908aaaca690178e720fe184c586ef648f"
+    },
+    {
+      "name": "liver",
+      "label_ids": [
+        20
+      ],
+      "vertices": 201116,
+      "triangles": 402228,
+      "bounds_m": [
+        [
+          -0.06929894118619902,
+          -0.018098039187622785,
+          0.07972491203030616
+        ],
+        [
+          0.06734310210365416,
+          0.06256160058224784,
+          0.16126048616892244
+        ]
+      ],
+      "maximum_post_extraction_smoothing_mm": 0.6060149277513556,
+      "field_smoothing_applied": false,
+      "field_sigma_mm": null,
+      "field_isovalue": 0.0,
+      "sha256": "5ae70dbbe286b6d23d46883715ce99bdc11705590653566a4abffcaf7328738e",
+      "joint_partition": {
+        "organs": [
+          "kidneys",
+          "liver",
+          "stomach"
+        ],
+        "k_upsample": 4,
+        "sdf_sigma_mm": 1.0,
+        "field": "smallest other signed distance (background and limit labels included) minus own, mm; liver and stomach compete as one union and split where their distances are equal",
+        "union_pairs": [
+          [
+            "liver",
+            "stomach"
+          ]
+        ],
+        "min_component_fraction": 0.1
+      }
+    },
+    {
+      "name": "stomach",
+      "label_ids": [
+        23
+      ],
+      "vertices": 90747,
+      "triangles": 181490,
+      "bounds_m": [
+        [
+          -0.06119073364490647,
+          -0.015117682601066083,
+          0.07280012309411839
+        ],
+        [
+          0.04225906787466905,
+          0.05639779651901313,
+          0.131178698396681
+        ]
+      ],
+      "maximum_post_extraction_smoothing_mm": 0.5797552646595587,
+      "field_smoothing_applied": false,
+      "field_sigma_mm": null,
+      "field_isovalue": 0.0,
+      "sha256": "c25f71dede0cc149c2633200736ab41dd1df9ea8d0d6a128b93f79023e3adef1",
+      "joint_partition": {
+        "organs": [
+          "kidneys",
+          "liver",
+          "stomach"
+        ],
+        "k_upsample": 4,
+        "sdf_sigma_mm": 1.0,
+        "field": "smallest other signed distance (background and limit labels included) minus own, mm; liver and stomach compete as one union and split where their distances are equal",
+        "union_pairs": [
+          [
+            "liver",
+            "stomach"
+          ]
+        ],
+        "min_component_fraction": 0.1
+      }
+    },
+    {
+      "name": "bowel",
+      "label_ids": [
+        24,
+        25
+      ],
+      "vertices": 93705,
+      "triangles": 187490,
+      "bounds_m": [
+        [
+          -0.052583228796720505,
+          -0.004728358238935471,
+          -0.10418800264596939
+        ],
+        [
+          0.06473463028669357,
+          0.06335180252790451,
+          0.08418726921081543
+        ]
+      ],
+      "maximum_post_extraction_smoothing_mm": 1.0922192445715615,
+      "field_smoothing_applied": true,
+      "sha256": "88bee76fb7e0d9e69cf0fda6f97ff1376df2ce1da299d0e06d123233d530987f",
+      "field_sigma_mm": 1.5,
+      "field_isovalue": 0.45,
+      "regenerated": "Stage 11e (2026-11-19, educational approximation; volume +4.4 % above the label boundary): re-extracted with a 1.5 mm Gaussian occupancy blur at isovalue 0.45 by a C# port of surface() (numpy was not available; the port reproduces the previous asset's vertex and triangle counts, bounds and maximum post-extraction smoothing exactly at sigma 0). Previous asset sha256 531ce758fed21d38c3f49aa3881cdac9dac3a9c17635d5670279c454ac1faa6f (kept in git history and in the worker's work folder).",
+      "script_reproduction": "unverified",
+      "script_reproduction_note": "Asset generated by the C# port of surface(); the export_ct.py changes for it (field sigma/isovalue per organ) were not executed (numpy unavailable on the Windows worker), so that the committed script regenerates this asset is not yet verified."
+    },
+    {
+      "name": "kidneys",
+      "label_ids": [
+        26,
+        27
+      ],
+      "vertices": 55264,
+      "triangles": 110520,
+      "bounds_m": [
+        [
+          -0.046477895467133046,
+          -0.006980161308200181,
+          0.03576319492618682
+        ],
+        [
+          0.053276154738703785,
+          0.03430895579738481,
+          0.09126265754495541
+        ]
+      ],
+      "maximum_post_extraction_smoothing_mm": 0.5732304449416444,
+      "field_smoothing_applied": false,
+      "field_sigma_mm": null,
+      "field_isovalue": 0.0,
+      "sha256": "7edd0ac92daf99061b7e10a44e865bec0bdbf60636b6667f71b817efef25b174",
+      "joint_partition": {
+        "organs": [
+          "kidneys",
+          "liver",
+          "stomach"
+        ],
+        "k_upsample": 4,
+        "sdf_sigma_mm": 1.0,
+        "field": "smallest other signed distance (background and limit labels included) minus own, mm; liver and stomach compete as one union and split where their distances are equal",
+        "union_pairs": [
+          [
+            "liver",
+            "stomach"
+          ]
+        ],
+        "min_component_fraction": 0.1
+      }
+    },
+    {
+      "name": "candidate50",
+      "label_ids": [
+        50
+      ],
+      "vertices": 37408,
+      "triangles": 74812,
+      "bounds_m": [
+        [
+          -0.06266546984086956,
+          0.040832784651919626,
+          -0.026
+        ],
+        [
+          0.01874718725233879,
+          0.06788100000000001,
+          0.108
+        ]
+      ],
+      "maximum_post_extraction_smoothing_mm": 0.5617776588717357,
+      "field_smoothing_applied": false,
+      "sha256": "13461fbf436019971119030bb91892127f73e72ee5f3fc7cd09441629c384779"
+    },
+    {
+      "name": "bone",
+      "label_ids": [
+        12
+      ],
+      "vertices": 224296,
+      "triangles": 448684,
+      "bounds_m": [
+        [
+          -0.08999110480685879,
+          -0.06277370980018293,
+          -0.174
+        ],
+        [
+          0.09074975863827785,
+          0.06896679044637184,
+          0.174
+        ]
+      ],
+      "maximum_post_extraction_smoothing_mm": 0.593587206402488,
+      "field_smoothing_applied": false,
+      "sha256": "11eaec44e205f5d7f7c8d7971050dd481b0852954d19af51ab5fa2f9bdc72431"
+    },
+    {
+      "name": "artery",
+      "label_ids": [
+        28
+      ],
+      "vertices": 4648,
+      "triangles": 9292,
+      "bounds_m": [
+        [
+          -0.009415161272795866,
+          -0.010503763203762173,
+          0.02000564018233401
+        ],
+        [
+          0.00687401895336372,
+          0.02322876567793039,
+          0.11399889770699104
+        ]
+      ],
+      "maximum_post_extraction_smoothing_mm": 0.5547169490015035,
+      "field_smoothing_applied": false,
+      "sha256": "5ddfd53b7d7ca2edec17d6b921a2666a28b9ba0a115f65fcb0247888221755cd"
+    },
+    {
+      "name": "vein",
+      "label_ids": [
+        29
+      ],
+      "vertices": 4030,
+      "triangles": 8060,
+      "bounds_m": [
+        [
+          0.005810767255027401,
+          0.011276171837204018,
+          0.006000007008939258
+        ],
+        [
+          0.017542608825017042,
+          0.02866687320703533,
+          0.067999999999271
+        ]
+      ],
+      "maximum_post_extraction_smoothing_mm": 0.5647295540857876,
+      "field_smoothing_applied": false,
+      "sha256": "1b63620caf9272d3718b971101cac5a5e772fa768aacc615f468887a597fe30c"
+    }
+  ],
+  "joint_partition_note": "Stage 11g: liver, stomach and kidneys come from one shared partition of k-interpolated signed distance fields (joint_* parameters); the 11f liver blur and pin are unused; liver and stomach share one interface (union pair) and pieces under joint_min_component_fraction are dropped. Educational approximation, display mesh only."
+}

@@ -1,0 +1,12 @@
+{
+ "_src": "bare_hair.py input for the golden's toes (N972, 2026-12-30). Visual assumptions judged on player pictures, not measured on a dog; clinicalValidation=false.",
+ "entry": "toe_hair",
+ "views": [[0, 1, 0], [-0.6, 0.8, 0], [0.6, 0.8, 0], [0, 0.7, 0.7], [0, 0.7, -0.7], [-0.7, 0.3, -0.6], [0.7, 0.3, -0.6], [-0.7, 0.3, 0.6], [0.7, 0.3, 0.6]],
+ "z_m": [-1.0, 0.7], "y_from_m": -1.0,
+ "paws": {"who": "golden", "reach_m": 0.05, "back_m": -0.004, "leather": 0.25, "claw_points": 3600},
+ "_paws": "Reach round the middle of a sole; how far behind the sole the back of the paw begins; mean brightness (0 to 1) below which the skin is leather; points of the claws at the end of the list.",
+ "pixel_m": 0.0005, "share_m": 0.002, "bare_share": 0.35,
+ "hair_per_m2": 2500000, "against": 0.0, "of_coat": 0.6, "max_m": 0.009, "short": 0.6, "uneven": 0.35, "rise": 0.18, "neighbours": 40, "coat_from_per_m2": 5000, "clear_m": 0.0002,
+ "_hair": "As in bare_hair.json. Short hair that lies along the coat beside it. clear_m: least distance of a hair from the skin past its root.",
+ "version": "1", "consumer": "tools/pharaoh_patient/bare_hair.py"
+}

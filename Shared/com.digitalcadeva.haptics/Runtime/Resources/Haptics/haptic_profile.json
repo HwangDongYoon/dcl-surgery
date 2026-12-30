@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "profileVersion": "haptics-0.3.0",
+  "clinicalValidation": false,
+  "limitation": "Engineering placeholders for device bring-up. Not tissue properties, not measured contact forces, not tuned on hardware. No clinical validity or real tissue feel is claimed.",
+  "sources": [
+    {
+      "id": "DCL-HAPTICS-ENGINEERING-V1",
+      "kind": "engineering_assumption",
+      "title": "DCL declared engineering assumptions for haptic output bring-up, 2026-11-10",
+      "url": "",
+      "limitation": "Declared by the developer without hardware. Replace after tuning on the purchased devices."
+    },
+    {
+      "id": "VENDOR-3DSYSTEMS-TOUCH-SPEC-20261110",
+      "kind": "vendor_specification",
+      "title": "3D Systems Touch haptic device specifications, read 2026-11-10",
+      "url": "https://www.3dsystems.com/haptics-devices/touch/specifications",
+      "limitation": "Vendor-published device limits (peak force 3.3 N; sustained force over 0.88 N; stiffness over 1.26/2.31/1.02 N/mm on X/Y/Z; USB, 1 kHz; Windows 10/11 and Ubuntu 24.04 64-bit). Not measured by DCL. Applies to the Touch model only; re-read for the purchased device. Device limits are not tissue properties."
+    }
+  ],
+  "parameters": [
+    {
+      "id": "haptics.vibration.touch.amplitude",
+      "value": 0.25,
+      "unit": "ratio",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. No device or user test. Valid range 0-1 of device full scale; perceived strength differs per device.",
+      "rationale": "Light cue for first tissue contact; weakest of the four so that other events stay distinguishable.",
+      "consumer": "DigitalCadeva.Haptics.HapticCueMapper"
+    },
+    {
+      "id": "haptics.vibration.touch.duration",
+      "value": 0.02,
+      "unit": "s",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. No device or user test. Expected usable range 0.01-0.2 s.",
+      "rationale": "Short tick for contact onset.",
+      "consumer": "DigitalCadeva.Haptics.HapticCueMapper"
+    },
+    {
+      "id": "haptics.vibration.cut.amplitude",
+      "value": 0.6,
+      "unit": "ratio",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. No device or user test. Valid range 0-1 of device full scale; perceived strength differs per device.",
+      "rationale": "Strongest cue because cutting is the highest-consequence event.",
+      "consumer": "DigitalCadeva.Haptics.HapticCueMapper"
+    },
+    {
+      "id": "haptics.vibration.cut.duration",
+      "value": 0.05,
+      "unit": "s",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. No device or user test. Expected usable range 0.01-0.2 s.",
+      "rationale": "Longer than touch so that cut is distinguishable by duration as well.",
+      "consumer": "DigitalCadeva.Haptics.HapticCueMapper"
+    },
+    {
+      "id": "haptics.vibration.grasp.amplitude",
+      "value": 0.4,
+      "unit": "ratio",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. No device or user test. Valid range 0-1 of device full scale; perceived strength differs per device.",
+      "rationale": "Medium cue for grasp closure.",
+      "consumer": "DigitalCadeva.Haptics.HapticCueMapper"
+    },
+    {
+      "id": "haptics.vibration.grasp.duration",
+      "value": 0.03,
+      "unit": "s",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. No device or user test. Expected usable range 0.01-0.2 s.",
+      "rationale": "Between touch and cut.",
+      "consumer": "DigitalCadeva.Haptics.HapticCueMapper"
+    },
+    {
+      "id": "haptics.vibration.tension.amplitude",
+      "value": 0.5,
+      "unit": "ratio",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. No device or user test. Valid range 0-1 of device full scale; perceived strength differs per device.",
+      "rationale": "Warning-level cue for tissue tension.",
+      "consumer": "DigitalCadeva.Haptics.HapticCueMapper"
+    },
+    {
+      "id": "haptics.vibration.tension.duration",
+      "value": 0.04,
+      "unit": "s",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. No device or user test. Expected usable range 0.01-0.2 s.",
+      "rationale": "Between grasp and cut.",
+      "consumer": "DigitalCadeva.Haptics.HapticCueMapper"
+    },
+    {
+      "id": "haptics.vibration.amplitude_limit",
+      "value": 0.8,
+      "unit": "ratio",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned comfort bound; no exposure standard was applied.",
+      "rationale": "Upper bound applied to every cue so that a later profile edit cannot drive a device at full scale by accident.",
+      "consumer": "DigitalCadeva.Haptics.HapticCueMapper"
+    },
+    {
+      "id": "haptics.force.proxy_stiffness",
+      "value": 400,
+      "unit": "N/m",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. Stable range depends on device, servo rate and damping; expect 100-1000 N/m during tuning. Not a tissue stiffness.",
+      "rationale": "Local contact-plane spring for the proxy model. DCL engineering choice for first bring-up, set below the lowest vendor-published axis stiffness of the Touch device (over 1020 N/m on Z; source VENDOR-3DSYSTEMS-TOUCH-SPEC-20261110).",
+      "consumer": "DigitalCadeva.Haptics.ForceRenderLoop"
+    },
+    {
+      "id": "haptics.force.proxy_damping",
+      "value": 1,
+      "unit": "N*s/m",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. Expect 0-5 N*s/m during tuning.",
+      "rationale": "Small damping along the contact normal to reduce spring buzz. Velocity is a finite difference of device position.",
+      "consumer": "DigitalCadeva.Haptics.ForceRenderLoop"
+    },
+    {
+      "id": "haptics.force.limit",
+      "value": 0.8,
+      "unit": "N",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Safety bound, not a tissue force. Must be re-derived per device.",
+      "rationale": "Hard clamp on output force magnitude. DCL engineering choice set below the vendor-published sustained force of the Touch device (over 0.88 N; peak 3.3 N; source VENDOR-3DSYSTEMS-TOUCH-SPEC-20261110).",
+      "consumer": "DigitalCadeva.Haptics.ForceRenderLoop"
+    },
+    {
+      "id": "haptics.force.render_rate",
+      "value": 1000,
+      "unit": "Hz",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Engineering convention. Actual achieved rate is unmeasured; device SDK schedulers may impose their own rate.",
+      "rationale": "Matches the 1 kHz refresh rate the vendor publishes for the Touch USB interface (source VENDOR-3DSYSTEMS-TOUCH-SPEC-20261110); the frame loop is too slow (hand update above 10 ms).",
+      "consumer": "DigitalCadeva.Haptics.ForceRenderLoop"
+    },
+    {
+      "id": "haptics.force.proxy_stale_timeout",
+      "value": 0.05,
+      "unit": "s",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. Range 0.02-0.2 s.",
+      "rationale": "If the frame thread publishes no proxy for this long, output force is zero. About three 60 Hz frames, so that one slow frame does not drop contact.",
+      "consumer": "DigitalCadeva.Haptics.ForceRenderLoop"
+    },
+    {
+      "id": "haptics.force.engage_ramp_time",
+      "value": 0.1,
+      "unit": "s",
+      "classification": "engineering",
+      "sourceId": "DCL-HAPTICS-ENGINEERING-V1",
+      "uncertainty": "Untuned. No device or user test. Range 0.02-0.5 s.",
+      "rationale": "After any zero-force state (no proxy, release, stale proxy, device read failure) the force limit rises linearly from zero over this time, so that re-contact with the device already below the plane cannot apply the full spring force in one tick.",
+      "consumer": "DigitalCadeva.Haptics.ForceRenderLoop"
+    }
+  ]
+}

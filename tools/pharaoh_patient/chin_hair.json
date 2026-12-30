@@ -1,0 +1,22 @@
+{
+ "_src": "chin_hair.py input (N666, 2026-12-29), Pharaoh only: hair covers this place on the golden. Display only: declared assumptions judged on player pictures, not measured on a dog. Anatomy: short coat hair grows on the front of a dog's lip down to a narrow bare rim.",
+ "box_min_m": [-0.02, 0.233, 0.5585],
+ "box_max_m": [0.02, 0.246, 0.5708],
+ "_box": "Where to plant, patient-local metres in the tied pose, read off the committed skin: the rim of the lip is the step at z = 0.554 m and the furrow before the nose is at z = 0.572 m. The rest up to them stays bare.",
+ "bare_m": 0.0008,
+ "_bare": "A place this far from the next root counts as bare.",
+ "hair_per_mm2": 3.0,
+ "length_share": [0.45, 0.8],
+ "lift_m": [0.0003, 0.0009],
+ "scatter": 0.12,
+ "bend": 0.07,
+ "neighbours": 60,
+ "_hair": "Strands per mm2, length as a share of the length of the hair beside it, greatest height over the skin, spread of the direction and sideways bend as shares of the length, and how many strands beside it give direction and colour.",
+ "tone": 0.65,
+ "tone_edge_m": 0.0025,
+ "tone_uneven": 0.18,
+ "_tone": "How far the skin under the new hair takes the tone of the skin under the hair beside it, the width over which that runs out, and its unevenness.",
+ "seed": 666,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/chin_hair.py"
+}

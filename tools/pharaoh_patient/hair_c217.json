@@ -1,0 +1,212 @@
+{
+ "_source": "Visual engineering assumptions for a short, close, glossy coat (FCI-St. 248 COAT: 'Short and glossy ... fine and close ... no feathering'). Lengths, density, radius are not measured from any dog; tune visually. Strand radius is enlarged vs real hair because far fewer strands are rendered.",
+ "density": {
+  "body": 1.0,
+  "limb": 0.9,
+  "head": 2.2,
+  "tail": 1.0,
+  "ear": 1.2
+ },
+ "length_m": {
+  "body": 0.007,
+  "limb": 0.006,
+  "head": 0.0055,
+  "tail": 0.009,
+  "ear": 0.005
+ },
+ "lift": {
+  "body": 0.5,
+  "limb": 0.417,
+  "head": 0.333,
+  "tail": 0.417,
+  "ear": 0.417
+ },
+ "flow": {
+  "body": [
+   -1.0,
+   0.0,
+   -0.35
+  ],
+  "limb": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "head": [
+   -1.0,
+   0.0,
+   -0.1
+  ],
+  "tail": [
+   -1.0,
+   0.0,
+   -0.4
+  ],
+  "ear": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "radius_root_m": 7e-05,
+ "radius_tip_m": 2e-05,
+ "bsdf_roughness": 0.22,
+ "bsdf_radial_roughness": 0.5,
+ "bsdf_coat": 0.0,
+ "hdri": "studio.exr",
+ "hdri_rot_deg": 0,
+ "hdri_strength": 1.0,
+ "sun_energy": 0.0,
+ "sun_rot_deg": [
+  50,
+  0,
+  140
+ ],
+ "ground_dark": [
+  150,
+  150,
+  150
+ ],
+ "ground_light": [
+  150,
+  150,
+  150
+ ],
+ "fstop": 4.0,
+ "_scene": "Neutral studio backdrop only, to judge the dog itself (user 2026-11-26: no outdoor staging). Blender bundled studio.exr.",
+ "melanin": 0.4,
+ "melanin_redness": 0.82,
+ "melanin_var": 0.04,
+ "white_melanin": 0.02,
+ "studio_bg": [
+  120,
+  120,
+  120
+ ],
+ "studio_ambient": 0.35,
+ "studio_lights": [
+  [
+   "key",
+   [
+    4.2,
+    -4.8,
+    6.6
+   ],
+   0.15,
+   2340
+  ]
+ ],
+ "smooth_iters": 25,
+ "white_feather_iters": 6,
+ "inner_ear_density": 0.25,
+ "relief_cap_m": 0.03,
+ "relief_smooth_iters": 40,
+ "relief_gain": 0.4,
+ "relief_max_m": 0.0025,
+ "flow_jitter_deg": 6,
+ "relief_post_smooth": 15,
+ "denoise": false,
+ "dorsal_dark": 0.15,
+ "ventral_light": 0.1,
+ "subdiv": 2,
+ "bone_cap_m": 0.012,
+ "bone_gain": 0.3,
+ "bone_max_m": 0.0035,
+ "random_color": 0.03,
+ "whiskers": {
+  "muzzle_n": 24,
+  "brow_n": 8,
+  "muzzle_len_m": 0.035,
+  "brow_len_m": 0.025,
+  "droop": 0.25,
+  "radius_root_m": 0.00012,
+  "radius_tip_m": 2e-05,
+  "melanin": 0.35
+ },
+ "skin_coat_weight": 0.0,
+ "skin_coat_roughness": 0.28,
+ "_coat_profile_src": "HAIRDIAG 2026-11-26: with lift 0.18, taper 0.6, root sink 0.4 mm and kink 4% the median strand tip stood 0.13 mm above the posed skin and 55% of strands never rose 0.3 mm (coat read as flocking, skin showed). New profile: steeper root, flat tip, ~1.5 mm coat. Visual assumption, not measured.",
+ "lift_taper": 0.85,
+ "root_sink_m": 0.0001,
+ "kink": 0.015,
+ "_c2_src": "Evaluator 2026-11-26 evening: no shoulder/elbow/hock/rib/hip landmarks; dark brow and ear-base blobs. Bone relief 2.0->3.5 mm, muscle relief 1.5->2.5 mm, topline darkening 0.35->0.15 (FCI: uniform tan). Visual assumptions.",
+ "repose_normals": true,
+ "bone_head_scale": 0.5,
+ "_c5_src": "Blind eval c4 vs c3: c3 coat preferred (c4 per-strand changes added glitter); c4 inner ear preferred. c5 = c3 coat + c4 inner ear + head bone relief x0.5 + radial roughness 0.4->0.5 (less glitter) + no topline darkening on the head (dark brow smudges). Visual assumptions.",
+ "nostril_z_m": 0.028,
+ "nostril_y_m": 0.007,
+ "nostril_scale": 1.3,
+ "philtrum_dark_top_m": 0.04,
+ "_nose_src": "hair_c55: nostril colour follows s36 nostrils (lip+28 mm, 9 mm off midline, 1.3x size), philtrum dark line up to lip+40 mm (y 7 mm x scale 1.3 = 9 mm)",
+ "nose_ring_m": 0.012,
+ "nose_ring_len": 0.55,
+ "nose_ring_lift": 0.3,
+ "leather_len_m": 0.015,
+ "_ring_src": "2026-12-02 (all evaluators on F28: 'thick fur ring round the nose', leather reads as a plate in a collar). Declared visual assumption: coat within 12 mm of the bare leather shortens to 30 % of head length (5.5 -> ~1.7 mm) and lifts 30 % as much (lies flat), smoothstep ramp. Real dogs carry very short hair at the planum edge (observation, not measured here). leather_len_m 15 mm keeps the bare zone on the bulged front.",
+ "length_spread": 0.2,
+ "guard_frac": 0.03,
+ "guard_len": 1.3,
+ "guard_radius": 1.4,
+ "_tex_src": "2026-12-02 hair_c73: c71 (length spread + guard hairs) won coat rankings rk47/48 (6 vs base 4) but read 'too long and fuzzy, halo on the outline'. Guard hairs 1.6x -> 1.3x, spread 0.3 -> 0.25 (visual assumption).",
+ "_light_src": "2026-12-03 lighting test (user: '\uc870\uba85\ub54c\ubb38\uc544\ub2d0\uae4c'). c73 lighting = uniform grey world at 0.6 from every direction + 2.5 m fill + 0.4 m key: very soft, flat light, which can hide strand highlights. Declared visual assumptions, not measured: sun-like: one small hard source ~9 m away (energy scaled by distance^2 from the 3.1 m key: 260 W x 9), sky-like ambient 0.35, no fill or rim.",
+ "_r7_src": "2026-12-04 coat round 7 under the c86 sun-like light (F39 baseline). Evaluators on c86: 'strands coarse/wiry, needle noise, little wet gloss'. Knobs that lost under the old flat light are retried because that light hid strand highlights. Declared visual assumptions, not measured: guard hairs 6 -> 3 %, length spread 0.25 -> 0.2 (fewer stray coarse strands).",
+ "_r10_src": "2026-12-04 coat round 10 (specular band). After round 9 evaluators still saw no long continuous highlight band along the hair. Hypothesis: flow_jitter_deg 20 scatters strand tangents, so the anisotropic highlight breaks into needles. Declared visual assumptions, not measured: c94 jitter 20->6 deg.",
+ "bsdf_random_roughness": 0.4,
+ "_r11_src": "2026-12-04 coat round 11, base c94 (won round 10 in both blind rankings rk65/66: c94 8, c95 6, c89 4, c96 2). Evaluators on c94: highlight sits as broad blurry blobs on brow, shoulder and muzzle, not thin streaks along the hair. Declared visual assumptions, not measured: c97 per-strand random roughness 0.4, to break the blob into strand streaks.",
+ "brow_flow": {
+  "r_m": 0.08,
+  "jitter_deg": 60
+ },
+ "_r19_src": "2026-12-04 round 19. Round 18 blind rankings rk71/72: c120 7, c119 7, c117 4, c97 2. The base c97 came last in both ('sticker-like ovals'). c121 combines the two winners: brow jitter 60 deg (c119) over r 80 mm (c120). Declared visual assumptions.",
+ "lift_noise": {
+  "iters": 3,
+  "amp": 0.6
+ },
+ "_v2_src": "2026-12-04 velvet round 2. Round 1 blind rankings rk75/76 split: c123 6, c124 5, c122 5, c121 4. rk75 liked c124's clumped highlights, rk76 called the same image blotchy liquid plastic. Large-scale flow noise (6 iterations) makes broad smeared highlight patches. Trying finer and weaker variation. Declared visual assumptions: c127 lift noise 60 %, 3 iterations.",
+ "leather_groove": {
+  "scale": 600,
+  "width": 0.12,
+  "depth_m": 0.0004,
+  "dark": 0.45,
+  "rough_groove_add": 0.25,
+  "fine_ratio": 2.2,
+  "fine_edge_iters": 4,
+  "fine_edge_gain": 6.0,
+  "fine_nostril_gain": 6.0,
+  "skip_dark": true,
+  "profile": "smooth",
+  "width_var": 0.5,
+  "width_noise_scale": 400
+ },
+ "_n1_src": "2026-12-04 nose round 1, base c127. Evaluators on F45: 'rubbery, clay-like nose'. Observation (general canine anatomy): the planum nasale is covered by polygonal plates separated by grooves and is usually moist. Plate size, groove width/depth, darkening, roughness and wet-film values are declared visual assumptions, not measured. c131",
+ "_n2_src": "2026-12-04 nose round 2. Round 1 rk81/82: c131 8 (grooves, no wet film), c132 6, c133 4, c127 2 (smooth rubber). Remaining: leather rim smooth pink, colour too pink next to the coat, wet glints read as sprayed sparkle. Declared visual assumptions. c138",
+ "_n3_src": "2026-12-04 nose round 3. Round 2 rk85/86: c137 7 (darker colour), c138 7 (wider, darker grooves), c131 3, c139 3 (light wet film read as sprinkled glitter). c142 = c138 grooves rendered with coat_c11 colour (combination); c143 = c138 with coat_c12.",
+ "_n4_src": "2026-12-04 nose round 4. Round 3 evaluators: every candidate shows a smooth pink rim round the leather (side-facing skin outside the leather_facing 0.6 test, under the shortened ring coat). Declared visual assumptions: c144 leather_facing 0.6 -> 0.35 (leather texture and colour wrap the rim); c145 ring coat length 30 -> 55 % (hair covers the rim). c145",
+ "leather_bump_m": 0.0003,
+ "leather_roughness": 0.32,
+ "_n5_src": "2026-12-04 nose round 5. Round 4 rk91/92: c145 6 (ring coat 55 %), c146 6 (+ leather_facing 0.35), c143 4, c144 4. Both winners share the longer ring coat; c145 is kept as the base (one change). Remaining: even sugar-like sparkle on the plates, no moisture. Declared visual assumptions: c147 plate-dome bump 0.6 -> 0.3 mm and leather roughness 0.28 -> 0.2 (smoother, glossier plate tops); c148 = c147 + wet clear coat 0.5 at roughness 0.08. c147",
+ "leather_dilate": 1,
+ "_n6_src": "2026-12-04 nose round 6. Round 5 rk93/94: c147 7 (bump 0.3 mm, roughness 0.2), c148 7 (+ wet coat), c145 4, c146 2. Close-up crop: the remaining red rim is the bare one-triangle strip between leather and coat, where the leather mask fades into the orange skin colour. Declared visual assumption: leather colour/texture mask grown by n vertex rings (subdiv 2 ring ~1-2 mm). c149 n=1, c150 n=2, c151 = c148 + n=2. c149",
+ "_g1_src": "2026-12-04 gloss round 1, base c149 (F46). Full-body check rk97/98: F46 8, F46b 6, F46a 4, F45 2 (same order in both). Both evaluators: whole coat has a wet satin/vinyl gloss with broad highlights on shoulder and hip. Declared visual assumptions: c152 hair roughness 0.12 -> 0.17; c153 0.12 -> 0.22; c154 radial roughness 0.5 -> 0.7. c153",
+ "melanin_patch": {
+  "amp": 0.08,
+  "iters": 4
+ },
+ "_g3_src": "2026-12-04 gloss round 3, base c153 (F47). Round 2 rk101/102: c153 8, c152 6, c156 4, c155 2 (0.27 read as powdery suede). Remaining: broad, smooth shoulder/hip highlight that reads as satin on skin. Declared visual assumptions: c157 lift noise 0.6 -> 0.9 (more patch-to-patch lift variation); c158 melanin patch noise amp 0.08, 4 iterations (slight colour patches); c159 roughness 0.24. c158",
+ "_r1_src": "2026-12-04 relief round 1, base c158 (F48). Gloss round 4 rk105/106: c158 8, c157 5, c160 5, c159 2. Both evaluators: ribs and muscle contours show straight through the coat like rubbery skin. Declared visual assumptions: c161 muscle relief gain 0.4 -> 0.28; c162 bone relief gain 0.5 -> 0.3; c163 both. c162",
+ "stray": {
+  "frac": 0.03,
+  "lift_mult": 3.0
+ },
+ "_o1_src": "2026-12-04 outline round 1, base c162 (F49). Both evaluators on F49: the coat reads as a thin coating that follows every contour, with no hair edge on the outline (topline, belly, legs). Observation: a real short coat shows a fine fringe of hairs that do not lie flat at the silhouette. Declared visual assumptions: c164 guard hairs 3 -> 8 %, 1.3 -> 1.5x length; c165 3 % stray strands with 3x lift; c166 both. c165",
+ "inner_ear_src": "Declared visual assumption: canine inner pinna is not bare; it carries sparse fine hair over pink-tan skin (general canine anatomy observation, no measured Pharaoh Hound density). Evaluators on F50 and rk113/114: 'inner ear bare smooth pink plate'. Range tested: inner_ear_density 0.03 (F50) to 0.5 of ear density. c173: inner_ear_density 0.03->0.25.",
+ "_np2_src": "2026-12-06 nose plates round 2, base F53. Round 1 rk137/138: F53 8, c198 6 (rounded cobbles, read as finer but salt-sugar glints), c199 3, c200 3 (noise-varied Voronoi scale made large hammered blotches: Object coords sit ~0.5 m from origin, so a scale change shifts many cells). Both evaluators on F53: same plate size and contrast everywhere, glints spread evenly instead of gathering on top. Declared visual assumptions, not measured: c201 plates 1.8x finer toward the leather edge (4 smoothing rings, gain 3) and nostrils (gain 3), blended between two Voronoi layers.",
+ "leather_wet": {
+  "weight": 0.5,
+  "rough": 0.08
+ },
+ "_np4_src": "2026-12-06 nose plates round 4, base c201 (F54). Round 3 rk141/142: c201 5, c204 5, c205 5, c206 5 (four-way tie, noise). All four evaluators this round: highlights are scattered pinpoint glitter instead of one broad wet patch on the top. Suspects: the separate plate-dome Voronoi bump (cone/ridge normals) and low base roughness under bumped normals. Declared visual assumptions, not measured: c208 base leather roughness 0.2 -> 0.32 under a smooth wet clear coat 0.5 at roughness 0.08.",
+ "_np5_src": "2026-12-06 nose plates round 5, base c208 (adopted, F55). Round 4 rk143/144: c208 8 (1st in both: wet sheen gathers on the top front), c201 6, c207 3, c209 3. Remaining: plate texture runs into the nostril openings (should be smooth dark mucosa); plate size still reads uniform. Declared visual assumptions, not measured: c212 = c210 + c211.",
+ "_np6_src": "2026-12-06 nose plates round 6, base c212 (adopted, F56). Round 5 rk145/146: c212 8 (1st in both), c211 6, c208 3, c210 3; both evaluators grouped c211/c212 (stronger size gradient) above c208/c210. Remaining (both): highlights still scattered white pinpoints. Suspect: the linear groove profile makes a sharp V crease that catches point glints. Declared visual assumptions, not measured: c213 smoothstep groove profile (rounded crease), width unchanged.",
+ "_np7_src": "2026-12-06 nose plates round 7, base c213 (adopted, F57). Round 6 rk147/148: c213 8 (1st in both: rounded grooves, sheen gathers on top), c212 5, c215 5, c214 2. Remaining (both): grooves form an even-width, even-darkness net; no visible change toward the nostrils. Declared visual assumptions, not measured: c217 groove width varies +/-50 % by noise (scale 400 per m, ~2.5 mm patches)."
+}

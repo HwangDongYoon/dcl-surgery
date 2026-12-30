@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "source": "Preserved IntegratedMetricHandtieBuild, source323 prefab D / authored reference F",
+  "nativeSourceSha256": "7e550646a303b5cc307ef0dc57f851f1966856bdb8538917fbf4a060ef62a8ef",
+  "rights": "CC0 MakeHuman asset data and own FK/CPU skin; no AGPL application code",
+  "clinicalStatus": "UNREVIEWED",
+  "visualStatus": "REWORK; CTS tool alignment requires native review",
+  "files": [
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/v323a/spatial-v323-rig-candidate.fbx",
+      "sourcePath": "Assets/VetLab/Redesign/ReceivedSpatial/v323a/spatial-v323-rig-candidate.fbx",
+      "sha256": "9d17e99c8a2d5b28aa3d7070c777808baa7611f81e5f9cd5270f04940225f20c",
+      "deliverySha256": "9d17e99c8a2d5b28aa3d7070c777808baa7611f81e5f9cd5270f04940225f20c",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/v323a/spatial-v323-rig-candidate.fbx.meta",
+      "sourcePath": "Assets/VetLab/Redesign/ReceivedSpatial/v323a/spatial-v323-rig-candidate.fbx.meta",
+      "sha256": "4fc2d8577b5770ef573664b6562cf623839e44cf5466c7e0763f784f862fcfaa",
+      "deliverySha256": "4fc2d8577b5770ef573664b6562cf623839e44cf5466c7e0763f784f862fcfaa",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/v323metric-fk-b/left-original-source-skin.asset",
+      "sourcePath": "Assets/VetLab/Redesign/ReceivedSpatial/v323metric-fk-b/left-original-source-skin.asset",
+      "sha256": "af5980910ecee2ddd60e293006ec12301ada9beafbaa3b23397b6dff32f39442",
+      "deliverySha256": "af5980910ecee2ddd60e293006ec12301ada9beafbaa3b23397b6dff32f39442",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/v323metric-fk-b/left-original-source-skin.asset.meta",
+      "sourcePath": "Assets/VetLab/Redesign/ReceivedSpatial/v323metric-fk-b/left-original-source-skin.asset.meta",
+      "sha256": "fb4c3c913bd5aff409e05c7be6a0bfe98e9fd79e2bc8c6ddd73cc6ca5592cbff",
+      "deliverySha256": "fb4c3c913bd5aff409e05c7be6a0bfe98e9fd79e2bc8c6ddd73cc6ca5592cbff",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/v323metric-fk-b/right-original-source-skin.asset",
+      "sourcePath": "Assets/VetLab/Redesign/ReceivedSpatial/v323metric-fk-b/right-original-source-skin.asset",
+      "sha256": "1c7cac73271675cc9cc6f0876906606036cff55c67277bba2b256fd318c28f7a",
+      "deliverySha256": "1c7cac73271675cc9cc6f0876906606036cff55c67277bba2b256fd318c28f7a",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/v323metric-fk-b/right-original-source-skin.asset.meta",
+      "sourcePath": "Assets/VetLab/Redesign/ReceivedSpatial/v323metric-fk-b/right-original-source-skin.asset.meta",
+      "sha256": "b78ee52721199aa2d4a5c934e82aec6f2e1324140d67d585f314e94a5c12a5e4",
+      "deliverySha256": "b78ee52721199aa2d4a5c934e82aec6f2e1324140d67d585f314e94a5c12a5e4",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/v323metric-fk-d/source323-default-quality-hands.prefab",
+      "sourcePath": "Assets/VetLab/Redesign/ReceivedSpatial/v323metric-fk-d/source323-default-quality-hands.prefab",
+      "sha256": "fe0c4b1fa210cb1635354750982f07f836ac00489b44ac17d0b37d06a3b0692f",
+      "deliverySha256": "fe0c4b1fa210cb1635354750982f07f836ac00489b44ac17d0b37d06a3b0692f",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/v323metric-fk-d/source323-default-quality-hands.prefab.meta",
+      "sourcePath": "Assets/VetLab/Redesign/ReceivedSpatial/v323metric-fk-d/source323-default-quality-hands.prefab.meta",
+      "sha256": "bd867d5b788edf0de52cd99ad92735bf86fa4a7fcacb5e64a8a4dc11e2cb5277",
+      "deliverySha256": "bd867d5b788edf0de52cd99ad92735bf86fa4a7fcacb5e64a8a4dc11e2cb5277",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/FullInfluenceHandSkin.cs",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/FullInfluenceHandSkin.cs",
+      "sha256": "d7e496935d3b1840d78b48ec894a8abb0acf1eaa38d03a763fae8b382d72b847",
+      "deliverySha256": "d7e496935d3b1840d78b48ec894a8abb0acf1eaa38d03a763fae8b382d72b847",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/FullInfluenceHandSkin.cs.meta",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/FullInfluenceHandSkin.cs.meta",
+      "sha256": "9c1ed17ee349be3251f46094ed8b1ab1506a90130656da3063e242cdb0186dd2",
+      "deliverySha256": "9c1ed17ee349be3251f46094ed8b1ab1506a90130656da3063e242cdb0186dd2",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/SourceMetricFkRig.cs",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/SourceMetricFkRig.cs",
+      "sha256": "38aebef0a18a4056d21c7c844b01f86b07f268abff73aee4db4b7c4b50a0c75e",
+      "deliverySha256": "38aebef0a18a4056d21c7c844b01f86b07f268abff73aee4db4b7c4b50a0c75e",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/SourceMetricFkRig.cs.meta",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/SourceMetricFkRig.cs.meta",
+      "sha256": "fb42fa2589de01924bb5b4614e2749c13f5d01a62e58066c0f322a0b04fa9937",
+      "deliverySha256": "fb42fa2589de01924bb5b4614e2749c13f5d01a62e58066c0f322a0b04fa9937",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/FullInfluenceHandSurface.cs",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/FullInfluenceHandSurface.cs",
+      "sha256": "d63ba5b33cc71873d3662692f56fd741e492720663d7913e76b7d734eb5edbd3",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/FullInfluenceHandSurface.cs.meta",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/FullInfluenceHandSurface.cs.meta",
+      "sha256": "584335fd85a7fb54bc56f04b60d818c0a9c35c1011b1fe76e841a21566c71e5f",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/MetricHandPoseInput.cs",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/MetricHandPoseInput.cs",
+      "sha256": "60cc0c185195da616fe10e2a3e698ea377692bd5903c54cb13a67046ed55faf8",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/MetricHandPoseInput.cs.meta",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/MetricHandPoseInput.cs.meta",
+      "sha256": "b6a38101ee5db0ead73b884536efc702a58a6b7d3d9962f48b2c90aa7a53fb29",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/MetricHandContact.cs",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/MetricHandContact.cs",
+      "sha256": "57a5a73c98411410a9a86eb94ba10616a04c6e375a9e3800ec68efaab400ee6e",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/Runtime/MetricHandContact.cs.meta",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Spatial/MetricHandContact.cs.meta",
+      "sha256": "6e391ba13dcb6c0be75c98c3e048c499db865ef8d2690b32b952b90cf4aa9b48",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/source323-metric-finger-input-f.json",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Resources/source323-metric-finger-input-f.json",
+      "sha256": "7d76ca6f0f998a0b2f4eeaa25a440c2f7053085f12c71b8b49b0ae58ac7d852f",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    },
+    {
+      "path": "Applications/CTSplenectomy/Assets/Resources/ProcedureHands/Original323/source323-metric-contact-a.json",
+      "sourcePath": "Assets/VetLab/Redesign/Runtime/Resources/source323-metric-contact-a.json",
+      "sha256": "b71cd216b67a98dc7ebeccacc39d68d6c71b8c765a57cd1a4e965c5a4cb23e33",
+      "sourceNormalization": "none; committed Git blob equals source bytes"
+    }
+  ]
+}

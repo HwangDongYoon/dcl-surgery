@@ -1,0 +1,80 @@
+{
+ "_source": "Visual engineering assumption from FCI-St. 248 (2026) COAT: 'Tan or rich tan', 'Short and glossy', white tip/star/toes, nose 'Flesh coloured', eyes 'Amber'. sRGB 0-255; not measured from any dog or image. Range: any tan the user accepts; change here only.",
+ "tan_dark": [
+  100,
+  48,
+  24
+ ],
+ "tan_light": [
+  196,
+  112,
+  58
+ ],
+ "white": [
+  242,
+  236,
+  226
+ ],
+ "nose_flesh": [
+  110,
+  71,
+  53
+ ],
+ "eye_amber": [
+  105,
+  66,
+  26
+ ],
+ "hair_noise_scale": 180.0,
+ "roughness": 0.65,
+ "sheen_weight": 0.2,
+ "coat_weight": 0.08,
+ "coat_roughness": 0.35,
+ "eyeball_radius_m": 0.0085,
+ "_eyeball": "Asset has no eyeball (m_Eye_* skins are extra-ocular muscle rings). Eyeball = UV sphere at the ring centre, radius = engineering assumption 10.5 mm (between ring inner 5.2 mm and outer 15.1 mm). Only primitive added; flagged for user decision. Radius revised to 8.5 mm and centre moved 3 mm medially after first render bulged (assumption). Pupil = dark disc, 0.42 of radius, visual only.",
+ "eyeball_inset_m": 0.0045,
+ "pupil_frac": 0.42,
+ "lip_dark": [
+  70,
+  40,
+  32
+ ],
+ "inner_ear": [
+  176,
+  124,
+  108
+ ],
+ "eye_amber_inner": [
+  62,
+  36,
+  12
+ ],
+ "dark_skin": [
+  38,
+  26,
+  22
+ ],
+ "ear_vessel": [
+  238,
+  205,
+  200
+ ],
+ "_c3_src": "Evaluator: 'shiny pink ball' nose. FCI nose 'flesh coloured, blending with coat': darker flesh-tan. Visual assumption.",
+ "_c4_src": "Evaluator c3: saturated orange marble eyes, glowing salmon inner ears. Darker, less saturated amber (FCI 'amber') and flesh-tan inner ear. Visual assumption.",
+ "_c6_src": "Blind eval c5: nose 'saturated pink bead'; FCI flesh coloured, evaluator 'flesh or liver': darker. Visual assumption.",
+ "_c10_src": "Still 'salmon-pink bulb': less red flesh-tan. Visual assumption.",
+ "_c11_src": "2026-12-04 nose round 2: both evaluators read the leather as too pink next to the tan coat. FCI-St. 248 nose 'flesh coloured, blending with coat': darker, browner flesh [108,70,56] -> [92,54,42] sRGB. Visual assumption, not measured.",
+ "_c12_src": "2026-12-04 nose round 3: rk85/86 evaluators still read the leather as saturated pink-brown clay. Less saturated, slightly darker flesh-brown [92,54,42] -> [84,58,50] sRGB, still FCI 'flesh coloured, blending with coat'. Visual assumption.",
+ "_c17_src": "2026-12-07 nose colour round 2. Round 1 rk163/164: k14 [100,64,48] 6, k15 [120,78,58] 6, F58 [84,58,50] 4, k16 [110,72,60] 4; both warmer candidates beat the current grey-purple read. c17 = midpoint of k14 and k15 [110,71,53] sRGB. Declared visual assumption, not measured; FCI-St. 248 'flesh coloured, blending with coat'.",
+ "realtime_skin_gain_srgb": [
+  1.55,
+  1.9,
+  1.9
+ ],
+ "realtime_fibre_gain_srgb": [
+  1.9,
+  1.75,
+  2.1
+ ],
+ "_realtime": "Unity export grade only (export_unity.grade_skin/grade_fibres); Cycles renders ignore these keys. Visual assumption chosen by two blind 4-way rankings of native 1600x1000 captures (preview stage 2) by an independent judge, 2026-12-07: round 1 skin gains, ungraded export last (4/10, 'dull mahogany'), [1.55,1.9,1.9] first (6/10); round 2 fibre gains over that skin, [1.9,2.3,2.2] first (6/10) over [1.7,1.9,1.6], [1.55,1.9,1.9] and [2.2,2.6,2.4]. Range: any gains the user accepts; not measured from any dog. Round 3 (2026-12-07, strand hue): the round-2 strand colour sat at hue 40 deg (golden) over skin at hue 25 deg (rust), and fur in shade read grey-green/olive. Gains re-solved so the graded strand hue matches the graded skin median (hue 25 deg): [1.9,1.75,2.1] (same red, darker) ranked first by rank sum over [2.0,2.12,2.26] (hue 32), [2.09,1.94,2.32] (hue 25, brighter) and the round-2 gains, which both judges (4-way shuffled, preview stage 2 frame plus chest crop) ranked last, mean 4.0/10 vs 6.5/10."
+}

@@ -1,0 +1,85 @@
+{
+ "q": {
+  "mandible": -15.0,
+  "scapula_L_extend": 0,
+  "scapula_R_extend": 0,
+  "shoulder_L_extend": 20,
+  "shoulder_R_extend": 20,
+  "elbow_L": -70,
+  "elbow_R": -70,
+  "wrist_L": -60,
+  "wrist_R": -60,
+  "hip_L_extend": -40,
+  "hip_R_extend": -40,
+  "knee_L": -60,
+  "knee_R": -60,
+  "ankle_L": -30,
+  "ankle_R": -30,
+  "C_7_extend": 35.4,
+  "C_5_extend": 11.2,
+  "C_3_extend": 18.3,
+  "C_1_extend": -11.4,
+  "atlas": 30.0,
+  "hip_L_abduct": -30,
+  "hip_R_abduct": -30,
+  "scapula_L_abduct": 20,
+  "shoulder_L_supinate": -15,
+  "scapula_R_abduct": 20,
+  "shoulder_R_supinate": -15,
+  "scapula_L_supinate": 10,
+  "scapula_R_supinate": 10,
+  "Ca_1_extend": -1,
+  "Ca_3_extend": -1,
+  "Ca_5_extend": -1,
+  "Ca_7_extend": -1,
+  "Ca_9_extend": -1,
+  "Ca_11_extend": -1,
+  "Ca_13_extend": -1,
+  "Ca_15_extend": -1,
+  "Ca_17_extend": -1,
+  "Ca_19_extend": -1,
+  "Ca_21_extend": -1,
+  "L_1_extend": 8,
+  "L_3_extend": 8,
+  "L_5_extend": 8,
+  "L_7_extend": 8
+ },
+ "root_rot": [
+  180,
+  0,
+  0
+ ],
+ "shots": [
+  [
+   "surg_top",
+   [
+    0.0,
+    -0.02,
+    1.9
+   ],
+   "body",
+   50
+  ],
+  [
+   "surg_side",
+   [
+    0.0,
+    -2.2,
+    0.25
+   ],
+   "body",
+   55
+  ],
+  [
+   "surg_34",
+   [
+    0.9,
+    -1.4,
+    0.9
+   ],
+   "body",
+   50
+  ]
+ ],
+ "_src": "2026-12-12 #214 ultrasound guide: dorsal recumbency without ties (sedated dog on its back, limbs relaxed): trunk, neck and tail as surg_p7 so the CT fit is unchanged; forelimbs folded (shoulder 20, elbow -70, carpus -60, scapula abduct 20) and hindlimbs flexed and falling outward (hip -40, abduct -30 (-45 spread the hind paws about 0.35 m either side of the midline, wider than the tabletop), stifle -60, hock -30). Joint angles are declared visual assumptions inside the model ranges, judged on renders."
+}

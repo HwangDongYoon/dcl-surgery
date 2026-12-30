@@ -1,0 +1,8 @@
+{
+ "_src": "even_coat.py input, 2026-12-28 (N369). Look of the coat; visual assumptions judged on player pictures, not measured on a dog.",
+ "_values": "Metres: size of the area whose mean colour counts, and of the surroundings it is compared with (standard deviations); share of the difference taken out; largest lift.",
+ "near_m": 0.008,
+ "wide_m": 0.07,
+ "share": 0.9,
+ "most": 2.5
+}

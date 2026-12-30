@@ -1,0 +1,60 @@
+{
+ "_src": "real.py EXPORT, issue #178. Units metres; Unity patient-local frame (see export_unity.py header).",
+ "shape_json": "shape_s61.json",
+ "hair_json": "hair_c217.json",
+ "coat_json": "coat_c17.json",
+ "pose_json": "surg_p7.json",
+ "skin": {
+  "vertices": 500057,
+  "triangles": 863622,
+  "bounds_m": [
+   [
+    -0.2613,
+    0.0,
+    -0.8216
+   ],
+   [
+    0.2613,
+    0.3592,
+    0.6138
+   ]
+  ],
+  "texture": 4096
+ },
+ "eyes": {
+  "vertices": 2446,
+  "triangles": 4416
+ },
+ "fibres": {
+  "strands": 300000,
+  "points_per_strand": 4,
+  "radius_root_m": 7e-05,
+  "radius_tip_m": 2e-05,
+  "colour": "Chiang 2016 inverse colour mapping of the Cycles melanin parameters (hair_rgb in export_unity.py); approximation, compare against Cycles renders"
+ },
+ "realtime_grade": {
+  "skin_gain_srgb": [
+   1.55,
+   1.9,
+   1.9
+  ],
+  "fibre_gain_srgb": [
+   1.9,
+   1.75,
+   2.1
+  ],
+  "white_fade": [
+   0.45,
+   0.85
+  ],
+  "note": "export_unity.grade_skin/grade_fibres"
+ },
+ "hashes": {
+  "eye_albedo.png": "5a72448e6c9826fa176e0ec9af82d877065fd89bd4a32ff0a06e8bb66206d8ff",
+  "eyes.bytes": "70536558716e3cebe43ca82bd0aff266171e0f632381af8f4aefcaadee349079",
+  "fibres.bytes": "f70425ac1c16fd16d56751b79d2f7780171a1aee9c9b2ff60787e3bc21a65938",
+  "skin.bytes": "d390148d2ce80267b6c758b09bef258ec726ff3fce29a68b9c1705d848b81d17",
+  "skin_albedo.png": "caa8e32f9009419ab2ed3f2af386bfcb0e72ffa9bbf9e1070da91d22e729abc9",
+  "ties.json": "bc4349674fd2562cb0f6d3334ac211eae721e9555164de8ea2194f9e61eab87d"
+ }
+}

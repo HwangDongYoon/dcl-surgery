@@ -1,0 +1,8 @@
+{
+ "_src": "soft_part.py input (N915, 2026-12-30). Used for the golden. Display only: declared assumptions judged on player pictures, not measured on a dog.",
+ "_box": "Part of the body, metres in the model (x to the patient's left, y up, z to the head): chest in front of the forelegs up to the throat.",
+ "box_m": [[-0.12, 0.05, 0.18], [0.12, 0.3, 0.29]],
+ "_near": "Reach in metres within which the lay is picked; strands this long count as coat; least agreement of the two skins; lays closer than this cosine stay; depth in metres a strand may dip into the skin; height in metres it may stand off the skin beyond its old one, and the most it may stand off at all; hairs longer than long_m may turn no farther than this cosine, or they lie across the parting.",
+ "near_m": 0.005, "coat_from_m": 0.02, "same_side": 0.3, "alike": 0.9, "inside_m": 0.0015, "lift_m": 0.002, "stand_m": 0.006, "long_m": 0.015, "long_turn": 0.7,
+ "seed": 915, "version": "1", "consumer": "tools/pharaoh_patient/soft_part.py"
+}

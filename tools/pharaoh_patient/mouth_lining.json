@@ -1,0 +1,15 @@
+{
+ "_src": "mouth_lining.py input (N559, 2026-12-29). Display only, same values for both patients: visual assumptions judged on player pictures, not measured on a dog.",
+ "_box": "Where to look, metres from the tip of the nose: distance behind it (from, to), half width, height below and above it. It holds the mouth and leaves the nostrils out.",
+ "behind_m": [0.025, 0.095],
+ "half_width_m": 0.045,
+ "height_m": [-0.045, 0.035],
+ "_open": "Share of the directions in front of the skin that are free for reach_m: full lining up to the first, none from the second on. A cheek is near 1, a surface inside the mouth sees the world through the gap of the lips only.",
+ "reach_m": 0.04,
+ "rays": 96,
+ "open_share": [0.22, 0.38],
+ "_colour": "Lining of the mouth in the shade, sRGB 8 bit. 78/42/40 read as a flat mauve plate from 30 cm: the lamp reaches it through the gap, while light in a real mouth is lost between its walls. Plausible range 35 to 80 in red with green and blue at about half of it.",
+ "lining_srgb": [46, 24, 23],
+ "version": "2",
+ "consumer": "tools/pharaoh_patient/mouth_lining.py"
+}

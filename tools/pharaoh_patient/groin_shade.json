@@ -1,0 +1,14 @@
+{
+ "_src": "Declared visual assumption (display only), work item N79: how much of the fine ripple of the stretched flank and groin skin its shading shows. No measurement of canine skin relief.",
+ "_zone": "Metres in the patient frame (x across, taken as distance from the midline, so -0.03 is full effect on the midline itself (N105); z along the body, tail negative): full effect inside, fading out over fade_m.",
+ "x_m": [-0.03, 0.17],
+ "z_m": [-0.36, -0.16],
+ "fade_m": 0.03,
+ "_smooth": "Neighbour-averaging passes that make the smooth normal (about 1 mm edges, so 60 passes reach about 8 mm), and the share taken from it.",
+ "passes": 60,
+ "share": 0.8,
+ "_fold": "Degrees between a normal and its smooth normal: full effect up to the first, none from the second on, so that real skin folds stay.",
+ "fold_deg": [25, 45],
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/groin_shade.py"
+}

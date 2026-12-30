@@ -1,0 +1,85 @@
+{
+ "q": {
+  "mandible": -15.0,
+  "scapula_L_extend": 20,
+  "scapula_R_extend": 20,
+  "shoulder_L_extend": 0,
+  "shoulder_R_extend": 0,
+  "elbow_L": -95,
+  "elbow_R": -95,
+  "wrist_L": -50,
+  "wrist_R": -50,
+  "hip_L_extend": -30,
+  "hip_R_extend": -30,
+  "knee_L": -50,
+  "knee_R": -50,
+  "ankle_L": -30,
+  "ankle_R": -30,
+  "C_7_extend": 35.4,
+  "C_5_extend": 11.2,
+  "C_3_extend": 18.3,
+  "C_1_extend": -11.4,
+  "atlas": 30.0,
+  "hip_L_abduct": 0,
+  "hip_R_abduct": 0,
+  "scapula_L_abduct": 0,
+  "shoulder_L_supinate": 0,
+  "scapula_R_abduct": 0,
+  "shoulder_R_supinate": 0,
+  "scapula_L_supinate": 0,
+  "scapula_R_supinate": 0,
+  "Ca_1_extend": -1,
+  "Ca_3_extend": -1,
+  "Ca_5_extend": -1,
+  "Ca_7_extend": -1,
+  "Ca_9_extend": -1,
+  "Ca_11_extend": -1,
+  "Ca_13_extend": -1,
+  "Ca_15_extend": -1,
+  "Ca_17_extend": -1,
+  "Ca_19_extend": -1,
+  "Ca_21_extend": -1,
+  "L_1_extend": 8,
+  "L_3_extend": 8,
+  "L_5_extend": 8,
+  "L_7_extend": 8
+ },
+ "root_rot": [
+  180,
+  0,
+  0
+ ],
+ "shots": [
+  [
+   "surg_top",
+   [
+    0.0,
+    -0.02,
+    1.9
+   ],
+   "body",
+   50
+  ],
+  [
+   "surg_side",
+   [
+    0.0,
+    -2.2,
+    0.25
+   ],
+   "body",
+   55
+  ],
+  [
+   "surg_34",
+   [
+    0.9,
+    -1.4,
+    0.9
+   ],
+   "body",
+   50
+  ]
+ ],
+ "_src": "2026-12-12 #214 ultrasound guide, lateral recumbency: exported in the tied dorsal frame (trunk, neck and tail as surg_p7, so the CT fit and the eyes stay valid); SurgeryWorld.Ultrasound turns the whole patient a quarter turn onto the chosen side. Limbs near standing with mild flexion (elbow/stifle -15, carpus/hock -10, no abduction or rotation), symmetric because either side can be down. Declared visual assumptions inside the model ranges. | 2026-12-14 ultrasound guide note: lateral export 0.629 m wide, paws off table. Alternative B (us_lateral_flex.json is A): limbs re-posed to a relaxed lateral recumbency flexion with the forepaws kept apart (A lets the two forepaws meet and cross the midline by about 2 cm each). Symmetric because either side can be down, no abduction or rotation: scapula 0 -> 20 (caudal rotation, + in this model), shoulder 0 (unchanged; flexing it here brings the forepaws together), elbow -15 -> -95, carpus -10 -> -50, hip 0 -> -30 (flexion, - in this model), stifle -15 -> -50, tarsus -10 -> -30. Target: dorso-ventral extent of the exported skin (Unity y of the tied dorsal frame, the width across the table after the quarter turn) as near 0.45 m as the forepaw clearance allows (golden lateral 0.405-0.41 m). Declared visual assumptions inside the model joint ranges (dog.xml: scapula -30..30, elbow -100..30, carpus -110..10, hip -115..60, stifle -95..25, tarsus -100..20), not measured joint angles."
+}

@@ -1,0 +1,703 @@
+{
+  "schema": 2,
+  "sourceSha256": "7e550646a303b5cc307ef0dc57f851f1966856bdb8538917fbf4a060ef62a8ef",
+  "fixtureSha256": "4c87eb740fd180e4315ec4018dedf2ea66af9a764a1002f69175e9ae1174c075",
+  "reviewStatus": "VERIFIED_LOCAL_Z_MIRROR_RIGHT_REFERENCE_REWORK",
+  "unit": "metre",
+  "baselineNativeFrame": 1,
+  "limits": "Left thumb111/index96.125 recorded rotation endpoints, mirrored absolute local reference on right; baseline original right source1 retained. Candidate only. No clinical grasp, anatomical pad certification, actual keyboard input or learner credit.",
+  "hands": [
+    {
+      "renderer": "CC0 LEFT operative glove248",
+      "boneNames": [
+        "lowerarm01.L",
+        "lowerarm02.L",
+        "wrist.L",
+        "finger1-1.L",
+        "finger1-2.L",
+        "finger1-3.L",
+        "metacarpal1.L",
+        "finger2-1.L",
+        "finger2-2.L",
+        "finger2-3.L",
+        "metacarpal2.L",
+        "finger3-1.L",
+        "finger3-2.L",
+        "finger3-3.L",
+        "metacarpal3.L",
+        "finger4-1.L",
+        "finger4-2.L",
+        "finger4-3.L",
+        "metacarpal4.L",
+        "finger5-1.L",
+        "finger5-2.L",
+        "finger5-3.L"
+      ],
+      "boneParents": [
+        "",
+        "lowerarm01.L",
+        "lowerarm02.L",
+        "wrist.L",
+        "finger1-1.L",
+        "finger1-2.L",
+        "wrist.L",
+        "metacarpal1.L",
+        "finger2-1.L",
+        "finger2-2.L",
+        "wrist.L",
+        "metacarpal2.L",
+        "finger3-1.L",
+        "finger3-2.L",
+        "wrist.L",
+        "metacarpal3.L",
+        "finger4-1.L",
+        "finger4-2.L",
+        "wrist.L",
+        "metacarpal4.L",
+        "finger5-1.L",
+        "finger5-2.L"
+      ],
+      "joints": [
+        {
+          "controlIndex": 3,
+          "boneName": "finger1-1.L",
+          "channel": "thumb",
+          "baseline": {
+            "x": 0.021020866455521182,
+            "y": -0.19075694240237198,
+            "z": 0.31914055407585684,
+            "w": 0.92807285212041
+          },
+          "reference": {
+            "x": -0.026135450847329853,
+            "y": -0.43731432531574027,
+            "z": 0.23234224187249067,
+            "w": 0.8683836719586053
+          },
+          "referenceNativeFrame": 111
+        },
+        {
+          "controlIndex": 4,
+          "boneName": "finger1-2.L",
+          "channel": "thumb",
+          "baseline": {
+            "x": -0.04641311113067677,
+            "y": 0.04336641470704432,
+            "z": -0.1098213921918157,
+            "w": 0.991919572852396
+          },
+          "reference": {
+            "x": -0.08604215557771633,
+            "y": 0.047723391674226075,
+            "z": -0.10799936775298133,
+            "w": 0.989270115749791
+          },
+          "referenceNativeFrame": 111
+        },
+        {
+          "controlIndex": 5,
+          "boneName": "finger1-3.L",
+          "channel": "thumb",
+          "baseline": {
+            "x": -0.038380590611142074,
+            "y": 0.015967972763203234,
+            "z": -0.03380765817018171,
+            "w": 0.9985634663651689
+          },
+          "reference": {
+            "x": -0.14444397347617588,
+            "y": 0.01947555494680202,
+            "z": -0.031916105494809485,
+            "w": 0.9888063528800632
+          },
+          "referenceNativeFrame": 111
+        },
+        {
+          "controlIndex": 7,
+          "boneName": "finger2-1.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.19575178971703264,
+            "y": 0.021760787139158133,
+            "z": -0.08063332362031443,
+            "w": 0.9770905649363342
+          },
+          "reference": {
+            "x": -0.3135078468128188,
+            "y": 0.03359731876736737,
+            "z": -0.03752988825032282,
+            "w": 0.9482486792220448
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 8,
+          "boneName": "finger2-2.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.16317137026956607,
+            "y": 0.007667902775534228,
+            "z": -0.028590743624340227,
+            "w": 0.9861535765642107
+          },
+          "reference": {
+            "x": -0.5234612853183782,
+            "y": 0.017896054638722802,
+            "z": -0.023578766119594228,
+            "w": 0.8515351171792488
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 9,
+          "boneName": "finger2-3.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.02930693081445872,
+            "y": 0.00021415029964082764,
+            "z": -0.0006482529815805759,
+            "w": 0.9995702265043501
+          },
+          "reference": {
+            "x": -0.17634073301145495,
+            "y": 0.0003073764840803773,
+            "z": -0.0006095997338858496,
+            "w": 0.9843289489742971
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 11,
+          "boneName": "finger3-1.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.14324496913227286,
+            "y": -0.0014769305712601145,
+            "z": -0.044116297672900304,
+            "w": 0.988702407084163
+          },
+          "reference": {
+            "x": -0.27981006778047945,
+            "y": 0.004693649776239194,
+            "z": -0.04389075041374883,
+            "w": 0.9590400917837478
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 12,
+          "boneName": "finger3-2.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.1521282313284285,
+            "y": -0.0047008033106205,
+            "z": 0.024030015015376098,
+            "w": 0.988057418402129
+          },
+          "reference": {
+            "x": -0.36408502950633215,
+            "y": -0.0098315636214922,
+            "z": 0.022424984231950284,
+            "w": 0.9310437968905259
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 13,
+          "boneName": "finger3-3.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.03378985359819405,
+            "y": 0.003602496951354594,
+            "z": -0.013029465942524774,
+            "w": 0.9993375309807897
+          },
+          "reference": {
+            "x": -0.17290989045063276,
+            "y": 0.005385432865317609,
+            "z": -0.012399305249091533,
+            "w": 0.9848448731280187
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 15,
+          "boneName": "finger4-1.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.18980120474086995,
+            "y": -0.009121418564446482,
+            "z": -0.1329581480890152,
+            "w": 0.972735541274722
+          },
+          "reference": {
+            "x": -0.37927056458789077,
+            "y": 0.017475146112426,
+            "z": -0.13211996479663116,
+            "w": 0.9156379049644401
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 16,
+          "boneName": "finger4-2.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.17444137459591616,
+            "y": -0.006213761188378866,
+            "z": 0.03071191020153969,
+            "w": 0.9841688750274283
+          },
+          "reference": {
+            "x": -0.43962848380523784,
+            "y": -0.014459176795195648,
+            "z": 0.02779861914475052,
+            "w": 0.8976329791218447
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 17,
+          "boneName": "finger4-3.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.036019290140661256,
+            "y": 0.0073860702222505095,
+            "z": -0.026574496038129444,
+            "w": 0.9989703963905809
+          },
+          "reference": {
+            "x": -0.19471340343161714,
+            "y": 0.01152551458848986,
+            "z": -0.025058325386516006,
+            "w": 0.9804723011724352
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 19,
+          "boneName": "finger5-1.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.28432213521669797,
+            "y": -0.000353714344240687,
+            "z": 0.013314827092601896,
+            "w": 0.9586362781010713
+          },
+          "reference": {
+            "x": -0.5040433135761291,
+            "y": -0.0035085652821503013,
+            "z": 0.012849141540172524,
+            "w": 0.8635756640680291
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 20,
+          "boneName": "finger5-2.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.14308633941333132,
+            "y": -0.00037444929513594417,
+            "z": 0.0010637782928302703,
+            "w": 0.9897095673159687
+          },
+          "reference": {
+            "x": -0.42917478934601655,
+            "y": -0.0006720846805929925,
+            "z": 0.0009056096003917309,
+            "w": 0.9032207528413174
+          },
+          "referenceNativeFrame": 96.125
+        },
+        {
+          "controlIndex": 21,
+          "boneName": "finger5-3.L",
+          "channel": "index",
+          "baseline": {
+            "x": -0.057862107086007954,
+            "y": 0.005933658878656888,
+            "z": -0.014437576431112266,
+            "w": 0.9982025469025186
+          },
+          "reference": {
+            "x": -0.2356350713379232,
+            "y": 0.008422558277609899,
+            "z": -0.01314203190975579,
+            "w": 0.9717162449320867
+          },
+          "referenceNativeFrame": 96.125
+        }
+      ]
+    },
+    {
+      "renderer": "CC0 RIGHT operative glove248",
+      "boneNames": [
+        "lowerarm01.R",
+        "lowerarm02.R",
+        "wrist.R",
+        "finger1-1.R",
+        "finger1-2.R",
+        "finger1-3.R",
+        "metacarpal1.R",
+        "finger2-1.R",
+        "finger2-2.R",
+        "finger2-3.R",
+        "metacarpal2.R",
+        "finger3-1.R",
+        "finger3-2.R",
+        "finger3-3.R",
+        "metacarpal3.R",
+        "finger4-1.R",
+        "finger4-2.R",
+        "finger4-3.R",
+        "metacarpal4.R",
+        "finger5-1.R",
+        "finger5-2.R",
+        "finger5-3.R"
+      ],
+      "boneParents": [
+        "",
+        "lowerarm01.R",
+        "lowerarm02.R",
+        "wrist.R",
+        "finger1-1.R",
+        "finger1-2.R",
+        "wrist.R",
+        "metacarpal1.R",
+        "finger2-1.R",
+        "finger2-2.R",
+        "wrist.R",
+        "metacarpal2.R",
+        "finger3-1.R",
+        "finger3-2.R",
+        "wrist.R",
+        "metacarpal3.R",
+        "finger4-1.R",
+        "finger4-2.R",
+        "wrist.R",
+        "metacarpal4.R",
+        "finger5-1.R",
+        "finger5-2.R"
+      ],
+      "joints": [
+        {
+          "controlIndex": 3,
+          "boneName": "finger1-1.R",
+          "channel": "thumb",
+          "baseline": {
+            "x": -0.019624459328370883,
+            "y": 0.35211883348424944,
+            "z": 0.5871025773617827,
+            "w": 0.7286547682935403
+          },
+          "reference": {
+            "x": 0.026135450847329853,
+            "y": 0.43731432531574027,
+            "z": 0.23234224187249067,
+            "w": 0.8683836719586053
+          },
+          "referenceNativeFrame": 111,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 4,
+          "boneName": "finger1-2.R",
+          "channel": "thumb",
+          "baseline": {
+            "x": 0.038115423086040774,
+            "y": -0.04244638059706837,
+            "z": -0.1101802628306958,
+            "w": 0.9922730617021404
+          },
+          "reference": {
+            "x": 0.08604215557771633,
+            "y": -0.047723391674226075,
+            "z": -0.10799936775298133,
+            "w": 0.989270115749791
+          },
+          "referenceNativeFrame": 111,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 5,
+          "boneName": "finger1-3.R",
+          "channel": "thumb",
+          "baseline": {
+            "x": 0.012158054401223577,
+            "y": -0.015075147222933462,
+            "z": -0.034215145067192414,
+            "w": 0.9992268238480264
+          },
+          "reference": {
+            "x": 0.14444397347617588,
+            "y": -0.01947555494680202,
+            "z": -0.031916105494809485,
+            "w": 0.9888063528800632
+          },
+          "referenceNativeFrame": 111,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 7,
+          "boneName": "finger2-1.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.4691947858955287,
+            "y": -0.041743909033862936,
+            "z": 0.055869308587953595,
+            "w": 0.8803364807304793
+          },
+          "reference": {
+            "x": 0.3135078468128188,
+            "y": -0.03359731876736737,
+            "z": -0.03752988825032282,
+            "w": 0.9482486792220448
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 8,
+          "boneName": "finger2-2.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.36387602066086494,
+            "y": -0.013423081883149645,
+            "z": -0.026382723561030462,
+            "w": 0.930976913977073
+          },
+          "reference": {
+            "x": 0.5234612853183782,
+            "y": -0.017896054638722802,
+            "z": -0.023578766119594228,
+            "w": 0.8515351171792488
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 9,
+          "boneName": "finger2-3.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.01855542447317624,
+            "y": -0.00020715246978856932,
+            "z": -0.0006505098364319286,
+            "w": 0.9998276002128703
+          },
+          "reference": {
+            "x": 0.17634073301145495,
+            "y": -0.0003073764840803773,
+            "z": -0.0006095997338858496,
+            "w": 0.9843289489742971
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 11,
+          "boneName": "finger3-1.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.27981006872808367,
+            "y": -0.004693645559083289,
+            "z": -0.04389075638256579,
+            "w": 0.9590400912547489
+          },
+          "reference": {
+            "x": 0.27981006778047945,
+            "y": -0.004693649776239194,
+            "z": -0.04389075041374883,
+            "w": 0.9590400917837478
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 12,
+          "boneName": "finger3-2.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.36408506821872444,
+            "y": 0.009831550712006002,
+            "z": 0.02242497403356362,
+            "w": 0.9310437821339864
+          },
+          "reference": {
+            "x": 0.36408502950633215,
+            "y": 0.0098315636214922,
+            "z": 0.022424984231950284,
+            "w": 0.9310437968905259
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 13,
+          "boneName": "finger3-3.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.1729099098405596,
+            "y": -0.005385405957905157,
+            "z": -0.012399278657886488,
+            "w": 0.9848448702056393
+          },
+          "reference": {
+            "x": 0.17290989045063276,
+            "y": -0.005385432865317609,
+            "z": -0.012399305249091533,
+            "w": 0.9848448731280187
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 15,
+          "boneName": "finger4-1.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.37927057759265,
+            "y": -0.017475124603990224,
+            "z": -0.13211997409925955,
+            "w": 0.9156378986458695
+          },
+          "reference": {
+            "x": 0.37927056458789077,
+            "y": -0.017475146112426,
+            "z": -0.13211996479663116,
+            "w": 0.9156379049644401
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 16,
+          "boneName": "finger4-2.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.43962852576710804,
+            "y": 0.014459184686714182,
+            "z": 0.027798642435622814,
+            "w": 0.8976329577220142
+          },
+          "reference": {
+            "x": 0.43962848380523784,
+            "y": 0.014459176795195648,
+            "z": 0.02779861914475052,
+            "w": 0.8976329791218447
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 17,
+          "boneName": "finger4-3.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.194713390311739,
+            "y": -0.011525524126829032,
+            "z": -0.025058332052853256,
+            "w": 0.9804723034954324
+          },
+          "reference": {
+            "x": 0.19471340343161714,
+            "y": -0.01152551458848986,
+            "z": -0.025058325386516006,
+            "w": 0.9804723011724352
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 19,
+          "boneName": "finger5-1.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.5040433150725975,
+            "y": 0.0035085412820382647,
+            "z": 0.012849114810113338,
+            "w": 0.8635756636898096
+          },
+          "reference": {
+            "x": 0.5040433135761291,
+            "y": 0.0035085652821503013,
+            "z": 0.012849141540172524,
+            "w": 0.8635756640680291
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 20,
+          "boneName": "finger5-2.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.4291748055020622,
+            "y": 0.000672096855208926,
+            "z": 0.0009056121047778962,
+            "w": 0.9032207451530329
+          },
+          "reference": {
+            "x": 0.42917478934601655,
+            "y": 0.0006720846805929925,
+            "z": 0.0009056096003917309,
+            "w": 0.9032207528413174
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        },
+        {
+          "controlIndex": 21,
+          "boneName": "finger5-3.R",
+          "channel": "index",
+          "baseline": {
+            "x": 0.23563508273267317,
+            "y": -0.008422552412302713,
+            "z": -0.01314203686932907,
+            "w": 0.9717162421526943
+          },
+          "reference": {
+            "x": 0.2356350713379232,
+            "y": -0.008422558277609899,
+            "z": -0.01314203190975579,
+            "w": 0.9717162449320867
+          },
+          "referenceNativeFrame": 96.125,
+          "referenceSourceSide": "left_absolute_local_reference_conjugated_by_verified_local_Z"
+        }
+      ]
+    }
+  ],
+  "rightReferenceMethod": "Absolute original left local reference quaternion conjugated by verified positive bone-local Z reflection. Parent inverse-child cancels world XZY conversion; common proxy X basis commutes. Right source1 baseline retained. Earlier world-Y interpreted as bone-local axis candidates are rejected. No pose or vertex-error fitting.",
+  "rightOriginalRecordedReferenceRejected": true,
+  "restMirrorObservation": {
+    "schema": "native-hand-rest-mirror-observation.v1",
+    "batch": "engineering-hand-metric-pose-input-d-20261002",
+    "pairedBones": 22,
+    "nativeReflectionAxis": "Z",
+    "unityXzyReflectionAxis": "Y",
+    "maximumRestPositionErrorMetres": 0,
+    "maximumRestUnitDirectionError": 0,
+    "positionGateMetres": 1e-06,
+    "unitDirectionGate": 1e-05,
+    "gateSource": "Existing source geometry and unit direction parity gates; engineering only, not clinical."
+  },
+  "thumbReferenceNativeFrame": 111,
+  "indexReferenceNativeFrame": 96.125,
+  "positiveLocalReflectionObservation": {
+    "schema": "positive-bone-local-reflection-observation.v1",
+    "batch": "engineering-hand-contact-unity-c-20261002",
+    "sourceFixtureSha256": "4c87eb740fd180e4315ec4018dedf2ea66af9a764a1002f69175e9ae1174c075",
+    "nativeMatricesSha256": "02eafcd32a03d2d171e3be836ccadc6dd9c217cd0b5801c981af5ef9689d4a0e",
+    "worldMappingMaximumElementError": 0,
+    "pairedNonRootBones": 21,
+    "localMirrorMatrixMaximumElementErrors": {
+      "Y": 1.2454942469857062,
+      "Z": 3.3306690738754696e-16
+    },
+    "establishedLocalReflectionAxis": "Z",
+    "reason": "Parent inverse times child cancels world XZY conversion. Common positive-proxy X reflection commutes with native Z. Local input uses Z, while contact world coordinates use XZY.",
+    "limits": "Matrix identity observation, not fitted pose/mesh or clinical approval."
+  }
+}

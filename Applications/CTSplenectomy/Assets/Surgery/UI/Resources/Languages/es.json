@@ -1,0 +1,3320 @@
+{
+"strings": [
+{
+"ko": "후처리 장기 자산 미연결 · CT 기준 표시",
+"to": "Recurso del órgano posprocesado no conectado · se muestra la referencia del CT"
+},
+{
+"ko": "후처리 표시 자산이 검증되면 선택할 수 있습니다.",
+"to": "Se podrá seleccionar cuando se valide el recurso de visualización posprocesado."
+},
+{
+"ko": "후처리 자산 검증 실패 · CT 기준 표시",
+"to": "Falló la validación del recurso posprocesado · se muestra la referencia del CT"
+},
+{
+"ko": "자산을 활성화하지 않았습니다. 상세 오류는 실행 로그에서 확인하세요.",
+"to": "No se activó el recurso. Consulte el error detallado en el registro de ejecución."
+},
+{
+"ko": "검증된 후처리 자산 연결 · 해부학 정확성 검토는 별도",
+"to": "Recurso posprocesado validado conectado · la revisión de la exactitud anatómica se hace aparte"
+},
+{
+"ko": "후처리: {0}\nCT 기준 유지: {1}\nlabel 50: 미확정 CT 영역 · 비장으로 식별하지 않음",
+"to": "Posprocesado: {0}\nReferencia CT mantenida: {1}\nlabel 50: región del CT sin determinar · no se identifica como bazo"
+},
+{
+"ko": "압박 후에도 출혈이 계속됩니다. 겸자를 혈관에 수직으로 거세요.",
+"to": "El sangrado continúa tras la compresión. Coloque la pinza perpendicular al vaso."
+},
+{
+"ko": "이 출혈점은 이미 압박했습니다.",
+"to": "Este punto de sangrado ya se ha comprimido."
+},
+{
+"ko": "거즈로 문지르지 말고 제자리에서 눌러 압박하세요.",
+"to": "No frote con la gasa; comprima presionando en el sitio."
+},
+{
+"ko": "거즈를 떼기 전에 더 오래 눌러 압박하세요.",
+"to": "Presione durante más tiempo antes de retirar la gasa."
+},
+{
+"ko": "압박으로 출혈이 멈췄습니다.",
+"to": "El sangrado se detuvo con la compresión."
+},
+{
+"ko": "먼저 말아 쥔 거즈로 눌러 압박하세요.",
+"to": "Primero comprima con una gasa enrollada."
+},
+{
+"ko": "겸자는 이미 걸려 있습니다.",
+"to": "La pinza ya está colocada."
+},
+{
+"ko": "겸자 턱을 혈관과 수직으로 맞추세요.",
+"to": "Coloque las ramas de la pinza perpendiculares al vaso."
+},
+{
+"ko": "겸자로 출혈 혈관을 잡았습니다. 전기소작기를 겸자에 대어 소작하세요.",
+"to": "Ha sujetado el vaso sangrante con la pinza. Aplique el electrocauterio a la pinza para cauterizar."
+},
+{
+"ko": "먼저 겸자를 혈관에 수직으로 거세요.",
+"to": "Primero coloque la pinza perpendicular al vaso."
+},
+{
+"ko": "접지판이 확인되지 않아 단극 소작을 쓸 수 없습니다.",
+"to": "No se ha comprobado la placa de tierra, así que no se puede usar la cauterización monopolar."
+},
+{
+"ko": "조직이 아니라 출혈 혈관을 잡은 겸자에 전기소작기를 대세요.",
+"to": "Aplique el electrocauterio a la pinza que sujeta el vaso sangrante, no al tejido."
+},
+{
+"ko": "겸자를 통해 소작해 출혈이 멈췄습니다.",
+"to": "Se cauterizó a través de la pinza y el sangrado se detuvo."
+},
+{
+"ko": "이 가지는 이미 완료되었습니다.",
+"to": "Esta rama ya está terminada."
+},
+{
+"ko": "혈관 길이를 알 수 없습니다.",
+"to": "No se puede conocer la longitud del vaso."
+},
+{
+"ko": "한 번 묶은 혈관을 잘랐습니다. 피가 나지 않습니다.",
+"to": "Ha cortado un vaso ligado una sola vez. No sangra."
+},
+{
+"ko": "묶음이 느슨해 잘린 끝에서 피가 배어 나옵니다.",
+"to": "La ligadura está floja y rezuma sangre por el extremo cortado."
+},
+{
+"ko": "묶음이 혈관을 막지 못해 잘린 끝에서 피가 납니다.",
+"to": "La ligadura no ha ocluido el vaso y sangra por el extremo cortado."
+},
+{
+"ko": "결찰 전에 절단해 출혈이 발생했습니다.",
+"to": "Se cortó antes de ligar y se produjo sangrado."
+},
+{
+"ko": "출혈 중입니다. 환축 쪽에 다시 결찰하세요.",
+"to": "Hay sangrado. Vuelva a ligar en el lado del paciente."
+},
+{
+"ko": "이 단계에는 다른 도구가 필요합니다.",
+"to": "En este paso se necesita otro instrumento."
+},
+{
+"ko": "순서가 맞지 않습니다: {0}",
+"to": "El orden no es correcto: {0}"
+},
+{
+"ko": "장력이 너무 큽니다. 비장을 덜 당기세요.",
+"to": "La tensión es excesiva. Tire menos del bazo."
+},
+{
+"ko": "너무 세게 당겨 혈관이 찢어졌습니다.",
+"to": "Ha tirado con demasiada fuerza y el vaso se ha desgarrado."
+},
+{
+"ko": "혈관이 펼쳐질 만큼 비장을 알맞게 당기세요.",
+"to": "Tire del bazo lo suficiente para que el vaso quede extendido."
+},
+{
+"ko": "췌장 쪽 가지입니다. 비장 쪽 가지를 고르세요.",
+"to": "Es una rama del lado del páncreas. Elija una rama del lado del bazo."
+},
+{
+"ko": "혈관에 너무 가깝습니다.",
+"to": "Está demasiado cerca del vaso."
+},
+{
+"ko": "박리 중 혈관이 손상되었습니다.",
+"to": "El vaso se ha dañado durante la disección."
+},
+{
+"ko": "혈관 주위 창을 더 넓히세요.",
+"to": "Amplíe más la ventana alrededor del vaso."
+},
+{
+"ko": "실이 혈관 뒤로 통과하지 않았습니다. 겸자를 박리 창으로 넣어 실 끝을 반대편으로 빼세요.",
+"to": "El hilo no ha pasado por detrás del vaso. Introduzca la pinza por la ventana de disección y saque el extremo del hilo al otro lado."
+},
+{
+"ko": "첫 결찰과 간격을 더 두세요.",
+"to": "Deje más distancia con la primera ligadura."
+},
+{
+"ko": "너무 세게 조였습니다.",
+"to": "Ha apretado demasiado."
+},
+{
+"ko": "매듭이 느슨합니다. 더 조이세요.",
+"to": "El nudo está flojo. Apriételo más."
+},
+{
+"ko": "매듭 상태가 좋지 않습니다. 절단 후 확인하세요.",
+"to": "El nudo no está en buen estado. Compruébelo después de cortar."
+},
+{
+"ko": "결찰 전에 이미 절단한 가지입니다. 지혈을 확인하세요.",
+"to": "Es una rama que ya se cortó antes de ligarla. Compruebe la hemostasia."
+},
+{
+"ko": "봉합띠보다 환축 쪽입니다. 봉합띠 안에서 자르세요.",
+"to": "Está más hacia el paciente que la banda de sellado. Corte dentro de la banda de sellado."
+},
+{
+"ko": "봉합띠 안에서 자르세요.",
+"to": "Corte dentro de la banda de sellado."
+},
+{
+"ko": "봉합띠 밖을 잘라 출혈이 있습니다.",
+"to": "Hay sangrado porque se cortó fuera de la banda de sellado."
+},
+{
+"ko": "봉합한 끝이 너무 짧습니다.",
+"to": "El extremo sellado es demasiado corto."
+},
+{
+"ko": "봉합한 끝이 짧아 피가 납니다.",
+"to": "El extremo sellado es corto y sangra."
+},
+{
+"ko": "자른 뒤 봉합한 끝에서 피가 납니다.",
+"to": "Sangra por el extremo sellado después de cortar."
+},
+{
+"ko": "결찰보다 비장 쪽에서 자르세요.",
+"to": "Corte más hacia el bazo que la ligadura."
+},
+{
+"ko": "묶은 자리에서 너무 가깝게 잘랐습니다.",
+"to": "Ha cortado demasiado cerca de la ligadura."
+},
+{
+"ko": "커프가 짧아 결찰이 빠졌습니다.",
+"to": "El muñón era corto y la ligadura se ha salido."
+},
+{
+"ko": "자른 뒤 묶은 끝에서 피가 납니다.",
+"to": "Sangra por el extremo ligado después de cortar."
+},
+{
+"ko": "실이 혈관 뒤로 통과하지 않았습니다. 겸자로 실 끝을 혈관 반대편으로 빼세요.",
+"to": "El hilo no ha pasado por detrás del vaso. Saque el extremo del hilo al otro lado del vaso con la pinza."
+},
+{
+"ko": "재결찰 장력을 범위 안으로 맞추세요.",
+"to": "Ajuste la tensión de la nueva ligadura dentro del intervalo."
+},
+{
+"ko": "자른 자리보다 몸 쪽을 묶으세요.",
+"to": "Ligue más hacia el cuerpo que el punto de corte."
+},
+{
+"ko": "재결찰로 출혈이 멈췄습니다.",
+"to": "El sangrado se detuvo con la nueva ligadura."
+},
+{
+"ko": "겸자를 풀자 다시 피가 납니다.",
+"to": "Al soltar la pinza vuelve a sangrar."
+},
+{
+"ko": "겸자로 혈관을 잡아 피가 멎었습니다. 아직 묶지 않았습니다.",
+"to": "Sujetó el vaso con la pinza y dejó de sangrar. Todavía no está ligado."
+},
+{
+"ko": "혈관 봉합기는 겸자로 잡은 다음, 결찰 대신 씁니다.",
+"to": "El sellador de vasos se usa en lugar de la ligadura, después de sujetar con la pinza."
+},
+{
+"ko": "봉합띠가 비장문에 닿습니다. 환축 쪽으로 옮겨 봉합하세요.",
+"to": "La banda de sellado toca el hilio esplénico. Selle desplazándose hacia el lado del paciente."
+},
+{
+"ko": "혈관을 봉합했습니다. 봉합띠 안에서 가위로 자르세요.",
+"to": "Vaso sellado. Córtelo con las tijeras dentro de la banda de sellado."
+},
+{
+"ko": "실을 보조 손과 반대 방향으로 당기세요(어긋남 {0}°).",
+"to": "Tire del hilo en dirección opuesta a la mano auxiliar (desviación de {0}°)."
+},
+{
+"ko": "양쪽 실을 같은 힘으로 당기세요(보조 {0}% · 당김 {1}%).",
+"to": "Tire de ambos hilos con la misma fuerza (auxiliar {0}% · tracción {1}%)."
+},
+{
+"ko": "같은 방향으로 연달아 던졌습니다(그래니 매듭). 방향을 번갈아 던지세요.",
+"to": "Ha hecho dos lazadas seguidas en la misma dirección (nudo de la abuela). Alterne la dirección de las lazadas."
+},
+{
+"ko": "실 꼬리 {0} · 권장 {1}~{2} mm.",
+"to": "Cola del hilo {0} · recomendado {1}~{2} mm."
+},
+{
+"ko": "매듭을 {0}번만 던졌습니다. 최소 {1}번 교대로 던지세요.",
+"to": "Solo ha hecho {0} lazadas. Haga al menos {1}, alternando."
+},
+{
+"ko": "양측 첫 번째",
+"to": "Ambos lados: primero"
+},
+{
+"ko": "양측 반대편",
+"to": "Ambos lados: opuesto"
+},
+{
+"ko": "머리 쪽",
+"to": "Lado craneal"
+},
+{
+"ko": "꼬리 쪽",
+"to": "Lado caudal"
+},
+{
+"ko": "초기 환축 준비 구역·수술실·손 소독 구역과 이동 경로 확인",
+"to": "Comprobar la zona de preparación inicial del paciente, el quirófano, la zona de desinfección de manos y los recorridos"
+},
+{
+"ko": "기구·가운·수술포 팩의 포장 손상과 개봉 상태 확인",
+"to": "Comprobar daños en el envoltorio y si están abiertos los paquetes de instrumental, batas y paños quirúrgicos"
+},
+{
+"ko": "팩이 젖지 않았는지 확인 · 의심되면 교체",
+"to": "Comprobar que los paquetes no estén mojados · cambiarlos si hay duda"
+},
+{
+"ko": "멸균 처리·취급 기록 확인 · 테이프 변색만으로 확정하지 않기",
+"to": "Comprobar los registros de esterilización y manipulación · no darlo por confirmado solo por el viraje de la cinta"
+},
+{
+"ko": "팩의 보관·운반 및 청결한 기구대 확인",
+"to": "Comprobar el almacenamiento y transporte de los paquetes y que la mesa de instrumental esté limpia"
+},
+{
+"ko": "환축·수술 부위·보호 상태 확인",
+"to": "Comprobar el paciente, el sitio quirúrgico y el estado de protección"
+},
+{
+"ko": "복부 제모가 이미 되어 있는지 확인 · 추가 클리퍼 단계 없음",
+"to": "Comprobar que el abdomen ya esté rasurado · sin paso adicional de maquinilla"
+},
+{
+"ko": "잔털 제거 상태 확인",
+"to": "Comprobar la retirada de los pelos sueltos"
+},
+{
+"ko": "배뇨·방광 준비 필요: 케이스 지시에 따른 준비 확인",
+"to": "Se necesita preparar la micción y la vejiga: comprobar la preparación según las indicaciones del caso"
+},
+{
+"ko": "방광 준비 필요 여부를 선택 · 비해당 처치를 강제하지 않음",
+"to": "Elija si hace falta preparar la vejiga · no se obliga a hacer un procedimiento que no corresponde"
+},
+{
+"ko": "포피 준비 필요: 케이스 지시에 따른 준비 확인",
+"to": "Se necesita preparar el prepucio: comprobar la preparación según las indicaciones del caso"
+},
+{
+"ko": "포피 준비 필요 여부를 선택 · 비해당 처치를 강제하지 않음",
+"to": "Elija si hace falta preparar el prepucio · no se obliga a hacer un procedimiento que no corresponde"
+},
+{
+"ko": "초기 준비 체위와 환축 보호 확인",
+"to": "Comprobar la posición inicial de preparación y la protección del paciente"
+},
+{
+"ko": "초기 비멸균 rough scrub 확인 · 최종 멸균 소독과 구분",
+"to": "Comprobar el lavado grueso inicial no estéril (rough scrub) · distinto de la antisepsia estéril final"
+},
+{
+"ko": "수술실 이동과 준비 구역 분리 확인",
+"to": "Comprobar el traslado al quirófano y la separación de la zona de preparación"
+},
+{
+"ko": "이송·수술 중 보온 준비 확인",
+"to": "Comprobar la preparación para mantener el calor durante el traslado y la cirugía"
+},
+{
+"ko": "최종 체위·수술 부위·압박 부위 확인",
+"to": "Comprobar la posición final, el sitio quirúrgico y los puntos de presión"
+},
+{
+"ko": "단극 소작용 접지판 위치·접촉 확인",
+"to": "Comprobar la posición y el contacto de la placa de tierra para cauterización monopolar"
+},
+{
+"ko": "모니터링·필요 장비와 환축 보호 확인",
+"to": "Comprobar la monitorización, el equipo necesario y la protección del paciente"
+},
+{
+"ko": "최종 소독 수행자 선택 · 같은 수행자는 먼저 멸균 준비",
+"to": "Elegir quién hace la antisepsia final · si es la misma persona, primero debe prepararse en condiciones estériles"
+},
+{
+"ko": "별도 최종 소독 수행자의 멸균 준비 확인",
+"to": "Comprobar la preparación estéril de la persona distinta que hace la antisepsia final"
+},
+{
+"ko": "수술 복장과 장신구 제거 확인",
+"to": "Comprobar la ropa quirúrgica y la retirada de joyas"
+},
+{
+"ko": "손 소독 방식 하나 선택 · brush scrub 또는 brushless rub",
+"to": "Elegir un método de desinfección de manos · cepillado (brush scrub) o frotado sin cepillo (brushless rub)"
+},
+{
+"ko": "선택한 방식으로 손·손톱·전완 소독 확인",
+"to": "Comprobar la desinfección de manos, uñas y antebrazos con el método elegido"
+},
+{
+"ko": "선택 제제 지침에 따른 완전 건조 확인",
+"to": "Comprobar el secado completo según las instrucciones del producto elegido"
+},
+{
+"ko": "선택한 scrub 방식에 맞는 멸균 건조 확인",
+"to": "Comprobar el secado estéril según el método de lavado elegido"
+},
+{
+"ko": "멸균 가운 착용 확인",
+"to": "Comprobar la colocación de la bata estéril"
+},
+{
+"ko": "장갑 착용 방식 하나 선택 · closed / open / assisted",
+"to": "Elegir un método para ponerse los guantes · cerrado / abierto / asistido"
+},
+{
+"ko": "선택 방식의 멸균 장갑 착용과 무균 상태 확인",
+"to": "Comprobar la colocación de los guantes estériles con el método elegido y la asepsia"
+},
+{
+"ko": "세 세트 소독 후 10% 포비돈(또는 4% 클로르헥시딘) 최종 분무 확인",
+"to": "Tras tres rondas de antisepsia, comprobar la pulverización final de povidona yodada al 10% (o clorhexidina al 4%)"
+},
+{
+"ko": "접촉시간 확인 · 포비돈 최소 5분, 클로르헥시딘 0분 · 자동 타이머 판정 아님",
+"to": "Comprobar el tiempo de contacto · povidona mínimo 5 minutos, clorhexidina 0 minutos · no lo determina un temporizador automático"
+},
+{
+"ko": "포피 관리와 수술포 경계 보호 확인",
+"to": "Comprobar el manejo del prepucio y la protección del límite del paño"
+},
+{
+"ko": "포피 처치 비해당 및 수술포 경계 확인",
+"to": "Comprobar que no corresponde preparar el prepucio y revisar el límite del paño"
+},
+{
+"ko": "포를 잡는 손과 경계의 오염 방지 확인",
+"to": "Comprobar que no se contaminen la mano que sujeta el paño ni el borde"
+},
+{
+"ko": "환축·수술대·기구대 사이 멸균 작업영역과 접촉 확인",
+"to": "Comprobar el campo estéril y el contacto entre el paciente, la mesa de operaciones y la mesa de instrumental"
+},
+{
+"ko": "준비 확인 완료 · 손동작이나 실제 멸균은 평가하지 않음",
+"to": "Preparación comprobada · no se evalúan los movimientos de las manos ni la esterilidad real"
+},
+{
+"ko": "환자 위험으로 중단한 시험은 되돌릴 수 없습니다.",
+"to": "Un examen interrumpido por riesgo para el paciente no se puede deshacer."
+},
+{
+"ko": "복벽을 모두 닫아 배 안을 다시 볼 수 없습니다.",
+"to": "Se ha cerrado por completo la pared abdominal y ya no se puede volver a ver el interior del abdomen."
+},
+{
+"ko": "비장을 이미 들어내 앞 과정으로 돌아갈 수 없습니다.",
+"to": "El bazo ya se ha extraído y no se puede volver a los pasos anteriores."
+},
+{
+"ko": "진행",
+"to": "Continuar"
+},
+{
+"ko": "놓은 땀 {0}개를 풀고 배 안을 다시 봄",
+"to": "Retirar {0} puntadas puestas y revisar de nuevo el abdomen"
+},
+{
+"ko": ", 겸자로 잡아 둠",
+"to": ", sujeto con pinza"
+},
+{
+"ko": ", 피가 나는 상태",
+"to": ", sangrando"
+},
+{
+"ko": ", 비장을 들어낸 뒤 지혈함",
+"to": ", hemostasia hecha tras extraer el bazo"
+},
+{
+"ko": "혈관 {0}: 피가 나는 채로 봉합함",
+"to": "Vaso {0}: se suturó mientras sangraba"
+},
+{
+"ko": "혈관 {0}: 지혈 겸자를 배 안에 둔 채 봉합함",
+"to": "Vaso {0}: se suturó con la pinza hemostática dentro del abdomen"
+},
+{
+"ko": " (피 나는 혈관은 없었음)",
+"to": " (no había vasos sangrando)"
+},
+{
+"ko": "혈관 끝과 배 안을 다시 확인하지 않음{0}",
+"to": "No se volvieron a revisar los extremos de los vasos ni el abdomen{0}"
+},
+{
+"ko": "거즈·기구 계수를 하지 않음: 배 안에 남은 것이 없는지 알 수 없음",
+"to": "No se hizo el recuento de gasas ni de instrumental: no se sabe si quedó algo dentro del abdomen"
+},
+{
+"ko": "검체를 확인하지 않음: 비장이 모두 나왔는지 알 수 없음",
+"to": "No se comprobó la pieza: no se sabe si salió todo el bazo"
+},
+{
+"ko": "혈관 4: 피가 나는 채로 봉합함",
+"to": "Vaso 4: se suturó mientras sangraba"
+},
+{
+"ko": "계수를 하지 않음",
+"to": "No se hizo el recuento"
+},
+{
+"ko": "거즈로",
+"to": "con una gasa"
+},
+{
+"ko": "겸자",
+"to": "pinza"
+},
+{
+"ko": "놓은 땀을 풀고",
+"to": "Retirar las puntadas puestas y"
+},
+{
+"ko": "검체를 확인하지 않음",
+"to": "No se comprobó la pieza"
+},
+{
+"ko": "없었음",
+"to": "no había"
+},
+{
+"ko": "혈관 4: 묶지 않음, 피가 나는 상태",
+"to": "Vaso 4: sin ligar, sangrando"
+},
+{
+"ko": "평균 혈압이",
+"to": "La presión arterial media"
+},
+{
+"ko": "피 나는 혈관은 없었음",
+"to": "no había vasos sangrando"
+},
+{
+"ko": "계수를",
+"to": "el recuento"
+},
+{
+"ko": "비장을 들어낸 뒤 지혈함",
+"to": "hemostasia hecha tras extraer el bazo"
+},
+{
+"ko": "피가 나는 채로",
+"to": "mientras sangraba"
+},
+{
+"ko": "\n\n배를 닫기 전 확인\n",
+"to": "\n\nComprobaciones antes de cerrar el abdomen\n"
+},
+{
+"ko": "평균 혈압이 {0} mmHg 아래로 떨어져 시험을 끝냈습니다.\n단계: {1}\n흘린 피: 약 {2} mL (전체 혈액의 {3}%)\n피가 나는 혈관: {4}개{5}\n\n교육용 모형이 계산한 값이며 점수가 아닙니다.",
+"to": "El examen ha terminado porque la presión arterial media bajó de {0} mmHg.\nPaso: {1}\nSangre perdida: aprox. {2} mL ({3}% del volumen sanguíneo total)\nVasos sangrando: {4}{5}\n\nSon valores calculados por un modelo educativo y no constituyen una puntuación."
+},
+{
+"ko": "<b>환자 상태</b>\n",
+"to": "<b>Estado del paciente</b>\n"
+},
+{
+"ko": "{0}흘린 피 약 {1} mL (전체 혈액의 {2}%) · 받은 수액 약 {3} mL\n가장 낮은 평균 혈압 {4} mmHg · 위험했던 시간 {5}분 {6}초\n교육용 모형이 계산한 값입니다.",
+"to": "{0}Sangre perdida: aprox. {1} mL ({2}% del volumen sanguíneo total) · fluidos recibidos: aprox. {3} mL\nPresión arterial media más baja: {4} mmHg · tiempo en peligro: {5} min {6} s\nSon valores calculados por un modelo educativo."
+},
+{
+"ko": "마취",
+"to": "Anestesia"
+},
+{
+"ko": "마취 담당이 수액을 줍니다 · 평균 혈압 {0} mmHg",
+"to": "Anestesia administra fluidos · presión arterial media {0} mmHg"
+},
+{
+"ko": "시험 중단",
+"to": "Examen interrumpido"
+},
+{
+"ko": "환자 위험으로 중단 · 평균 혈압 {0} mmHg 미만 · 흘린 피 약 {1} mL",
+"to": "Interrumpido por riesgo para el paciente · presión arterial media inferior a {0} mmHg · sangre perdida aprox. {1} mL"
+},
+{
+"ko": "환자 위험으로 중단",
+"to": "Interrumpido por riesgo para el paciente"
+},
+{
+"ko": "1개",
+"to": "1"
+},
+{
+"ko": "위험했던 시간",
+"to": "tiempo en peligro"
+},
+{
+"ko": "이 과정을 마쳤습니다. 다음 도구: {0}. 도구를 집으면 다음 과정이 시작됩니다.",
+"to": "Ha terminado esta fase. Siguiente instrumento: {0}. Al tomarlo comienza la siguiente fase."
+},
+{
+"ko": "이 과정을 마쳤습니다. 다음 과정에 쓸 도구를 집으면 이어집니다.",
+"to": "Ha terminado esta fase. Se continuará cuando tome el instrumento de la siguiente fase."
+},
+{
+"ko": "다음 과정: {0}",
+"to": "Siguiente fase: {0}"
+},
+{
+"ko": "실 꼬리를 자르지 않았습니다. 꼬리를 자르세요. 한 번 더 누르면 자르지 않고 다음 과정으로 넘어갑니다.",
+"to": "No ha cortado las colas del hilo. Córtelas. Si pulsa una vez más, pasará a la siguiente fase sin cortarlas."
+},
+{
+"ko": "피가 나는 동안에는 씻지 않습니다. 먼저 지혈하세요.",
+"to": "No se lava mientras haya sangrado. Primero haga la hemostasia."
+},
+{
+"ko": "보리 · CT 66053 · 가상 비장 종양",
+"to": "Bori · CT 66053 · tumor esplénico virtual"
+},
+{
+"ko": "병력·환축 확인",
+"to": "Revisar la historia clínica y el paciente"
+},
+{
+"ko": "CT 영상 확인",
+"to": "Revisar las imágenes de CT"
+},
+{
+"ko": "가상 병변 위치 확인",
+"to": "Comprobar la localización de la lesión virtual"
+},
+{
+"ko": "체위와 수술부위 확인",
+"to": "Comprobar la posición y el sitio quirúrgico"
+},
+{
+"ko": "모니터링 준비 확인",
+"to": "Comprobar la preparación de la monitorización"
+},
+{
+"ko": "멸균 기구·작업영역 확인",
+"to": "Comprobar el instrumental estéril y el campo de trabajo"
+},
+{
+"ko": "몸에 남은 혈관 끝과 배 안을 다시 확인",
+"to": "Volver a revisar los extremos de los vasos que quedan en el cuerpo y el abdomen"
+},
+{
+"ko": "거즈·기구 계수 확인",
+"to": "Comprobar el recuento de gasas e instrumental"
+},
+{
+"ko": "검체 확인",
+"to": "Comprobar la pieza"
+},
+{
+"ko": "배를 닫기 전 확인\n",
+"to": "Comprobaciones antes de cerrar el abdomen\n"
+},
+{
+"ko": "\n비장 혈관\n",
+"to": "\nVasos esplénicos\n"
+},
+{
+"ko": "\n환자 상태\n",
+"to": "\nEstado del paciente\n"
+},
+{
+"ko": "{0}기하 결과 기록 · 임상 합격 점수 아님\n복벽\n{1}\n피하\n{2}\n피부\n{3}",
+"to": "{0}Registro de resultados geométricos · no es una puntuación clínica de aprobado\nPared abdominal\n{1}\nSubcutáneo\n{2}\nPiel\n{3}"
+},
+{
+"ko": "<b>배를 닫기 전 확인</b>\n",
+"to": "<b>Comprobaciones antes de cerrar el abdomen</b>\n"
+},
+{
+"ko": "\n\n<b>비장 혈관</b>\n",
+"to": "\n\n<b>Vasos esplénicos</b>\n"
+},
+{
+"ko": "{0}<b>봉합 기록</b>\n측정한 값이며 합격 점수가 아닙니다. 땀마다의 자세한 기록은 결과 파일에 저장됩니다.\n\n<b>복벽</b>\n{1}\n\n<b>피하</b>\n{2}\n\n<b>피부</b>\n{3}",
+"to": "{0}<b>Registro de la sutura</b>\nSon valores medidos, no una puntuación de aprobado. El registro detallado de cada puntada se guarda en el archivo de resultados.\n\n<b>Pared abdominal</b>\n{1}\n\n<b>Subcutáneo</b>\n{2}\n\n<b>Piel</b>\n{3}"
+},
+{
+"ko": "우측 쿼터 드레이프",
+"to": "Paño de cuadrante derecho"
+},
+{
+"ko": "좌측 쿼터 드레이프",
+"to": "Paño de cuadrante izquierdo"
+},
+{
+"ko": "머리 쪽 쿼터 드레이프",
+"to": "Paño de cuadrante craneal"
+},
+{
+"ko": "꼬리 쪽 쿼터 드레이프",
+"to": "Paño de cuadrante caudal"
+},
+{
+"ko": "타월 클램프 · 우측 머리 쪽 모서리",
+"to": "Pinza de campo · esquina craneal derecha"
+},
+{
+"ko": "타월 클램프 · 우측 꼬리 쪽 모서리",
+"to": "Pinza de campo · esquina caudal derecha"
+},
+{
+"ko": "타월 클램프 · 좌측 머리 쪽 모서리",
+"to": "Pinza de campo · esquina craneal izquierda"
+},
+{
+"ko": "타월 클램프 · 좌측 꼬리 쪽 모서리",
+"to": "Pinza de campo · esquina caudal izquierda"
+},
+{
+"ko": "창 전체 드레이프",
+"to": "Paño fenestrado completo"
+},
+{
+"ko": " · 절개선 왕복 닦기 {0} / {1}",
+"to": " · pasadas sobre la línea de incisión {0} / {1}"
+},
+{
+"ko": " · 중앙에서 바깥으로",
+"to": " · del centro hacia fuera"
+},
+{
+"ko": "단계 완료",
+"to": "Paso completado"
+},
+{
+"ko": "비장 혈관 {0} · 출혈 중 · 겸자로 실을 통과시키고 손 매듭으로 조여 지혈하세요",
+"to": "Vaso esplénico {0} · sangrando · pase el hilo con la pinza y apriete con un nudo manual para hacer la hemostasia"
+},
+{
+"ko": "포비돈 소독",
+"to": "Antisepsia con povidona"
+},
+{
+"ko": "알코올 린스",
+"to": "Enjuague con alcohol"
+},
+{
+"ko": "{0} / {1} · 세트 {2} / 3 · {3}",
+"to": "{0} / {1} · serie {2} / 3 · {3}"
+},
+{
+"ko": "피부 절개",
+"to": "Incisión de la piel"
+},
+{
+"ko": "피하층 접근",
+"to": "Abordaje del tejido subcutáneo"
+},
+{
+"ko": "백선·복벽 접근",
+"to": "Abordaje de la línea alba y la pared abdominal"
+},
+{
+"ko": "복막 접근",
+"to": "Abordaje del peritoneo"
+},
+{
+"ko": "복막 가장자리 젖히기",
+"to": "Retraer los bordes del peritoneo"
+},
+{
+"ko": "대망 젖히기 · 위·장 확인",
+"to": "Retraer el omento · comprobar estómago e intestino"
+},
+{
+"ko": "환축 왼쪽 비장과 병변 확인",
+"to": "Comprobar el bazo y la lesión en el lado izquierdo del paciente"
+},
+{
+"ko": "비장 혈관 {0} / {1} · {2}",
+"to": "Vaso esplénico {0} / {1} · {2}"
+},
+{
+"ko": "비장을 당겨 혈관 펼치기",
+"to": "Tirar del bazo para extender los vasos"
+},
+{
+"ko": "혈관과 췌장 쪽 조직 확인",
+"to": "Comprobar los vasos y el tejido del lado del páncreas"
+},
+{
+"ko": "혈관 주변 박리",
+"to": "Disección alrededor del vaso"
+},
+{
+"ko": "겸자로 혈관 잡기",
+"to": "Sujetar el vaso con la pinza"
+},
+{
+"ko": "겸자로 첫 실 통과",
+"to": "Pasar el primer hilo con la pinza"
+},
+{
+"ko": "첫 번째 손 매듭",
+"to": "Primer nudo manual"
+},
+{
+"ko": "겸자로 둘째 실 통과",
+"to": "Pasar el segundo hilo con la pinza"
+},
+{
+"ko": "두 번째 손 매듭",
+"to": "Segundo nudo manual"
+},
+{
+"ko": "묶은 혈관 자르기",
+"to": "Cortar el vaso ligado"
+},
+{
+"ko": "자른 끝에 피가 나는지 확인",
+"to": "Comprobar si sangra el extremo cortado"
+},
+{
+"ko": "혈관 {0} / {1} · {2}",
+"to": "Vaso {0} / {1} · {2}"
+},
+{
+"ko": "{0}: 쿼터 드레이프 위의 클램프를 잡아 표시된 모서리로 끌어 놓으면 두 드레이프와 피부를 함께 물립니다.",
+"to": "{0}: tome la pinza de campo situada sobre el paño de cuadrante y arrástrela hasta la esquina marcada para prender a la vez los dos paños y la piel."
+},
+{
+"ko": "{0}를 환부 경계에 놓고 펼칠 방향으로 드래그하세요.",
+"to": "Coloque {0} en el borde de la zona quirúrgica y arrastre en la dirección en que quiera desplegarlo."
+},
+{
+"ko": "수술포는 준비함에서 선택한 뒤 직접 펼쳐야 합니다.",
+"to": "Debe elegir el paño en la caja de preparación y desplegarlo usted."
+},
+{
+"ko": "\n피부를 겸자로 당긴 채 R을 누르고 놓으면 고정됩니다. R을 다시 누르면 놓습니다.",
+"to": "\nSi pulsa R mientras tracciona la piel con la pinza, al soltar queda fijada. Pulse R de nuevo para soltarla."
+},
+{
+"ko": "시험 봉합: 바늘이 들어갈 곳을 누른 채 나올 곳까지 끄세요. 깊이는 mm 조절이나 바늘을 옮기는 중의 휠로 정합니다. 그 뒤로는 자유롭게 움직이고, 놓는 순간의 결과가 기록됩니다. 위치가 틀려도 고쳐 주지 않습니다.",
+"to": "Sutura de examen: mantenga pulsado donde debe entrar la aguja y arrastre hasta donde debe salir. La profundidad se fija con el control de mm o con la rueda mientras mueve la aguja. Después se mueve libremente y se registra el resultado en el momento de soltar. Aunque la posición sea incorrecta, no se corrige."
+},
+{
+"ko": "이 단계는 완료되었습니다. 다음 단계로 진행하세요. 완료 구역은 다시 조작해도 중복 기록되지 않습니다.",
+"to": "Este paso ya está completado. Pase al siguiente. Si vuelve a manipular una zona completada, no se registra dos veces."
+},
+{
+"ko": "항목을 확인한 뒤 확인 버튼을 누르세요.",
+"to": "Revise los puntos y pulse el botón de confirmación."
+},
+{
+"ko": "가위를 선택하고 매듭 옆 표시점을 눌러 실 끝을 자르세요.",
+"to": "Elija las tijeras y pulse la marca junto al nudo para cortar los extremos del hilo."
+},
+{
+"ko": "표시된 곳을 눌러 바늘 끝을 대세요.",
+"to": "Pulse el lugar marcado para apoyar la punta de la aguja."
+},
+{
+"ko": "표시 경로를 따라 드래그하고 놓으세요. 실이 느슨할 때는 피부가 당겨지지 않습니다.",
+"to": "Arrastre siguiendo el recorrido marcado y suelte. Mientras el hilo esté flojo, la piel no se tracciona."
+},
+{
+"ko": "겸자로 비장을 잡아 드레이프 위의 흰 수술포 중앙으로 옮긴 뒤 놓으세요. 이후 잘 받쳐졌는지와 비장 혈관을 확인하세요.",
+"to": "Sujete el bazo con la pinza, llévelo al centro del paño quirúrgico blanco sobre el paño fenestrado y suéltelo. Después compruebe que está bien apoyado y revise los vasos esplénicos."
+},
+{
+"ko": "겸자로 표시점을 잡고 움직인 뒤 놓으세요. 장기 자유 탐색은 점수에서 제외됩니다. 가려지면 우클릭으로 시점을 높여 보세요.",
+"to": "Sujete la marca con la pinza, muévala y suelte. La exploración libre de órganos no puntúa. Si queda tapada, suba el punto de vista con el clic derecho."
+},
+{
+"ko": "나선 중심에서 시작해 곡선을 따라 닦으세요. 이번 회차를 마친 뒤 마우스를 놓고 새 소독솜으로 다음 회차를 시작하세요.",
+"to": "Empiece en el centro de la espiral y limpie siguiendo la curva. Al terminar esta pasada, suelte el ratón y comience la siguiente con una torunda nueva."
+},
+{
+"ko": "정중선의 머리 쪽 끝에서 시작해 아래로 드래그하세요. 이번 층을 마친 뒤 놓고 다음 층을 시작하세요.",
+"to": "Empiece en el extremo craneal de la línea media y arrastre hacia abajo. Al terminar esta capa, suelte y comience la siguiente."
+},
+{
+"ko": "왼쪽 준비함에서 드레이프를 고른 뒤 경계에 놓고 펼칠 방향으로 드래그하세요.",
+"to": "Elija un paño en la caja de preparación de la izquierda, colóquelo en el borde y arrastre en la dirección en que quiera desplegarlo."
+},
+{
+"ko": "현재 혈관의 소단계에 맞는 도구를 선택하세요. 확인은 클릭, 분리·잡기·결찰은 표시점에서 드래그합니다.",
+"to": "Elija el instrumento que corresponda al subpaso del vaso actual. Para comprobar, haga clic; para disecar, sujetar y ligar, arrastre desde la marca."
+},
+{
+"ko": "도구를 선택하고 수술 부위 위에서 누른 채 움직이세요.",
+"to": "Elija un instrumento y muévalo manteniendo pulsado sobre el sitio quirúrgico."
+},
+{
+"ko": "도구를 선택하고 표시 부위를 조작하세요.",
+"to": "Elija un instrumento y manipule la zona marcada."
+},
+{
+"ko": "경고",
+"to": "Advertencia"
+},
+{
+"ko": "소요 {0}:{1} · 오류 {2} · 경고 {3}",
+"to": "Tiempo {0}:{1} · errores {2} · advertencias {3}"
+},
+{
+"ko": "자동 보정",
+"to": "Corrección automática"
+},
+{
+"ko": "표준 상태로 완료",
+"to": "Completado con estado estándar"
+},
+{
+"ko": "확인으로 완료 · 손동작은 평가 안 함",
+"to": "Completado por confirmación · no se evalúan los movimientos de las manos"
+},
+{
+"ko": "직접 완료",
+"to": "Completado por usted"
+},
+{
+"ko": "저장된 실습을 읽을 수 없습니다. 새 실습을 시작하세요.",
+"to": "No se puede leer la práctica guardada. Empiece una nueva práctica."
+},
+{
+"ko": "환축 확인",
+"to": "Comprobar el paciente"
+},
+{
+"ko": "수술 준비",
+"to": "Preparación quirúrgica"
+},
+{
+"ko": "피부 소독",
+"to": "Antisepsia de la piel"
+},
+{
+"ko": "드레이핑",
+"to": "Colocación de paños"
+},
+{
+"ko": "복부 접근",
+"to": "Abordaje abdominal"
+},
+{
+"ko": "복강 탐색",
+"to": "Exploración abdominal"
+},
+{
+"ko": "비장 노출",
+"to": "Exposición del bazo"
+},
+{
+"ko": "혈관 결찰",
+"to": "Ligadura vascular"
+},
+{
+"ko": "비장 절제",
+"to": "Esplenectomía"
+},
+{
+"ko": "지혈·계수",
+"to": "Hemostasia y recuento"
+},
+{
+"ko": "복벽 봉합",
+"to": "Sutura de la pared abdominal"
+},
+{
+"ko": "피하 봉합",
+"to": "Sutura subcutánea"
+},
+{
+"ko": "피부 봉합",
+"to": "Sutura de la piel"
+},
+{
+"ko": "확인",
+"to": "Confirmar"
+},
+{
+"ko": "클리퍼",
+"to": "Maquinilla"
+},
+{
+"ko": "포비돈 솜",
+"to": "Torunda con povidona"
+},
+{
+"ko": "드레이프",
+"to": "Paño"
+},
+{
+"ko": "메스",
+"to": "Bisturí"
+},
+{
+"ko": "손 매듭",
+"to": "Nudo manual"
+},
+{
+"ko": "가위",
+"to": "Tijeras"
+},
+{
+"ko": "니들홀더",
+"to": "Portaagujas"
+},
+{
+"ko": "알코올 솜",
+"to": "Torunda con alcohol"
+},
+{
+"ko": "전기소작기",
+"to": "Electrocauterio"
+},
+{
+"ko": "거즈",
+"to": "Gasa"
+},
+{
+"ko": "혈관 봉합기",
+"to": "Sellador de vasos"
+},
+{
+"ko": "식염수 그릇",
+"to": "Cuenco de suero salino"
+},
+{
+"ko": "흡인 팁",
+"to": "Cánula de aspiración"
+},
+{
+"ko": "펼침 완료",
+"to": "Desplegado"
+},
+{
+"ko": "[확인 응답] {0} · 손동작 미판정",
+"to": "[Confirmación] {0} · movimientos de las manos no evaluados"
+},
+{
+"ko": "[오염 신고] 소독과 수술포 덮기를 처음부터 다시 함",
+"to": "[Aviso de contaminación] Repetir desde el principio la antisepsia y la colocación de paños"
+},
+{
+"ko": "수술 준비로 돌아왔습니다. 더러워진 장갑과 수술포를 새것으로 바꾸고 소독부터 다시 하세요. 무엇이 닿아 더러워졌는지는 프로그램이 스스로 알아내지 못합니다.",
+"to": "Ha vuelto a la preparación quirúrgica. Cambie los guantes y los paños contaminados por otros nuevos y repita desde la antisepsia. El programa no puede detectar por sí mismo qué contacto los contaminó."
+},
+{
+"ko": "배 안을 살피고, 배를 닫기 전에 할 일을 하세요.",
+"to": "Examine el abdomen y haga lo necesario antes de cerrarlo."
+},
+{
+"ko": "피 나는 혈관 끝을 거즈로 누르세요.",
+"to": "Presione con una gasa el extremo del vaso sangrante."
+},
+{
+"ko": "피가 멎지 않았습니다. 혈관 끝에 지혈 겸자를 거세요.",
+"to": "El sangrado no se ha detenido. Coloque una pinza hemostática en el extremo del vaso."
+},
+{
+"ko": "겸자에 전기소작기를 대어 지지세요.",
+"to": "Aplique el electrocauterio a la pinza para cauterizar."
+},
+{
+"ko": "CT에서 얻은 복부와 교육용 가상 병변을 구분하여 확인하세요.",
+"to": "Revise distinguiendo el abdomen obtenido del CT de la lesión virtual educativa."
+},
+{
+"ko": "화면 갱신에 실패해 기록 저장을 중단했습니다. 홈에서 이전 실습을 복원하거나 초기화하세요.",
+"to": "Falló la actualización de la pantalla y se detuvo el guardado del registro. En el inicio, restaure la práctica anterior o reiníciela."
+},
+{
+"ko": "현재 접촉 제한으로 더 이동할 수 없습니다. 반대 방향으로 움직이거나 놓으세요.",
+"to": "El límite de contacto actual no permite avanzar más. Muévase en sentido contrario o suelte."
+},
+{
+"ko": "접촉을 유지하도록 요청한 이동의 일부만 적용했습니다. 천천히 움직이거나 놓으세요.",
+"to": "Solo se aplicó parte del movimiento solicitado para mantener el contacto. Muévase despacio o suelte."
+},
+{
+"ko": "장기를 잡았습니다. 자유 탐색은 실습 점수에 반영되지 않습니다.",
+"to": "Ha sujetado el órgano. La exploración libre no cuenta para la puntuación de la práctica."
+},
+{
+"ko": "장기 복원이 접촉 제한으로 멈췄습니다. 다시 잡거나 홈으로 이동해 주세요.",
+"to": "La recuperación del órgano se detuvo por el límite de contacto. Vuelva a sujetarlo o vaya al inicio."
+},
+{
+"ko": "피부 움직임을 표시하지 못해 원래 모습으로 복원했습니다. 드래그를 놓고 다시 시도하세요.",
+"to": "No se pudo mostrar el movimiento de la piel y se restauró su aspecto original. Suelte el arrastre e inténtelo de nuevo."
+},
+{
+"ko": "피부 움직임을 복원하지 못했습니다. 현재 화면을 신뢰하지 말고 실습을 다시 시작하세요.",
+"to": "No se pudo restaurar el movimiento de la piel. No confíe en la pantalla actual y reinicie la práctica."
+},
+{
+"ko": "비장 변형 한계에 도달했습니다. 당김을 줄이거나 놓고 다시 시도하세요.",
+"to": "Se ha alcanzado el límite de deformación del bazo. Reduzca la tracción o suelte e inténtelo de nuevo."
+},
+{
+"ko": "비장을 잡았습니다. 원하는 위치로 천천히 움직이세요.",
+"to": "Ha sujetado el bazo. Muévalo despacio hasta la posición deseada."
+},
+{
+"ko": "비장 움직임을 표시하지 못해 원래 위치로 복원했습니다. 드래그를 놓고 다시 시도하세요.",
+"to": "No se pudo mostrar el movimiento del bazo y se restauró su posición original. Suelte el arrastre e inténtelo de nuevo."
+},
+{
+"ko": "장기 움직임을 표시하지 못해 원래 모습으로 복원했습니다. 드래그를 놓고 다시 시도하세요.",
+"to": "No se pudo mostrar el movimiento del órgano y se restauró su aspecto original. Suelte el arrastre e inténtelo de nuevo."
+},
+{
+"ko": "충분히 눌렀습니다. 이제 거즈를 떼고 피가 멎었는지 보세요.",
+"to": "Ya ha presionado lo suficiente. Retire la gasa y vea si ha dejado de sangrar."
+},
+{
+"ko": "여기를 누르기",
+"to": "Presionar aquí"
+},
+{
+"ko": "겸자 걸기",
+"to": "Colocar la pinza"
+},
+{
+"ko": "겸자에 대기",
+"to": "Aplicar a la pinza"
+},
+{
+"ko": " (연습)",
+"to": " (práctica)"
+},
+{
+"ko": "말아 쥔 거즈로 문지르지 말고 눌러 압박",
+"to": "Comprimir presionando con una gasa enrollada, sin frotar"
+},
+{
+"ko": "혈관에 수직으로 겸자 걸기",
+"to": "Colocar la pinza perpendicular al vaso"
+},
+{
+"ko": "전기소작기를 겸자에 대어 소작",
+"to": "Cauterizar aplicando el electrocauterio a la pinza"
+},
+{
+"ko": "출혈점 {0} / {1} · 혈관 {2} 끝{3} · {4}",
+"to": "Punto de sangrado {0} / {1} · extremo del vaso {2}{3} · {4}"
+},
+{
+"ko": "연습용 출혈: 혈관 {0} 끝에서 피가 납니다. 먼저 거즈로 누르세요.",
+"to": "Sangrado de práctica: sangra el extremo del vaso {0}. Primero presione con una gasa."
+},
+{
+"ko": "연습",
+"to": "Práctica"
+},
+{
+"ko": "강제 출혈 · 가지 {0}",
+"to": "Sangrado forzado · rama {0}"
+},
+{
+"ko": "현재 단계에는 {0} 도구가 필요합니다.",
+"to": "En el paso actual se necesita el instrumento {0}."
+},
+{
+"ko": "피가 나는 혈관 {0} 끝을 선택하세요.",
+"to": "Seleccione el extremo del vaso sangrante {0}."
+},
+{
+"ko": "거즈로 누르고 있습니다. 움직이지 말고 잠시 누른 뒤 떼세요.",
+"to": "Está presionando con una gasa. No se mueva, presione un momento y retírela."
+},
+{
+"ko": "겸자를 혈관과 수직으로 끌어 거세요.",
+"to": "Arrastre la pinza perpendicular al vaso para colocarla."
+},
+{
+"ko": "전기소작기를 겸자에 대고 있습니다.",
+"to": "Está aplicando el electrocauterio a la pinza."
+},
+{
+"ko": "거즈로 문지르지 마세요. 출혈점은 제자리에서 눌러 압박합니다.",
+"to": "No frote con la gasa. El punto de sangrado se comprime presionando en el sitio."
+},
+{
+"ko": "겸자를 혈관과 수직으로 더 끌어 거세요.",
+"to": "Arrastre más la pinza, perpendicular al vaso, para colocarla."
+},
+{
+"ko": "지혈",
+"to": "Hemostasia"
+},
+{
+"ko": "가지 {0} · {1}",
+"to": "Rama {0} · {1}"
+},
+{
+"ko": "{0} 활동성 출혈을 다시 살핀 뒤 확인 항목을 체크하세요.",
+"to": "{0} Vuelva a revisar si hay sangrado activo y marque la casilla."
+},
+{
+"ko": "거즈를 떼자 다시 피가 납니다.",
+"to": "Al retirar la gasa vuelve a sangrar."
+},
+{
+"ko": "봉합기로 막음",
+"to": "ocluido con sellador"
+},
+{
+"ko": "묶음 {0}개",
+"to": "ligaduras: {0}"
+},
+{
+"ko": "묶지 않음",
+"to": "sin ligar"
+},
+{
+"ko": " (느슨한 묶음 있음)",
+"to": " (hay una ligadura floja)"
+},
+{
+"ko": ", 피가 난 뒤 다시 묶음",
+"to": ", religado tras sangrar"
+},
+{
+"ko": ", 자르지 않음",
+"to": ", sin cortar"
+},
+{
+"ko": ", 흘린 피 약 {0} mL",
+"to": ", sangre perdida aprox. {0} mL"
+},
+{
+"ko": "흘린 피 약",
+"to": "Sangre perdida: aprox."
+},
+{
+"ko": "흘린 피 혈관마다 약",
+"to": "Sangre perdida por vaso: aprox."
+},
+{
+"ko": "혈관 {0}: {1}",
+"to": "Vaso {0}: {1}"
+},
+{
+"ko": "비장 혈관 {0}을 잘랐습니다.",
+"to": "Ha cortado el vaso esplénico {0}."
+},
+{
+"ko": "결과",
+"to": "Resultado"
+},
+{
+"ko": "병력·원본 CT·가상 병변을 살펴보고 각 확인 항목을 체크하세요.",
+"to": "Revise la historia clínica, el CT original y la lesión virtual, y marque cada punto de comprobación."
+},
+{
+"ko": "케이스 확인",
+"to": "Comprobar el caso"
+},
+{
+"ko": "환자 준비를 차례로 확인하세요.\n· 금식 12시간\n  (신생견·토이견 6시간)\n· 안연고 바르기\n· 방광 부드럽게 누르기\n· 자세 고정대, 가온패드, 접지판 순서로 놓기\n· 팩 안의 지시 스트립 보기\n수술팀은 마지막 소독자와 따로 준비합니다.\n· 장신구 빼기\n· 면마다 10회 스크럽\n· 팔꿈치 쪽으로 헹구기\n· 타월로 말리기\n· 가운, 폐쇄식 장갑 착용",
+"to": "Compruebe por orden la preparación del paciente.\n· Ayuno de 12 horas\n  (6 horas en neonatos y razas miniatura)\n· Aplicar pomada oftálmica\n· Presionar suavemente la vejiga\n· Colocar por orden el posicionador, la manta térmica y la placa de tierra\n· Mirar la tira indicadora del interior del paquete\nEl equipo quirúrgico se prepara aparte de quien hace la última antisepsia.\n· Quitarse las joyas\n· Cepillar 10 veces cada cara\n· Aclarar hacia el codo\n· Secarse con toalla\n· Ponerse la bata y los guantes con técnica cerrada"
+},
+{
+"ko": "준비 확인",
+"to": "Comprobar la preparación"
+},
+{
+"ko": "클리퍼를 선택해 복부 표시 구역 위로 드래그하세요. 대형견은 클리퍼를 손바닥으로 감싸 쥐고 다른 손으로 피부를 팽팽히 당긴 채, 드레이프 선보다 넉넉히 넓게 제모하세요. 가장자리의 덜 깎인 털은 젖은 거즈로 훑어냅니다.",
+"to": "Elija la maquinilla y arrástrela sobre la zona marcada del abdomen. En perros grandes, rodee la maquinilla con la palma de la mano, tense la piel con la otra mano y rasure una zona amplia, con margen más allá de la línea de los paños. Retire con una gasa húmeda el pelo mal cortado de los bordes."
+},
+{
+"ko": "제모",
+"to": "Rasurado"
+},
+{
+"ko": "먼저 절개선을 따라 머리↔꼬리 방향으로 10회 왕복해 닦은 뒤, 중앙에서 바깥으로 작은 원을 그리며(target pattern) 포비돈 소독 → 알코올 린스를 한 세트로 세 세트 닦으세요. 털에 닿은 솜은 버리고, 마지막 분무와 포비돈 5분 접촉은 다음 확인에서 체크합니다.",
+"to": "Primero limpie haciendo 10 pasadas de ida y vuelta a lo largo de la línea de incisión, en dirección craneocaudal, y después, trazando pequeños círculos del centro hacia fuera (target pattern), limpie tres series, cada una de antisepsia con povidona → enjuague con alcohol. Deseche la torunda que toque el pelo; la pulverización final y el contacto de 5 minutos de la povidona se marcan en la comprobación siguiente."
+},
+{
+"ko": "소독",
+"to": "Antisepsia"
+},
+{
+"ko": "쿼터 드레이프 네 장을 절개선에서 2 cm 바깥에 놓고, 겹친 모서리 네 곳을 타월 클램프로 고정하세요. 그 위에 가운데가 뚫린 전체 드레이프를 양옆부터, 그다음 머리·꼬리 쪽으로 펼치세요.",
+"to": "Coloque los cuatro paños de cuadrante 2 cm por fuera de la línea de incisión y fije las cuatro esquinas solapadas con pinzas de campo. Encima, despliegue el paño completo, abierto en el centro, primero hacia ambos lados y después en dirección craneal y caudal."
+},
+{
+"ko": "드레이프 배치",
+"to": "Colocar los paños"
+},
+{
+"ko": "No.10 날 메스로 피부·피하층을 접근한 뒤, 들어 올린 백선 아래 장기 보호를 확인하며 Mayo 가위로 복벽·복막을 확장하세요. 가위의 무딘 날을 복강 쪽에 넣으세요. 녹색 가이드는 H로 숨깁니다.",
+"to": "Con un bisturí con hoja n.º 10, aborde la piel y el tejido subcutáneo; después, amplíe la pared abdominal y el peritoneo con tijeras de Mayo, comprobando que los órganos estén protegidos bajo la línea alba elevada. Introduzca la punta roma de las tijeras hacia la cavidad abdominal. La guía verde se oculta con H."
+},
+{
+"ko": "절개",
+"to": "Incisión"
+},
+{
+"ko": "겸자로 복막과 대망을 젖히고, 위·장 사이에서 환축 왼쪽의 비장과 병변을 확인하세요.",
+"to": "Retraiga el peritoneo y el omento con la pinza y localice, entre el estómago y el intestino, el bazo y la lesión en el lado izquierdo del paciente."
+},
+{
+"ko": "비장을 드레이프 위의 젖은 수술포에 옮겨 지지하세요. 비장으로 가는 혈관을 확인하고 옆 조직이 다치지 않게 하세요.",
+"to": "Lleve el bazo a un paño quirúrgico húmedo sobre los paños y sosténgalo. Localice los vasos que van al bazo y evite dañar el tejido contiguo."
+},
+{
+"ko": "비장 노출·지지",
+"to": "Exponer y sostener el bazo"
+},
+{
+"ko": "비장으로 가는 혈관을 하나씩 묶습니다. 비장을 당겨 혈관을 펼치고, 주변을 박리해 겸자로 잡은 뒤, 다른 겸자로 실을 통과시켜 손으로 묶기를 두 번 하세요. 겸자는 혈관과 수직으로 걸고, 췌장 쪽 조직은 건드리지 마세요.",
+"to": "Ligue uno a uno los vasos que van al bazo. Tire del bazo para extender los vasos, diseque alrededor, sujete con una pinza y, pasando el hilo con otra pinza, anude a mano dos veces. Coloque la pinza perpendicular al vaso y no toque el tejido del lado del páncreas."
+},
+{
+"ko": "묶은 자리보다 비장 쪽에서 혈관을 자르고, 몸에 남은 끝에서 피가 나지 않는지 확인하세요. 모두 확인하면 비장과 가상 종양을 쟁반으로 옮깁니다.",
+"to": "Corte el vaso más hacia el bazo que el punto ligado y compruebe que no sangre el extremo que queda en el cuerpo. Cuando haya comprobado todos, pase el bazo y el tumor virtual a la bandeja."
+},
+{
+"ko": "혈관 분리",
+"to": "Separar los vasos"
+},
+{
+"ko": "아래 세 가지를 확인하세요. 피가 나면 거즈로 누르고, 멎지 않으면 지혈 겸자를 거세요.",
+"to": "Compruebe los tres puntos siguientes. Si sangra, presione con una gasa; si no se detiene, coloque una pinza hemostática."
+},
+{
+"ko": "지혈·계수 확인",
+"to": "Comprobar hemostasia y recuento"
+},
+{
+"ko": "복벽 층에 바늘을 대고 돌려 통과시킨 뒤, 실을 당겨 조직을 모으고 매듭을 묶어 가위로 자르세요. 외측 복직근초를 단순 연속 봉합으로 닫고, 장력이 오래 가는 흡수성 단사(예: PDS)를 씁니다. 직접 뜬 땀 사이는 약 1 cm 간격으로 자동으로 이어집니다.",
+"to": "Apoye la aguja en la capa de la pared abdominal, gírela para atravesarla, tire del hilo para aproximar el tejido, haga el nudo y corte con las tijeras. Cierre la vaina externa del músculo recto del abdomen con una sutura continua simple, con un monofilamento absorbible que conserve la tensión mucho tiempo (p. ej., PDS). Los espacios entre las puntadas que usted dé se completan automáticamente a intervalos de aproximadamente 1 cm."
+},
+{
+"ko": "피하층에 바늘을 대고 돌려 통과시킨 뒤, 실을 당겨 조직을 모으고 매듭을 묶어 가위로 자르세요. 지방만이 아니라 피하 근막을 함께 떠야 장력이 줄고, 흡수성 단사(예: 3-0 Monocryl)로 단순 연속 봉합합니다.",
+"to": "Apoye la aguja en el tejido subcutáneo, gírela para atravesarlo, tire del hilo para aproximar el tejido, haga el nudo y corte con las tijeras. Debe tomar no solo la grasa, sino también la fascia subcutánea, para reducir la tensión; haga una sutura continua simple con un monofilamento absorbible (p. ej., Monocryl 3-0)."
+},
+{
+"ko": "바늘을 대고 돌려 통과시킨 뒤, 실을 당겨 피부 가장자리를 모으고 매듭을 묶어 가위로 자르세요. 피부는 니들홀더가 아니라 Brown-Adson으로 잡고, 가운데부터 맞춰 간격을 반씩 나누면 끝에 dog ear가 생기지 않습니다. 절개선에서 피부 두께만큼 떨어져 뜨고 간격은 그 두 배로 잡습니다. 직접 묶은 땀 사이는 자동으로 채워집니다.",
+"to": "Apoye la aguja, gírela para atravesar, tire del hilo para aproximar los bordes de la piel, haga el nudo y corte con las tijeras. Sujete la piel con una pinza Brown-Adson, no con el portaagujas; si empieza por el centro y va dividiendo los espacios por la mitad, no se forman orejas de perro al final. Entre y salga a una distancia de la incisión igual al grosor de la piel y deje entre puntadas el doble. Los espacios entre las puntadas que usted anude se rellenan automáticamente."
+},
+{
+"ko": "디자인 검토 화면 · 이전 단계는 표준 완료 상태 · 수행 점수 없음",
+"to": "Pantalla de revisión de diseño · los pasos anteriores están completados de forma estándar · sin puntuación de desempeño"
+},
+{
+"ko": "전체 드레이프는 양측을 먼저 펼친 뒤 머리·꼬리 방향으로 펼치세요.",
+"to": "Despliegue el paño completo primero hacia ambos lados y después en dirección craneal y caudal."
+},
+{
+"ko": "전체 드레이프 · 다음: {0}",
+"to": "Paño completo · siguiente: {0}"
+},
+{
+"ko": "쿼터 드레이프는 절개선에서 바깥쪽으로 펼치세요. 안쪽으로 끌어당기면 오염된 면이 창으로 들어옵니다.",
+"to": "Despliegue los paños de cuadrante desde la línea de incisión hacia fuera. Si los arrastra hacia dentro, la cara contaminada entra en la ventana."
+},
+{
+"ko": "클램프는 표시된 모서리 위에서 놓아야 물립니다. 준비함에서 다시 선택해 집으세요.",
+"to": "La pinza de campo solo prende si la suelta sobre la esquina marcada. Vuelva a elegirla y tomarla en la caja de preparación."
+},
+{
+"ko": "펼친 상태는 유지됩니다. 준비함에서 같은 드레이프를 선택해 끝까지 펼쳐 놓으세요.",
+"to": "El paño queda como está desplegado. Elija el mismo paño en la caja de preparación y despliéguelo hasta el final."
+},
+{
+"ko": "솜이 삭모 범위 밖 털에 닿았습니다. 그 솜은 버리세요. 손을 떼면 새 솜으로 바뀌고, 그때까지 닦은 곳은 인정되지 않습니다.",
+"to": "La torunda ha tocado pelo fuera de la zona rasurada. Deséchela. Al soltar se cambia por una nueva, y lo limpiado hasta entonces no se da por válido."
+},
+{
+"ko": "매듭점에서 절개선을 가로질러 짧게 끌어 던지세요.",
+"to": "Desde el punto del nudo, arrastre un tramo corto cruzando la línea de incisión para hacer la lazada."
+},
+{
+"ko": "경고: {0} ",
+"to": "Advertencia: {0} "
+},
+{
+"ko": " · 가위로 실 꼬리를 자르세요.",
+"to": " · Corte las colas del hilo con las tijeras."
+},
+{
+"ko": "{0}던진 횟수 {1} / {2}",
+"to": "{0}Lazadas {1} / {2}"
+},
+{
+"ko": "매듭점에서 혈관을 가로질러 짧게 끌어 던지세요.",
+"to": "Desde el punto del nudo, arrastre un tramo corto cruzando el vaso para hacer la lazada."
+},
+{
+"ko": "매듭을 던질 수 없는 위치입니다.",
+"to": "En esta posición no se puede hacer la lazada del nudo."
+},
+{
+"ko": "비장 혈관 {0}, {1}번째 결찰: {2}",
+"to": "Vaso esplénico {0}, ligadura {1}: {2}"
+},
+{
+"ko": "당기는 힘",
+"to": "Fuerza de tracción"
+},
+{
+"ko": "당기는 힘 {0}% · 목표 {1}~{2}%",
+"to": "Fuerza de tracción {0}% · objetivo {1}~{2}%"
+},
+{
+"ko": "당기기가 취소되었습니다. 표시된 점을 잡고 당긴 뒤 놓으세요.",
+"to": "Se canceló la tracción. Sujete el punto marcado, tire y suelte."
+},
+{
+"ko": "겸자로 실을 혈관 뒤로 통과시켰습니다. 그대로 양손으로 실을 당겨 매듭을 조이세요.",
+"to": "Ha pasado el hilo por detrás del vaso con la pinza. Ahora tire del hilo con ambas manos para apretar el nudo."
+},
+{
+"ko": "박리 창이 열렸습니다. 그대로 혈관과 수직으로 끌어 겸자로 잡으세요.",
+"to": "La ventana de disección está abierta. Ahora arrastre perpendicular al vaso para sujetarlo con la pinza."
+},
+{
+"ko": "박리 창",
+"to": "Ventana de disección"
+},
+{
+"ko": "박리 창 {0} / {1} mm",
+"to": "Ventana de disección {0} / {1} mm"
+},
+{
+"ko": "실이 혈관 뒤로 통과되어 있습니다. 양손으로 실을 당겨 매듭을 조이세요.",
+"to": "El hilo está pasado por detrás del vaso. Tire del hilo con ambas manos para apretar el nudo."
+},
+{
+"ko": "조작이 취소되었습니다. 혈관을 잡고 움직인 뒤 놓으세요.",
+"to": "Se canceló la maniobra. Sujete el vaso, muévalo y suelte."
+},
+{
+"ko": "매듭을 당길 수 없는 위치입니다.",
+"to": "En esta posición no se puede tirar del nudo."
+},
+{
+"ko": "매듭 장력",
+"to": "Tensión del nudo"
+},
+{
+"ko": "매듭 장력 {0}% · 목표 {1}~{2}%",
+"to": "Tensión del nudo {0}% · objetivo {1}~{2}%"
+},
+{
+"ko": "재결찰 장력",
+"to": "Tensión de la nueva ligadura"
+},
+{
+"ko": "재결찰 장력 {0}% · 목표 {1}~{2}%",
+"to": "Tensión de la nueva ligadura {0}% · objetivo {1}~{2}%"
+},
+{
+"ko": "조작이 취소되었습니다. 표시점을 잡고 움직인 뒤 놓으세요.",
+"to": "Se canceló la maniobra. Sujete la marca, muévala y suelte."
+},
+{
+"ko": "겸자를 혈관과 수직으로 더 끌어 잡으세요.",
+"to": "Arrastre más la pinza, perpendicular al vaso, para sujetarlo."
+},
+{
+"ko": "혈관 가까운 지방 조직에서 벌리세요.",
+"to": "Abra en el tejido graso cercano al vaso."
+},
+{
+"ko": "피부를 보조 고정했습니다. R을 다시 누르면 놓습니다.",
+"to": "Ha fijado la piel con la mano auxiliar. Pulse R de nuevo para soltarla."
+},
+{
+"ko": "보조 손이 피부 접점에 닿지 않아 고정하지 못했습니다. 다시 잡으세요.",
+"to": "La mano auxiliar no alcanza el punto de contacto de la piel y no se pudo fijar. Vuelva a sujetar."
+},
+{
+"ko": "피부를 놓았습니다.",
+"to": "Ha soltado la piel."
+},
+{
+"ko": "장기 조작이 취소되었습니다. 다시 잡으세요.",
+"to": "Se canceló la manipulación del órgano. Vuelva a sujetarlo."
+},
+{
+"ko": "장기 움직임을 정리한 뒤 놓은 위치까지 반영합니다.",
+"to": "Cuando se estabilice el movimiento del órgano, se aplicará hasta la posición en que lo soltó."
+},
+{
+"ko": "장기를 놓았습니다. 자유 탐색은 실습 점수에 반영되지 않습니다.",
+"to": "Ha soltado el órgano. La exploración libre no cuenta para la puntuación de la práctica."
+},
+{
+"ko": "조작이 취소되었습니다. 수술창 안에서 다시 잡으세요.",
+"to": "Se canceló la maniobra. Vuelva a sujetar dentro de la ventana quirúrgica."
+},
+{
+"ko": "봉합 조작이 취소되었습니다. 수술창 안에서 다시 시작하세요.",
+"to": "Se canceló la maniobra de sutura. Vuelva a empezar dentro de la ventana quirúrgica."
+},
+{
+"ko": "겸자로 피부를 잡았습니다. 움직인 뒤 놓으세요.",
+"to": "Ha sujetado la piel con la pinza. Muévala y suelte."
+},
+{
+"ko": "보이는 피부 가장자리를 선택하세요.",
+"to": "Seleccione un borde de piel visible."
+},
+{
+"ko": "수술 준비 단계의 선행 확인을 완료하세요.",
+"to": "Complete las comprobaciones previas de la preparación quirúrgica."
+},
+{
+"ko": "가위로 절개를 연장할 때 무딘 날을 복강 안쪽에 두어 장기를 보호하세요.",
+"to": "Al ampliar la incisión con las tijeras, mantenga la punta roma hacia el interior de la cavidad abdominal para proteger los órganos."
+},
+{
+"ko": "완료되었습니다.",
+"to": "Completado."
+},
+{
+"ko": "가이드의 시작점에서 시작하세요.",
+"to": "Empiece en el punto inicial de la guía."
+},
+{
+"ko": "경고: {0}",
+"to": "Advertencia: {0}"
+},
+{
+"ko": "실 꼬리 {0} mm로 잘랐습니다.",
+"to": "Ha cortado las colas del hilo a {0} mm."
+},
+{
+"ko": " 매듭은 {0}번만 던졌습니다.",
+"to": " Solo ha hecho {0} lazadas del nudo."
+},
+{
+"ko": "누르는 동안 피가 멎습니다.",
+"to": "Mientras presiona, deja de sangrar."
+},
+{
+"ko": "피가 줄었습니다.",
+"to": "El sangrado ha disminuido."
+},
+{
+"ko": "거즈로 누르고 있습니다. {0}",
+"to": "Está presionando con una gasa. {0}"
+},
+{
+"ko": "니들홀더로 피부를 잡지 마세요. 피부는 Brown-Adson 겸자로 잡습니다.",
+"to": "No sujete la piel con el portaagujas. La piel se sujeta con una pinza Brown-Adson."
+},
+{
+"ko": "장기 움직임을 정리한 뒤 다시 잡습니다.",
+"to": "Se volverá a sujetar cuando se estabilice el movimiento del órgano."
+},
+{
+"ko": "이전 장기 움직임을 반영 중입니다. 잠시 후 다시 잡으세요.",
+"to": "Se está aplicando el movimiento anterior del órgano. Vuelva a sujetarlo en un momento."
+},
+{
+"ko": "피부를 당기고 R을 눌러 보조 고정을 예약할 수 있습니다.",
+"to": "Puede traccionar la piel y pulsar R para programar la fijación auxiliar."
+},
+{
+"ko": "장기 조작 좌표를 확인하지 못했습니다. 다시 시도하세요.",
+"to": "No se pudieron comprobar las coordenadas de la manipulación del órgano. Inténtelo de nuevo."
+},
+{
+"ko": "장기 조작 경로가 너무 길어 취소했습니다. 천천히 다시 시도하세요.",
+"to": "Se canceló porque el recorrido de la manipulación del órgano era demasiado largo. Inténtelo de nuevo despacio."
+},
+{
+"ko": "장기 경로를 안전하게 이어가지 못했습니다. 다시 잡으세요.",
+"to": "No se pudo continuar el recorrido del órgano de forma segura. Vuelva a sujetarlo."
+},
+{
+"ko": "장기 접촉 제한으로 경로를 중단했습니다. 다시 잡으세요.",
+"to": "El recorrido se detuvo por el límite de contacto del órgano. Vuelva a sujetarlo."
+},
+{
+"ko": "놓은 장기 조작이 이전 계산 지연으로 반영되지 않았습니다. 장기를 다시 잡으세요.",
+"to": "La maniobra sobre el órgano que soltó no se aplicó por el retraso de un cálculo anterior. Vuelva a sujetar el órgano."
+},
+{
+"ko": "장기 재잡기 요청이 지연되어 취소됐습니다. 버튼을 놓고 다시 시도하세요. 이전 계산이 끝나야 장기를 다시 잡을 수 있습니다.",
+"to": "La petición de volver a sujetar el órgano se retrasó y se canceló. Suelte el botón e inténtelo de nuevo. Solo podrá volver a sujetarlo cuando termine el cálculo anterior."
+},
+{
+"ko": "기록된 장기 움직임을 순서대로 반영합니다.",
+"to": "Se aplica en orden el movimiento registrado del órgano."
+},
+{
+"ko": "보이는 장기 표면을 다시 잡으세요.",
+"to": "Vuelva a sujetar la superficie visible del órgano."
+},
+{
+"ko": "이전 피부 움직임을 반영 중입니다. 잠시 후 다시 잡으세요.",
+"to": "Se está aplicando el movimiento anterior de la piel. Vuelva a sujetarla en un momento."
+},
+{
+"ko": "놓으면 피부를 보조 고정합니다. R로 취소할 수 있습니다.",
+"to": "Al soltar, la piel quedará fijada por la mano auxiliar. Puede cancelarlo con R."
+},
+{
+"ko": "보조 고정을 취소했습니다.",
+"to": "Se canceló la fijación auxiliar."
+},
+{
+"ko": "현재 조작을 마친 뒤 R로 피부 고정을 해제하세요.",
+"to": "Termine la maniobra actual y luego libere la fijación de la piel con R."
+},
+{
+"ko": "피부 고정을 해제했습니다.",
+"to": "Se liberó la fijación de la piel."
+},
+{
+"ko": "이전 조직 움직임을 반영 중입니다. 잠시 후 다시 잡으세요.",
+"to": "Se está aplicando el movimiento anterior del tejido. Vuelva a sujetarlo en un momento."
+},
+{
+"ko": "표시된 조직 표면이 보이는 위치에서 다시 선택하세요.",
+"to": "Vuelva a seleccionar desde una posición en la que se vea la superficie del tejido marcado."
+},
+{
+"ko": "이전 비장 움직임을 반영 중입니다. 잠시 후 다시 잡으세요.",
+"to": "Se está aplicando el movimiento anterior del bazo. Vuelva a sujetarlo en un momento."
+},
+{
+"ko": "비장이 제자리로 돌아오는 중입니다. 표면이 보이면 다시 선택하세요.",
+"to": "El bazo está volviendo a su sitio. Vuelva a seleccionarlo cuando se vea la superficie."
+},
+{
+"ko": "비장 표면 위치를 찾는 중입니다. 잠시 후 다시 선택하세요.",
+"to": "Se está buscando la posición de la superficie del bazo. Vuelva a seleccionar en un momento."
+},
+{
+"ko": "보이는 비장 표면을 선택하세요.",
+"to": "Seleccione la superficie visible del bazo."
+},
+{
+"ko": "비장을 잡았습니다. 드레이프 위의 흰 수술포 중앙에 내려놓으세요.",
+"to": "Ha sujetado el bazo. Deposítelo en el centro del paño quirúrgico blanco sobre el paño fenestrado."
+},
+{
+"ko": "겸자로 잡았습니다. 수술창 또는 지지 수술포 안에서 움직인 뒤 놓으세요.",
+"to": "Sujeto con la pinza. Muévalo dentro de la ventana quirúrgica o del paño de apoyo y suelte."
+},
+{
+"ko": "장기 움직임을 표시하지 못해 조작을 완료하지 않았습니다. 다시 시도하세요.",
+"to": "No se pudo mostrar el movimiento del órgano, así que no se completó la maniobra. Inténtelo de nuevo."
+},
+{
+"ko": "비장을 드레이프 위의 흰 수술포 중앙에 놓으세요. 잘못 놓은 조작은 기록되지 않습니다.",
+"to": "Coloque el bazo en el centro del paño quirúrgico blanco sobre el paño fenestrado. Las colocaciones erróneas no se registran."
+},
+{
+"ko": "겸자 조작이 취소되었습니다. 표시점을 잡고 수술창 안에서 움직인 뒤 놓으세요.",
+"to": "Se canceló la maniobra con la pinza. Sujete la marca, muévala dentro de la ventana quirúrgica y suelte."
+},
+{
+"ko": "비장을 지지 위치에 내려놓는 중입니다.",
+"to": "Depositando el bazo en la posición de apoyo."
+},
+{
+"ko": "조직 움직임을 반영 중입니다.",
+"to": "Aplicando el movimiento del tejido."
+},
+{
+"ko": "비장 움직임을 반영 중입니다.",
+"to": "Aplicando el movimiento del bazo."
+},
+{
+"ko": "반대편 오른쪽 점까지 연결한 뒤 놓으세요.",
+"to": "Una hasta el punto derecho del lado opuesto y suelte."
+},
+{
+"ko": "포인터가 조직을 벗어나 이 동작은 기록하지 않았습니다. 상처 가까이의 조직 위에서 같은 동작을 다시 하세요.",
+"to": "El puntero salió del tejido y este movimiento no se registró. Repita el mismo movimiento sobre el tejido cercano a la herida."
+},
+{
+"ko": "봉합 동작이 미완료입니다. 현재 표시 경로에서 다시 시작하세요.",
+"to": "El movimiento de sutura está incompleto. Vuelva a empezar en el recorrido marcado actual."
+},
+{
+"ko": "봉합 간격이 계획 간격의 절반보다 좁습니다. 가운데부터 반씩 나누어 고르게 놓아야 dog ear가 생기지 않습니다.",
+"to": "La separación entre puntadas es menor que la mitad de la planificada. Hay que colocarlas de forma uniforme, dividiendo por la mitad desde el centro, para que no se formen orejas de perro."
+},
+{
+"ko": "봉합 연결이 취소되었습니다. 왼쪽 점에서 다시 시작하세요.",
+"to": "Se canceló la unión de la sutura. Vuelva a empezar en el punto izquierdo."
+},
+{
+"ko": "환축과 가상 병변을 먼저 확인하세요.",
+"to": "Primero compruebe el paciente y la lesión virtual."
+},
+{
+"ko": "오른쪽",
+"to": "Derecha"
+},
+{
+"ko": "왼쪽",
+"to": "Izquierda"
+},
+{
+"ko": "위",
+"to": "Arriba"
+},
+{
+"ko": "아래",
+"to": "Abajo"
+},
+{
+"ko": "표시된 목표점에서 시작해야 인식됩니다. 목표는 지금 위치의 {0}쪽에 있습니다.",
+"to": "Para que se reconozca, debe empezar en el punto objetivo marcado. Respecto a la posición actual, el objetivo está en esta dirección: {0}."
+},
+{
+"ko": "{0}다음 도구 {1} 자동 선택(가이드 실습)",
+"to": "{0}Siguiente instrumento {1} seleccionado automáticamente (práctica guiada)"
+},
+{
+"ko": "이 도구는 다른 쥐는 법이 없습니다.",
+"to": "Este instrumento no tiene otra forma de sujeción."
+},
+{
+"ko": "손바닥(thenar) 그립",
+"to": "Sujeción tenar (palma)"
+},
+{
+"ko": "링 그립",
+"to": "Sujeción de anillo"
+},
+{
+"ko": "겸자로 피부를 잡아 당긴 뒤 놓으세요.",
+"to": "Sujete la piel con la pinza, tire y suelte."
+},
+{
+"ko": "{0} 선택됨",
+"to": "{0} seleccionado"
+},
+{
+"ko": "도구를 선택하세요.",
+"to": "Elija un instrumento."
+},
+{
+"ko": "먼저 준비 확인을 순서대로 완료하세요. 확인 응답은 손동작 수행 판정이 아닙니다.",
+"to": "Primero complete en orden las comprobaciones de preparación. Las respuestas de confirmación no evalúan la ejecución de los movimientos de las manos."
+},
+{
+"ko": "다음 표시 지점부터 순서대로 진행하세요.",
+"to": "Continúe en orden desde el siguiente punto marcado."
+},
+{
+"ko": "먼저 비장을 드레이프 위 수술포에 옮겨 지지하세요.",
+"to": "Primero lleve el bazo al paño quirúrgico sobre los paños y sosténgalo."
+},
+{
+"ko": "비장 혈관을 묶고 확인하는 일을 먼저 끝내세요.",
+"to": "Primero termine de ligar y comprobar los vasos esplénicos."
+},
+{
+"ko": "가지 {0} · 결찰 전 절단 후 재결찰로 결찰 단계를 마쳤습니다.",
+"to": "Rama {0} · completó la fase de ligadura volviendo a ligar tras cortar antes de ligar."
+},
+{
+"ko": "실을 통과시켰습니다. 손 매듭으로 조여 지혈하세요.",
+"to": "Ha pasado el hilo. Apriete con un nudo manual para hacer la hemostasia."
+},
+{
+"ko": "[지혈] 가지 {0} · {1}",
+"to": "[Hemostasia] rama {0} · {1}"
+},
+{
+"ko": " · 안쪽 복귀 {0}%",
+"to": " · retorno medial {0}%"
+},
+{
+"ko": "이 단계의 연습 동작을 완료했습니다.",
+"to": "Ha completado los movimientos de práctica de este paso."
+},
+{
+"ko": "비장을 젖은 수술포에 지지했습니다. 비장 혈관과 옆 조직을 확인하세요.",
+"to": "El bazo está apoyado en el paño húmedo. Compruebe los vasos esplénicos y el tejido contiguo."
+},
+{
+"ko": "시험 봉합은 동작 기록을 마친 뒤 다음 단계로 진행합니다. 잘못 놓은 봉합도 결과에 그대로 남습니다.",
+"to": "En la sutura de examen se pasa al siguiente paso tras registrar el movimiento. Las puntadas mal colocadas también quedan tal cual en el resultado."
+},
+{
+"ko": "{0}: 미완료 준비 확인을 교육용 표준 상태로 적용",
+"to": "{0}: comprobaciones de preparación incompletas aplicadas como estado estándar educativo"
+},
+{
+"ko": "{0}: {1} / {2}만 하고 다음 과정으로 감",
+"to": "{0}: hizo solo {1} / {2} y pasó a la siguiente fase"
+},
+{
+"ko": "{0}: 미완료 동작을 교육용 표준 완료 상태로 적용",
+"to": "{0}: movimientos incompletos aplicados como completados según el estándar educativo"
+},
+{
+"ko": "전 과정 완료 · 임상 수행 능력 평가는 포함되지 않습니다.",
+"to": "Todo el procedimiento completado · no incluye evaluación de la competencia clínica."
+},
+{
+"ko": "{0} 도구와 부위를 선택하세요.",
+"to": "Elija el instrumento {0} y la zona."
+},
+{
+"ko": "놓은 땀을 풀고 배 안을 다시 봅니다.",
+"to": "Se retiran las puntadas puestas y se revisa de nuevo el abdomen."
+},
+{
+"ko": "이전에 수행한 상태로 돌아왔습니다.",
+"to": "Ha vuelto al estado realizado anteriormente."
+},
+{
+"ko": "시점이 바뀌어 잡기를 취소했습니다. 표면을 다시 잡으세요.",
+"to": "El punto de vista cambió y se canceló la sujeción. Vuelva a sujetar la superficie."
+},
+{
+"ko": "[저장 변환] {0}: 이전 2세트 기록 · 강의 기준 3세트로 표준 보정",
+"to": "[Conversión de guardado] {0}: registro anterior de 2 series · corregido al estándar de 3 series según la clase"
+},
+{
+"ko": "저장 변환",
+"to": "Conversión de guardado"
+},
+{
+"ko": "접지판 확인 항목 추가 · 기존 최종 체위 확인에 맞춰 확인 완료로 보정",
+"to": "Se añadió la comprobación de la placa de tierra · corregida como comprobada según la comprobación previa de la posición final"
+},
+{
+"ko": "[저장 변환] 타월 클램프 단계 추가 · 기존 큰 포 기록에 맞춰 클램프 4개를 배치 완료로 보정",
+"to": "[Conversión de guardado] Se añadió el paso de las pinzas de campo · según el registro anterior del paño grande, las 4 pinzas se dan por colocadas"
+},
+{
+"ko": "[이전 시험] 기존 완료 봉합은 자유 조작 결과 미평가",
+"to": "[Examen anterior] Las suturas ya completadas no tienen evaluado el resultado de manipulación libre"
+},
+{
+"ko": "[저장 변환] {0}: 기존 점 기록 대신 연속 동작부터 다시 시작",
+"to": "[Conversión de guardado] {0}: en lugar del registro anterior por puntos, se reinicia desde el movimiento continuo"
+},
+{
+"ko": "[저장 변환] 혈관 결찰: 새 소단계(견인·결찰사 통과)는 기존 기록에 맞춰 완료로 표시",
+"to": "[Conversión de guardado] Ligadura vascular: los nuevos subpasos (tracción y paso del hilo de ligadura) se marcan como completados según el registro anterior"
+},
+{
+"ko": "[이전 저장] 수술 기록 보존 · 새 준비 확인 필요",
+"to": "[Guardado anterior] Registro quirúrgico conservado · se necesitan nuevas comprobaciones de preparación"
+},
+{
+"ko": "이전 저장을 변환했습니다. 완료 단계는 유지되며, 일부 점 기록은 연속 동작으로 다시 진행합니다.",
+"to": "Se convirtió un guardado anterior. Los pasos completados se mantienen y algunos registros por puntos se repiten como movimientos continuos."
+},
+{
+"ko": "저장된 단계와 수행 상태를 불러왔습니다.",
+"to": "Se cargaron el paso y el estado de ejecución guardados."
+},
+{
+"ko": "파라오 하운드",
+"to": "Podenco faraónico"
+},
+{
+"ko": "골든 리트리버",
+"to": "Golden retriever"
+},
+{
+"ko": "가이드 실습",
+"to": "Práctica guiada"
+},
+{
+"ko": "시험 모드",
+"to": "Modo examen"
+},
+{
+"ko": "\n\n환자 상태\n",
+"to": "\n\nEstado del paciente\n"
+},
+{
+"ko": "DCL CT SPLENECTOMY\n{0}\n환축: {1} · {2}\n교육용 동작 기록. 임상 검증/숙련도 점수 아님.\n도구 불일치: {3}\n{4}\n\n단계별 상태\n{5}\n\n단계별 관측(점수 아님, 소요 시간은 이번 실행 기준)\n{6}",
+"to": "DCL CT SPLENECTOMY\n{0}\nPaciente: {1} · {2}\nRegistro educativo de movimientos. No es validación clínica ni puntuación de destreza.\nInstrumento incorrecto: {3}\n{4}\n\nEstado por pasos\n{5}\n\nObservaciones por pasos (no es puntuación; los tiempos corresponden a esta ejecución)\n{6}"
+},
+{
+"ko": "{0}주의: {1}",
+"to": "{0}Atención: {1}"
+},
+{
+"ko": "봉합 {0}번째 매듭: ",
+"to": "Sutura, nudo n.º {0}: "
+},
+{
+"ko": "매듭을 더 던지려면 니들홀더를 골라 매듭점에서 절개선을 가로질러 좌우 번갈아 {0}번 끌고, 가위로 실 꼬리를 {1}~{2} mm 남기고 자르세요.",
+"to": "Para hacer más lazadas, elija el portaagujas, arrastre {0} veces desde el punto del nudo cruzando la línea de incisión, alternando izquierda y derecha, y corte las colas con las tijeras dejando {1}~{2} mm."
+},
+{
+"ko": "실 꼬리 {0} mm",
+"to": "Cola del hilo {0} mm"
+},
+{
+"ko": "{0}매듭을 더 던지려면 손 매듭 도구를 다시 골라 매듭점에서 혈관을 가로질러 좌우 번갈아 {1}번 끌고, 가위로 실 꼬리를 {2}~{3} mm 남기고 자르세요.",
+"to": "{0}Para hacer más lazadas, vuelva a elegir la herramienta de nudo manual, arrastre {1} veces desde el punto del nudo cruzando el vaso, alternando izquierda y derecha, y corte las colas con las tijeras dejando {2}~{3} mm."
+},
+{
+"ko": "평가 리포트 검사",
+"to": "Revisar el informe de evaluación"
+},
+{
+"ko": "오류 1",
+"to": "errores 1"
+},
+{
+"ko": "경고 1",
+"to": "advertencias 1"
+},
+{
+"ko": "실 꼬리",
+"to": "Cola del hilo"
+},
+{
+"ko": "권장",
+"to": "recomendado"
+},
+{
+"ko": "1번만",
+"to": "Solo ha hecho 1"
+},
+{
+"ko": "다시 시도",
+"to": "inténtelo de nuevo"
+},
+{
+"ko": "완료하지 않았습니다",
+"to": "no se completó"
+},
+{
+"ko": "정리한 뒤",
+"to": "se estabilice"
+},
+{
+"ko": "놓은 위치",
+"to": "posición en que lo soltó"
+},
+{
+"ko": "반영 중",
+"to": "Aplicando"
+},
+{
+"ko": "절개선 왕복 닦기 1 / 10",
+"to": "pasadas sobre la línea de incisión 1 / 10"
+},
+{
+"ko": "절개선 왕복 닦기 2 / 10",
+"to": "pasadas sobre la línea de incisión 2 / 10"
+},
+{
+"ko": "중앙에서 바깥으로",
+"to": "del centro hacia fuera"
+},
+{
+"ko": "안쪽 복귀",
+"to": "retorno medial"
+},
+{
+"ko": "3세트로 표준 보정",
+"to": "corregido al estándar de 3 series"
+},
+{
+"ko": "혈관 2·4: ",
+"to": "Vasos 2 y 4: "
+},
+{
+"ko": "흘린 피 혈관마다 약 ",
+"to": "Sangre perdida por vaso: aprox. "
+},
+{
+"ko": "혈관 1: 묶음 1개\n",
+"to": "Vaso 1: ligaduras: 1\n"
+},
+{
+"ko": "혈관 4: 묶음 1개, 피가 난 뒤 다시 묶음",
+"to": "Vaso 4: ligaduras: 1, religado tras sangrar"
+},
+{
+"ko": "그래니",
+"to": "de la abuela"
+},
+{
+"ko": "비장이 주변 장기에 막혀 멈췄습니다. 비장을 다시 잡아 다른 방향으로 옮기세요.",
+"to": "El bazo se ha detenido porque lo bloquean los órganos vecinos. Vuelva a sujetarlo y muévalo en otra dirección."
+},
+{
+"ko": "주변 장기가 계속 움직이는 설정에서는 비장 접촉 검사를 할 수 없어 비장을 잡지 않았습니다.",
+"to": "Con la configuración en que los órganos vecinos siguen moviéndose no se puede comprobar el contacto del bazo, así que no se sujetó."
+},
+{
+"ko": "주변 장기 움직임을 반영 중입니다. 잠시 후 비장을 다시 잡으세요.",
+"to": "Se está aplicando el movimiento de los órganos vecinos. Vuelva a sujetar el bazo en un momento."
+},
+{
+"ko": "비장 위치를 확인할 수 없어 비장을 잡지 않았습니다.",
+"to": "No se pudo comprobar la posición del bazo, así que no se sujetó."
+},
+{
+"ko": "비장과 주변 장기의 위치를 확인할 수 없어 비장을 잡지 않았습니다.",
+"to": "No se pudieron comprobar las posiciones del bazo y de los órganos vecinos, así que no se sujetó el bazo."
+},
+{
+"ko": "검사할 수 없는 주변 장기와 가까워 비장을 잡지 않았습니다.",
+"to": "El bazo está cerca de órganos vecinos que no se pueden comprobar, así que no se sujetó."
+},
+{
+"ko": "바늘이 들어갈 곳에서 나올 곳까지 끌기",
+"to": "Arrastre desde donde debe entrar la aguja hasta donde debe salir"
+},
+{
+"ko": "바늘 자유 이동 · 깊이 {0} mm",
+"to": "Movimiento libre de la aguja · profundidad {0} mm"
+},
+{
+"ko": "연조직 엔진 오류로 엔진 조작을 중단했습니다.",
+"to": "Se detuvo la manipulación por un error del motor de tejidos blandos."
+},
+{
+"ko": "장기 표면이나 좌표가 변경되어 접촉 기준을 사용할 수 없습니다.",
+"to": "La superficie o las coordenadas del órgano han cambiado y no se puede usar la referencia de contacto."
+},
+{
+"ko": "이전 장기 움직임이 끝난 뒤 다시 잡으세요.",
+"to": "Vuelva a sujetar cuando termine el movimiento anterior del órgano."
+},
+{
+"ko": "장기 접촉 좌표를 확인할 수 없어 조작을 시작하지 않았습니다.",
+"to": "No se pudieron comprobar las coordenadas de contacto del órgano, así que no se inició la maniobra."
+},
+{
+"ko": "장기 접촉 표면을 준비 중입니다. 잠시 후 다시 잡으세요.",
+"to": "Se está preparando la superficie de contacto del órgano. Vuelva a sujetarlo en un momento."
+},
+{
+"ko": "장기 접촉 표면을 준비하지 못했습니다. 다시 잡아 시도하세요.",
+"to": "No se pudo preparar la superficie de contacto del órgano. Vuelva a sujetarlo e inténtelo."
+},
+{
+"ko": "간 표면이 바뀌어 접촉 기준을 다시 준비 중입니다. 잠시 후 다시 잡으세요.",
+"to": "La superficie del hígado ha cambiado y se está preparando de nuevo la referencia de contacto. Vuelva a sujetar en un momento."
+},
+{
+"ko": "장기 접촉 기준을 준비하지 못했습니다. 다시 잡아 시도하세요.",
+"to": "No se pudo preparar la referencia de contacto del órgano. Vuelva a sujetarlo e inténtelo."
+},
+{
+"ko": "장기 표면이 바뀌어 접촉 기준을 다시 준비 중입니다. 잠시 후 다시 잡으세요.",
+"to": "La superficie del órgano ha cambiado y se está preparando de nuevo la referencia de contacto. Vuelva a sujetar en un momento."
+},
+{
+"ko": "장기 접촉 기준을 확인하지 못해 조작을 시작하지 않았습니다.",
+"to": "No se pudo comprobar la referencia de contacto del órgano, así que no se inició la maniobra."
+},
+{
+"ko": "장기 표면 복구에 실패해 조작을 중단했습니다.",
+"to": "Falló la recuperación de la superficie del órgano y se detuvo la maniobra."
+},
+{
+"ko": "비장 움직임을 반영 중입니다. 잠시 후 다시 잡으세요.",
+"to": "Se está aplicando el movimiento del bazo. Vuelva a sujetarlo en un momento."
+},
+{
+"ko": "비장과 맞닿을 수 있는 장기는 비장 접촉 검사 중에 움직이지 않습니다.",
+"to": "Los órganos que pueden tocar el bazo no se mueven durante la comprobación del contacto del bazo."
+},
+{
+"ko": "잡은 부위의 기존 접촉을 확인할 수 없어 조작을 시작하지 않았습니다.",
+"to": "No se pudo comprobar el contacto existente de la zona sujetada, así que no se inició la maniobra."
+},
+{
+"ko": "직접 꿰맨 땀이 없습니다.",
+"to": "No ha dado ninguna puntada usted."
+},
+{
+"ko": " 그 사이의 땀은 프로그램이 이었습니다.",
+"to": " El programa unió las puntadas intermedias."
+},
+{
+"ko": "{0}땀을 직접 꿰맸습니다.{1}",
+"to": "Ha dado {0} puntadas usted.{1}"
+},
+{
+"ko": "남은 틈: 평균 {0} mm, 가장 큰 곳 {1} mm ({2}번째 땀)",
+"to": "Espacios restantes: media {0} mm, máximo {1} mm (puntada n.º {2})"
+},
+{
+"ko": "겨눈 자리와 바늘이 나온 자리가 같습니다.",
+"to": "El punto apuntado y el punto de salida de la aguja coinciden."
+},
+{
+"ko": "겨눈 자리와 바늘이 나온 자리의 차이: 평균 {0} mm, 가장 큰 곳 {1} mm ({2}번째 땀)",
+"to": "Diferencia entre el punto apuntado y la salida de la aguja: media {0} mm, máximo {1} mm (puntada n.º {2})"
+},
+{
+"ko": "{0}: {1}번째 땀",
+"to": "{0}: puntada n.º {1}"
+},
+{
+"ko": "바늘이 벽 안쪽 면을 지나감",
+"to": "La aguja atravesó la cara interna de la pared"
+},
+{
+"ko": "바늘이 나오지 않아 닫히지 않음",
+"to": "La aguja no salió y no se cierra"
+},
+{
+"ko": "실 끝이 잘리지 않음",
+"to": "El extremo del hilo no está cortado"
+},
+{
+"ko": "기록 간격 {0} mm",
+"to": "Separación registrada {0} mm"
+},
+{
+"ko": "기록 간격 미측정",
+"to": "Separación registrada no medida"
+},
+{
+"ko": "실제 배출({0},{1}) mm",
+"to": "salida real ({0},{1}) mm"
+},
+{
+"ko": "배출 미확인 · 닫힘 없음 · 이동 종료({0},{1}) mm",
+"to": "salida no confirmada · sin cierre · fin del movimiento ({0},{1}) mm"
+},
+{
+"ko": "이전 기록 · 배출 관측 없음",
+"to": "registro anterior · sin observación de la salida"
+},
+{
+"ko": "목표와 종료점 3차원 거리 {0} mm",
+"to": "Distancia 3D entre el objetivo y el punto final {0} mm"
+},
+{
+"ko": "목표와 종료점 3차원 거리 미측정",
+"to": "Distancia 3D entre el objetivo y el punto final no medida"
+},
+{
+"ko": "양측",
+"to": "ambos lados"
+},
+{
+"ko": "같은 측",
+"to": "mismo lado"
+},
+{
+"ko": " · 바늘이 벽 안쪽 면을 지나감",
+"to": " · la aguja atravesó la cara interna de la pared"
+},
+{
+"ko": "접촉",
+"to": "contacto"
+},
+{
+"ko": "닿지 않음·실 끝 남음",
+"to": "sin contacto · queda el extremo del hilo"
+},
+{
+"ko": "거리 {0} mm · {1}",
+"to": "distancia {0} mm · {1}"
+},
+{
+"ko": "없음",
+"to": "ninguno"
+},
+{
+"ko": "{0}땀 · 계획 {1} · 계획 진입({2},{3}) / 계획 이탈({4},{5}) mm · {6} · 선택 깊이 {7} mm / 실제 최대 {8} mm{9} · {10} · {11} · 절단 {12}",
+"to": "puntada {0} · plan {1} · entrada prevista ({2},{3}) / salida prevista ({4},{5}) mm · {6} · profundidad elegida {7} mm / máxima real {8} mm{9} · {10} · {11} · corte {12}"
+},
+{
+"ko": "시작",
+"to": "Inicio"
+},
+{
+"ko": "끝 · 놓기",
+"to": "Fin · soltar"
+},
+{
+"ko": "최종 준비 · 왼쪽 패널에서 상태 확인",
+"to": "Preparación final · compruebe el estado en el panel izquierdo"
+},
+{
+"ko": "시작 · 절개선 머리 쪽",
+"to": "Inicio · extremo craneal de la incisión"
+},
+{
+"ko": "시작 · 머리 쪽",
+"to": "Inicio · lado craneal"
+},
+{
+"ko": "끝 · 바깥쪽",
+"to": "Fin · hacia fuera"
+},
+{
+"ko": "끝 · 꼬리 쪽",
+"to": "Fin · lado caudal"
+},
+{
+"ko": "놓기",
+"to": "Soltar"
+},
+{
+"ko": "클램프 집기",
+"to": "Tomar la pinza"
+},
+{
+"ko": "여기서 시작",
+"to": "Empiece aquí"
+},
+{
+"ko": "모서리에 물리기",
+"to": "Prender en la esquina"
+},
+{
+"ko": "펼쳐 놓기",
+"to": "Desplegar y soltar"
+},
+{
+"ko": "비장 잡기",
+"to": "Sujetar el bazo"
+},
+{
+"ko": "비장 혈관 쪽 잡기",
+"to": "Sujetar junto a los vasos esplénicos"
+},
+{
+"ko": "수술포에 놓기",
+"to": "Dejar en el paño"
+},
+{
+"ko": "지지부에서 확인",
+"to": "Comprobar en el apoyo"
+},
+{
+"ko": "잡기",
+"to": "Sujetar"
+},
+{
+"ko": "움직인 뒤 놓기",
+"to": "Mover y soltar"
+},
+{
+"ko": "클릭 · 자르기",
+"to": "Clic · cortar"
+},
+{
+"ko": "클릭 · 확인",
+"to": "Clic · comprobar"
+},
+{
+"ko": "실을 혈관 아래로",
+"to": "Hilo bajo el vaso"
+},
+{
+"ko": "반대편에 놓기",
+"to": "Soltar al otro lado"
+},
+{
+"ko": "실 잡기",
+"to": "Sujetar el hilo"
+},
+{
+"ko": "당겨 조이기",
+"to": "Tirar y apretar"
+},
+{
+"ko": "당겨서 놓기",
+"to": "Tirar y soltar"
+},
+{
+"ko": "띠 안에서 잡기",
+"to": "Sujetar en la banda"
+},
+{
+"ko": "혈관 따라 벌리기",
+"to": "Abrir a lo largo del vaso"
+},
+{
+"ko": "겸자 대기",
+"to": "Aplicar la pinza"
+},
+{
+"ko": "혈관과 수직으로",
+"to": "Perpendicular al vaso"
+},
+{
+"ko": "바늘 끝 대기",
+"to": "Apoyar la punta de la aguja"
+},
+{
+"ko": "바늘을 돌려 통과시키기",
+"to": "Girar la aguja para atravesar"
+},
+{
+"ko": "느슨한 실 빼기",
+"to": "Pasar el hilo flojo"
+},
+{
+"ko": "실을 당겨 피부 가장자리 모으기",
+"to": "Tirar del hilo para aproximar los bordes de la piel"
+},
+{
+"ko": "매듭 묶기",
+"to": "Hacer el nudo"
+},
+{
+"ko": "가위로 실 끝 자르기",
+"to": "Cortar los extremos con las tijeras"
+},
+{
+"ko": "한 땀 완료",
+"to": "Una puntada completada"
+},
+{
+"ko": "피부 가장자리",
+"to": "Borde de la piel"
+},
+{
+"ko": "조직 가장자리",
+"to": "Borde del tejido"
+},
+{
+"ko": "복벽",
+"to": "Pared abdominal"
+},
+{
+"ko": "간",
+"to": "Hígado"
+},
+{
+"ko": "비장",
+"to": "Bazo"
+},
+{
+"ko": "비장 종괴(가상 병변)",
+"to": "Masa esplénica (lesión virtual)"
+},
+{
+"ko": "신장",
+"to": "Riñón"
+},
+{
+"ko": "장",
+"to": "Intestino"
+},
+{
+"ko": "동맥",
+"to": "Arteria"
+},
+{
+"ko": "정맥",
+"to": "Vena"
+},
+{
+"ko": "뼈",
+"to": "Hueso"
+},
+{
+"ko": "마이크로컨벡스",
+"to": "Microconvexa"
+},
+{
+"ko": "소동물 복부 기본 · 7 MHz",
+"to": "Abdomen de pequeños animales, general · 7 MHz"
+},
+{
+"ko": "리니어",
+"to": "Lineal"
+},
+{
+"ko": "얕은 구조 · 고해상도 · 12 MHz",
+"to": "Estructuras superficiales · alta resolución · 12 MHz"
+},
+{
+"ko": "컨벡스",
+"to": "Convexa"
+},
+{
+"ko": "큰 개 · 깊은 복부 · 4 MHz",
+"to": "Perro grande · abdomen profundo · 4 MHz"
+},
+{
+"ko": "위상배열",
+"to": "Matriz en fase"
+},
+{
+"ko": "작은 창 · 심장 · 3 MHz",
+"to": "Ventana pequeña · corazón · 3 MHz"
+},
+{
+"ko": "수술실 준비",
+"to": "Preparando el quirófano"
+},
+{
+"ko": "장기 준비",
+"to": "Preparando los órganos"
+},
+{
+"ko": "환축 모델 준비",
+"to": "Preparando el modelo del paciente"
+},
+{
+"ko": "수술포 배치",
+"to": "Colocando los paños"
+},
+{
+"ko": "복막·대망 준비",
+"to": "Preparando peritoneo y omento"
+},
+{
+"ko": "수술 기구 준비",
+"to": "Preparando el instrumental"
+},
+{
+"ko": "피부 봉합 준비",
+"to": "Preparando la sutura de la piel"
+},
+{
+"ko": "화면 준비",
+"to": "Preparando la pantalla"
+},
+{
+"ko": "가",
+"to": "A"
+},
+{
+"ko": "CT 기반 수술 시뮬레이션",
+"to": "Simulación quirúrgica basada en CT"
+},
+{
+"ko": "CT · 환축 정보",
+"to": "CT · datos del paciente"
+},
+{
+"ko": "참고 자료 ↗",
+"to": "Referencias ↗"
+},
+{
+"ko": "비장 종양 절제술",
+"to": "Esplenectomía por tumor esplénico"
+},
+{
+"ko": "환축·CT 확인부터 피부 봉합까지 13단계",
+"to": "13 pasos, desde la comprobación del paciente y el CT hasta la sutura de la piel"
+},
+{
+"ko": "환축 확인 → 준비 → 절제 → 봉합",
+"to": "Comprobar paciente → preparar → extirpar → suturar"
+},
+{
+"ko": "각 단계에서 도구를 골라 환축 위에서 직접 조작합니다.",
+"to": "En cada paso, elija un instrumento y manipule directamente sobre el paciente."
+},
+{
+"ko": "교육용 수술 시뮬레이션 프로토타입",
+"to": "Prototipo de simulación quirúrgica educativa"
+},
+{
+"ko": "환축 선택",
+"to": "Elegir paciente"
+},
+{
+"ko": "가이드와 함께 시작",
+"to": "Empezar con guía"
+},
+{
+"ko": "시험 · 자유 봉합으로 시작",
+"to": "Empezar en examen · sutura libre"
+},
+{
+"ko": "초음파 가이드 · 장기 확인",
+"to": "Guía ecográfica · reconocer órganos"
+},
+{
+"ko": "이전 실습 이어하기",
+"to": "Continuar la práctica anterior"
+},
+{
+"ko": "첫 단계에서 환축과 CT·병력 정보를 확인합니다.",
+"to": "En el primer paso se revisan el paciente, el CT y la historia clínica."
+},
+{
+"ko": "파라오 하운드 · 수술자가 옆에서 본 모습",
+"to": "Podenco faraónico · vista lateral desde el cirujano"
+},
+{
+"ko": "골든 리트리버 · 수술자가 옆에서 본 모습",
+"to": "Golden retriever · vista lateral desde el cirujano"
+},
+{
+"ko": "빈 곳을 드래그하면 이동 · 우클릭 회전 · 휠 확대",
+"to": "Arrastrar en un hueco para mover · clic derecho para girar · rueda para ampliar"
+},
+{
+"ko": "◧ 메뉴 접기",
+"to": "◧ Ocultar menú"
+},
+{
+"ko": "단계 안내",
+"to": "Guía del paso"
+},
+{
+"ko": "단순 단속",
+"to": "Discontinua simple"
+},
+{
+"ko": "단순 연속",
+"to": "Continua simple"
+},
+{
+"ko": "피내 연속",
+"to": "Continua intradérmica"
+},
+{
+"ko": "바늘 깊이 (mm)",
+"to": "Profundidad de la aguja (mm)"
+},
+{
+"ko": "확인 기록용 · 실제 멸균은 평가하지 않음",
+"to": "Solo para registrar la comprobación · no se evalúa la esterilidad real"
+},
+{
+"ko": "상태 확인 기록",
+"to": "Registrar comprobación"
+},
+{
+"ko": "오염됨 · 소독부터 다시",
+"to": "Contaminado · repetir desde la antisepsia"
+},
+{
+"ko": "다음 직물을 눌러 환부로 끌어 펼치세요.",
+"to": "Pulse el siguiente paño y arrástrelo a la zona quirúrgica para desplegarlo."
+},
+{
+"ko": "쿼터 드레이프 네 장(절개선 2cm 바깥) → 겹친 모서리에 타월 클램프 네 개 → 창 전체 드레이프(full drape). 전체 드레이프는 양측 먼저, 그다음 머리·꼬리 방향.",
+"to": "Cuatro paños de cuadrante (2cm por fuera de la línea de incisión) → cuatro pinzas de campo en las esquinas solapadas → paño fenestrado completo (full drape). El paño completo se despliega primero hacia ambos lados y después en dirección craneal y caudal."
+},
+{
+"ko": "도구 선택 → 환축의 해당 부위 조작",
+"to": "Elegir instrumento → manipular la zona correspondiente del paciente"
+},
+{
+"ko": "보기",
+"to": "Vista"
+},
+{
+"ko": "측면\n전신",
+"to": "Lateral\ncuerpo"
+},
+{
+"ko": "측면\n수술부",
+"to": "Lateral\ncampo"
+},
+{
+"ko": "측면\n확대",
+"to": "Lateral\nampliada"
+},
+{
+"ko": "해부학",
+"to": "Anatomía"
+},
+{
+"ko": "가이드\nH",
+"to": "Guía\nH"
+},
+{
+"ko": "수술자가\n옆에서 본 모습",
+"to": "Vista lateral\ndesde el cirujano"
+},
+{
+"ko": "빈 공간\n드래그 이동\n우클릭 회전\n휠 확대",
+"to": "Hueco vacío\narrastrar: mover\nclic der.: girar\nrueda: zoom"
+},
+{
+"ko": "장기 표면 표시",
+"to": "Superficie de órganos"
+},
+{
+"ko": "CT 기준",
+"to": "Referencia CT"
+},
+{
+"ko": "후처리 표시",
+"to": "Vista posprocesada"
+},
+{
+"ko": "표면 다듬기",
+"to": "Suavizado de superficie"
+},
+{
+"ko": "비장·종양은 교육용 가상 모형입니다.\nCT 비장 후보는 미확정입니다.",
+"to": "El bazo y el tumor son modelos virtuales educativos.\nEl candidato a bazo en el CT no está confirmado."
+},
+{
+"ko": "도구 선택",
+"to": "Elegir instrumento"
+},
+{
+"ko": "선택한 도구로 환축 위에서 조작",
+"to": "Manipule sobre el paciente con el instrumento elegido"
+},
+{
+"ko": "← 이전",
+"to": "← Anterior"
+},
+{
+"ko": "다음 단계",
+"to": "Siguiente paso"
+},
+{
+"ko": "미완료 단계는 교육용 표준 완료 상태로 보정되고 보조 기록으로 남습니다.",
+"to": "Los pasos incompletos se corrigen al estado completado estándar educativo y quedan como registro asistido."
+},
+{
+"ko": "{0} · 비장 종양 절제술",
+"to": "{0} · Esplenectomía por tumor esplénico"
+},
+{
+"ko": "확인 버튼으로 답한 단계도 직접 마친 단계에 들어갑니다.\n이 기록은 임상 숙련도나 실제 수술의 안전성을 평가하지 않습니다.",
+"to": "Los pasos respondidos con el botón de confirmación también cuentan como completados por usted.\nEste registro no evalúa la destreza clínica ni la seguridad de una cirugía real."
+},
+{
+"ko": "처음부터 다시 하기",
+"to": "Volver a empezar desde el principio"
+},
+{
+"ko": "참고 자료 보기 ↗",
+"to": "Ver referencias ↗"
+},
+{
+"ko": "◨ 메뉴 펼치기",
+"to": "◨ Mostrar menú"
+},
+{
+"ko": "화면에 문제가 생겼습니다",
+"to": "Se ha producido un problema en la pantalla"
+},
+{
+"ko": "화면이 맞지 않을 수 있어 방금 한 조작은 저장하지 않았습니다. 마지막으로 저장된 기록은 그대로 있습니다.",
+"to": "Como la pantalla podría no corresponder, la última maniobra no se guardó. El último registro guardado se conserva."
+},
+{
+"ko": "저장된 곳부터 이어서 하거나 처음부터 다시 시작하세요. 같은 문제가 또 생기면 프로그램을 껐다가 다시 켜 주세요.",
+"to": "Continúe desde donde se guardó o empiece de nuevo desde el principio. Si el problema se repite, cierre el programa y vuelva a abrirlo."
+},
+{
+"ko": "저장된 곳부터 이어서",
+"to": "Continuar desde lo guardado"
+},
+{
+"ko": "처음부터 다시 시작",
+"to": "Empezar de nuevo desde el principio"
+},
+{
+"ko": "CT · 병력 · 병변 정보",
+"to": "CT · historia · lesión"
+},
+{
+"ko": "닫기  ×",
+"to": "Cerrar  ×"
+},
+{
+"ko": "배쪽",
+"to": "Ventral"
+},
+{
+"ko": "등쪽",
+"to": "Dorsal"
+},
+{
+"ko": "CT 영상을 불러오는 중입니다.",
+"to": "Cargando las imágenes de CT."
+},
+{
+"ko": "CT 단면",
+"to": "Corte de CT"
+},
+{
+"ko": "재생  ▷",
+"to": "Reproducir  ▷"
+},
+{
+"ko": "슬라이더로 촬영 단면을 이동하세요.",
+"to": "Mueva el deslizador para recorrer los cortes."
+},
+{
+"ko": "표시 설정",
+"to": "Ajustes de visualización"
+},
+{
+"ko": "연부조직",
+"to": "Tejido blando"
+},
+{
+"ko": "진단 검증용 설정이 아닙니다.",
+"to": "No es un ajuste validado para diagnóstico."
+},
+{
+"ko": "가상 병력",
+"to": "Historia clínica virtual"
+},
+{
+"ko": "보리",
+"to": "Bori"
+},
+{
+"ko": "9세 · 중성화 수컷 · 파라오 하운드 (가상 설정)",
+"to": "9 años · macho castrado · podenco faraónico (datos ficticios)"
+},
+{
+"ko": "9세 · 중성화 수컷 · 골든 리트리버 (가상 설정)",
+"to": "9 años · macho castrado · golden retriever (datos ficticios)"
+},
+{
+"ko": "교육용 가상 병력 · 원본 CT 환축의 실제 병력이 아닙니다.",
+"to": "Historia clínica virtual educativa · no es la historia real del paciente del CT original."
+},
+{
+"ko": "내원 경위",
+"to": "Motivo de consulta"
+},
+{
+"ko": "최근 2주간 활력과 식욕이 감소하고 산책 중 쉽게 지쳤습니다. 내원 당일 갑자기 주저앉았다가 회복했으며, 보호자가 잇몸이 평소보다 창백한 것을 보고 내원했습니다. 최근 외상이나 출혈성 질환 병력은 없는 것으로 설정했습니다.",
+"to": "En las últimas 2 semanas disminuyeron su vitalidad y apetito y se cansaba fácilmente en los paseos. El día de la consulta se desplomó de repente y se recuperó, y acudió a consulta porque su tutor vio las encías más pálidas de lo habitual. Se ha establecido que no hay antecedentes recientes de traumatismos ni de enfermedades hemorrágicas."
+},
+{
+"ko": "검사 소견 · 계획",
+"to": "Hallazgos · plan"
+},
+{
+"ko": "가상 진찰에서 창백한 점막과 복부 불편감, 혈액검사에서 빈혈이 확인됩니다. 가상 초음파에서는 비장 종괴와 출혈성 복수가 의심됩니다. 초기 안정화 후 전신 상태를 재평가하고 비장 절제 및 조직검사를 계획합니다. 악성 여부는 수술 전 미확정입니다.",
+"to": "En la exploración virtual hay mucosas pálidas y molestia abdominal, y en el análisis de sangre se confirma anemia. En la ecografía virtual se sospechan una masa esplénica y ascitis hemorrágica. Tras la estabilización inicial se reevaluará el estado general y se planifican la esplenectomía y la biopsia. La malignidad no está determinada antes de la cirugía."
+},
+{
+"ko": "이번 실습의 병변",
+"to": "Lesión de esta práctica"
+},
+{
+"ko": "교육용으로 추가한 비장 모형 내 가상 병변입니다. 실제 CT에서 확진된 병변이 아닙니다.",
+"to": "Es una lesión virtual añadida con fines educativos dentro del modelo del bazo. No es una lesión confirmada en el CT real."
+},
+{
+"ko": "가상 병변 위치 보기",
+"to": "Ver la lesión virtual"
+},
+{
+"ko": "원본 영상 · 해부학적 확인",
+"to": "Imagen original · comprobación anatómica"
+},
+{
+"ko": "파라오 하운드는 실제 품종 크기의 합성 전신 외형이며, CT 장기는 그 체격에 맞춰 배율을 조정해 넣었습니다.",
+"to": "El podenco faraónico es un cuerpo entero sintético del tamaño real de la raza, y los órganos del CT se han escalado para ajustarlos a esa complexión."
+},
+{
+"ko": "골든 리트리버는 합성 전신 외형이며, CT 장기는 그 체격에 맞춰 배율을 조정해 넣었습니다.",
+"to": "El golden retriever es un cuerpo entero sintético, y los órganos del CT se han escalado para ajustarlos a esa complexión."
+},
+{
+"ko": "CT 66053 / 복부 촬영 범위\n원본 CT 환축의 실제 병력·나이·품종은 미제공입니다. {0} 자동 분할 label 50은 비장 후보 미확정 영역이며 판독과 검토가 필요합니다.",
+"to": "CT 66053 / campo de adquisición abdominal\nNo se dispone de la historia real, la edad ni la raza del paciente del CT original. {0} El label 50 de la segmentación automática es una región candidata a bazo sin confirmar y requiere interpretación y revisión."
+},
+{
+"ko": "원본 CT에는 교육용 합성 종양이 포함되어 있지 않습니다. 가상 병변 위치는 3D 모형에서 확인하세요.",
+"to": "El CT original no contiene el tumor sintético educativo. Vea la localización de la lesión virtual en el modelo 3D."
+},
+{
+"ko": "표시할 CT 원본 영상이 없습니다.",
+"to": "No hay imagen de CT original que mostrar."
+},
+{
+"ko": "일시정지  Ⅱ",
+"to": "Pausa  Ⅱ"
+},
+{
+"ko": "과정 완료 · 다음 도구를 집으세요",
+"to": "Fase completada · tome el siguiente instrumento"
+},
+{
+"ko": "단계 안내 · {0}",
+"to": "Guía del paso · {0}"
+},
+{
+"ko": " 선택",
+"to": " (seleccionar)"
+},
+{
+"ko": "도구 · {0}",
+"to": "Instrumento · {0}"
+},
+{
+"ko": "시험 · 자유 봉합",
+"to": "Examen · sutura libre"
+},
+{
+"ko": "살펴본 뒤 항목마다 직접 확인을 누르세요.",
+"to": "Revise y pulse usted la confirmación en cada punto."
+},
+{
+"ko": "자료와 상태를 살펴본 뒤 직접 확인을 누르세요. 피부의 표시점을 클릭할 필요가 없습니다.",
+"to": "Revise los datos y el estado y pulse usted la confirmación. No hace falta hacer clic en las marcas de la piel."
+},
+{
+"ko": " 원하면 도구에서 식염수 그릇과 흡인 팁을 골라, 벌어진 배를 누른 채로 씻고 빨아낼 수 있습니다. 평가하지 않습니다.",
+"to": " Si lo desea, elija en los instrumentos el cuenco de suero salino y la cánula de aspiración para lavar y aspirar manteniendo pulsado sobre el abdomen abierto. No se evalúa."
+},
+{
+"ko": "수행 동작  {0} / {1}",
+"to": "Movimientos realizados  {0} / {1}"
+},
+{
+"ko": "현재 동작 진행  {0}%",
+"to": "Progreso del movimiento actual  {0}%"
+},
+{
+"ko": "결과 보기",
+"to": "Ver resultado"
+},
+{
+"ko": "표준 상태로 완료 후 결과",
+"to": "Completar en estándar y ver resultado"
+},
+{
+"ko": "표준 상태로 완료 후 다음",
+"to": "Completar en estándar y seguir"
+},
+{
+"ko": "해부학 끄기",
+"to": "Ocultar anatomía"
+},
+{
+"ko": "해부학 켜기",
+"to": "Mostrar anatomía"
+},
+{
+"ko": "가이드 켬\nH",
+"to": "Guía sí\nH"
+},
+{
+"ko": "가이드 끔\nH",
+"to": "Guía no\nH"
+},
+{
+"ko": "조작 가이드 표시 전환 · 단축키 H",
+"to": "Mostrar u ocultar la guía de manejo · tecla H"
+},
+{
+"ko": "환자 위험으로\n중단했습니다.",
+"to": "Interrumpido por\nriesgo para el paciente."
+},
+{
+"ko": "13단계를\n끝까지 진행했습니다.",
+"to": "Ha llegado al final\nde los 13 pasos."
+},
+{
+"ko": "직접 마친 단계  {0}개\n표준 상태로 완료한 단계  {1}개",
+"to": "Pasos completados por usted  {0}\nPasos completados en estándar  {1}"
+},
+{
+"ko": "{0} · 눌러 환부로 드래그",
+"to": "{0} · pulse y arrastre a la zona"
+},
+{
+"ko": "배치 완료",
+"to": "Colocado"
+},
+{
+"ko": "눌러 끌기",
+"to": "Pulsar y arrastrar"
+},
+{
+"ko": "대기",
+"to": "En espera"
+},
+{
+"ko": "소독·린스 세 세트를 직접 수행한 뒤 최종 분무·접촉시간을 확인합니다.",
+"to": "Después de realizar usted las tres series de antisepsia y enjuague, se comprueban la pulverización final y el tiempo de contacto."
+},
+{
+"ko": "천이 오염된 것 같으면 아래 단추를 누르세요.",
+"to": "Si cree que la tela se ha contaminado, pulse el botón de abajo."
+},
+{
+"ko": "준비 확인 완료. 아래의 체위·장비·작업영역을 확인하세요.",
+"to": "Preparación comprobada. Revise la posición, el equipo y el campo de trabajo que figuran abajo."
+},
+{
+"ko": "비해당",
+"to": "No procede"
+},
+{
+"ko": "필요 · 케이스 지침 확인",
+"to": "Necesario · ver indicaciones del caso"
+},
+{
+"ko": "같은 수행자가 최종 소독",
+"to": "La misma persona hace la antisepsia final"
+},
+{
+"ko": "별도 멸균 수행자가 최종 소독",
+"to": "Otra persona estéril hace la antisepsia final"
+},
+{
+"ko": "한 가지 선택",
+"to": "Elija una opción"
+},
+{
+"ko": "표시용 표면 보정 · CT 원본은 별도 보존",
+"to": "Corrección de superficie para visualización · el CT original se conserva aparte"
+},
+{
+"ko": "가\n가\n가",
+"to": "A\nA\nA"
+},
+{
+"ko": "위치 보기 ↗",
+"to": "Ver ubicación ↗"
+},
+{
+"ko": "자료 보기 ↗",
+"to": "Ver datos ↗"
+},
+{
+"ko": "직접 확인",
+"to": "Confirmar"
+},
+{
+"ko": "출혈 상황 연습 · 깨끗한 혈관 끝에 출혈점을 만들어 압박 → 겸자 → 소작을 연습합니다",
+"to": "Práctica de sangrado · se crea un punto de sangrado en el extremo limpio de un vaso para practicar compresión → pinza → cauterización"
+},
+{
+"ko": "출혈 만들기",
+"to": "Provocar sangrado"
+},
+{
+"ko": "확인 완료 ✓",
+"to": "Comprobado ✓"
+},
+{
+"ko": "복배상 (등을 바닥에)",
+"to": "Ventrodorsal (sobre el dorso)"
+},
+{
+"ko": "우측 외측상 (오른쪽을 바닥에)",
+"to": "Lateral derecha (sobre el lado derecho)"
+},
+{
+"ko": "좌측 외측상 (왼쪽을 바닥에)",
+"to": "Lateral izquierda (sobre el lado izquierdo)"
+},
+{
+"ko": "간 · 세로 훑기",
+"to": "Hígado · barrido longitudinal"
+},
+{
+"ko": "간 · 가로 훑기",
+"to": "Hígado · barrido transversal"
+},
+{
+"ko": "비장 · 세로 훑기",
+"to": "Bazo · barrido longitudinal"
+},
+{
+"ko": "비장 · 가로 훑기",
+"to": "Bazo · barrido transversal"
+},
+{
+"ko": "비장 종괴 · 가로 훑기",
+"to": "Masa esplénica · barrido transversal"
+},
+{
+"ko": "신장 · 세로 훑기",
+"to": "Riñón · barrido longitudinal"
+},
+{
+"ko": "신장 · 가로 훑기",
+"to": "Riñón · barrido transversal"
+},
+{
+"ko": "위 · 가로 훑기",
+"to": "Estómago · barrido transversal"
+},
+{
+"ko": "장 · 세로 훑기",
+"to": "Intestino · barrido longitudinal"
+},
+{
+"ko": "자유 스캔",
+"to": "Exploración libre"
+},
+{
+"ko": "피부·피하지방·근육이 띠 모양 층으로 겹쳐 보입니다. 장기보다 먼저, 영상 맨 위에 나옵니다.",
+"to": "La piel, la grasa subcutánea y el músculo se ven superpuestos en capas en forma de bandas. Aparecen en la parte superior de la imagen, antes que los órganos."
+},
+{
+"ko": "고르고 고운 반점 무늬의 중간 밝기. 같은 깊이에서 보통 비장보다 어둡습니다. 안쪽 혈관은 검은 관으로 보입니다.",
+"to": "Brillo intermedio con un punteado fino y uniforme. A la misma profundidad suele ser más oscuro que el bazo. Los vasos internos se ven como tubos negros."
+},
+{
+"ko": "간보다 밝고 더 촘촘하고 고른 무늬. 몸 왼쪽 앞배, 위 옆에 납작하게 놓입니다.",
+"to": "Patrón más brillante que el del hígado, más denso y uniforme. Se sitúa aplanado en el abdomen craneal izquierdo, junto al estómago."
+},
+{
+"ko": "이 프로그램이 넣은 가상 병변입니다. 주변 비장과 다른 고르지 않은 밝기로 보입니다. 실제 종괴의 모양은 다양합니다.",
+"to": "Es una lesión virtual introducida por este programa. Se ve con un brillo irregular, distinto del bazo circundante. El aspecto de las masas reales es variable."
+},
+{
+"ko": "밝은 바깥층(피질)과 어두운 안쪽(수질)이 구분됩니다. 척추 양옆, 깊은 등쪽에 있습니다.",
+"to": "Se distinguen una capa externa brillante (corteza) y una interna oscura (médula). Están a ambos lados de la columna, en profundidad dorsal."
+},
+{
+"ko": "벽이 밝은 층과 어두운 층이 번갈아 보입니다. 안의 내용물(음식·액체·가스)에 따라 모습이 달라집니다.",
+"to": "La pared muestra capas brillantes y oscuras alternadas. El aspecto cambia según el contenido (alimento, líquido, gas)."
+},
+{
+"ko": "얇은 층 구조의 벽. 가스가 든 곳은 밝은 선 뒤로 흐린 그림자와 반복되는 띠(잔향)가 생깁니다.",
+"to": "Pared fina estratificada. Donde hay gas, tras la línea brillante aparecen una sombra difusa y bandas repetidas (reverberación)."
+},
+{
+"ko": "검은(무에코) 관 모양. 실제 검사에서는 도플러로 박동하는 흐름을 확인합니다.",
+"to": "Forma tubular negra (anecoica). En una exploración real se confirma el flujo pulsátil con Doppler."
+},
+{
+"ko": "검은(무에코) 관 모양. 탐촉자로 누르면 동맥보다 쉽게 눌립니다.",
+"to": "Forma tubular negra (anecoica). Al presionar con la sonda se colapsa con más facilidad que la arteria."
+},
+{
+"ko": "표면이 아주 밝은 선으로 보이고, 그 뒤는 소리가 지나가지 못해 검은 그림자(음향 음영)가 생깁니다.",
+"to": "La superficie se ve como una línea muy brillante y, detrás, como el sonido no la atraviesa, se forma una sombra negra (sombra acústica)."
+},
+{
+"ko": "가로 단면",
+"to": "Corte transversal"
+},
+{
+"ko": "세로 단면",
+"to": "Corte longitudinal"
+},
+{
+"ko": "영상: {0} ·",
+"to": "Imagen: {0} ·"
+},
+{
+"ko": "장기를 가리키거나 클릭하세요",
+"to": "Señale o haga clic en un órgano"
+},
+{
+"ko": "  (고정됨)",
+"to": "  (fijado)"
+},
+{
+"ko": "영상이나 아래 목록의 장기를 가리키면 이름과 초음파 소견이 나옵니다. 클릭하면 고정되고, 영상에 없는 장기를 누르면 탐촉자가 그 위로 갑니다.",
+"to": "Al señalar un órgano en la imagen o en la lista de abajo aparecen su nombre y hallazgos ecográficos. Al hacer clic queda fijado, y si pulsa un órgano que no está en la imagen, la sonda se desplaza sobre él."
+},
+{
+"ko": "사선 단면",
+"to": "Corte oblicuo"
+},
+{
+"ko": "장기 없음",
+"to": "Sin órganos"
+},
+{
+"ko": " · 훑는 중",
+"to": " · barriendo"
+},
+{
+"ko": "영상: {0} · {1}",
+"to": "Imagen: {0} · {1}"
+},
+{
+"ko": "{0} · 깊이 {1} cm · 게인 {2} · 회전 {3}° · 기울기 {4}°",
+"to": "{0} · profundidad {1} cm · ganancia {2} · rotación {3}° · inclinación {4}°"
+},
+{
+"ko": "기울기 {0}°",
+"to": "Inclinación {0}°"
+},
+{
+"ko": "탐촉자 드래그: 제모된 배 위 · 빈 곳 드래그: 이동 · 우클릭: 회전 · 휠: 확대 · Q/E: 탐촉자 회전 · W/S: 기울이기 · Space: 영상 정지 · Esc: 나가기",
+"to": "Arrastrar la sonda: sobre el abdomen rasurado · arrastrar en un hueco: mover · clic derecho: girar · rueda: zoom · Q/E: rotar la sonda · W/S: inclinar · Space: congelar imagen · Esc: salir"
+},
+{
+"ko": "초음파 가이드",
+"to": "Guía ecográfica"
+},
+{
+"ko": "{0} · 복부 · 교육용 합성 영상",
+"to": "{0} · abdomen · imagen sintética educativa"
+},
+{
+"ko": "← 처음 화면",
+"to": "← Pantalla inicial"
+},
+{
+"ko": "자세",
+"to": "Posición"
+},
+{
+"ko": "▶ 훑기",
+"to": "▶ Barrer"
+},
+{
+"ko": "영상 정지 (Space)",
+"to": "Congelar imagen (Space)"
+},
+{
+"ko": "강조 지우기",
+"to": "Quitar resaltado"
+},
+{
+"ko": "호흡 켜짐",
+"to": "Respiración: sí"
+},
+{
+"ko": "호흡 꺼짐",
+"to": "Respiración: no"
+},
+{
+"ko": "■ 정지",
+"to": "■ Detener"
+},
+{
+"ko": "해부",
+"to": "Anatomía"
+},
+{
+"ko": "초음파",
+"to": "Ecografía"
+},
+{
+"ko": "교육용 합성 영상 · 판독 기준 아님",
+"to": "Imagen sintética educativa · no válida como referencia diagnóstica"
+},
+{
+"ko": "장기 색 표시",
+"to": "Colorear órganos"
+},
+{
+"ko": "해부 비교",
+"to": "Comparar anatomía"
+},
+{
+"ko": "깊이 (cm)",
+"to": "Profundidad (cm)"
+},
+{
+"ko": "게인",
+"to": "Ganancia"
+},
+{
+"ko": "탐촉자 회전 (°)",
+"to": "Rotación de la sonda (°)"
+},
+{
+"ko": "기울이기 (°)",
+"to": "Inclinación (°)"
+},
+{
+"ko": "세로 (몸 길이 방향)",
+"to": "Longitudinal (eje del cuerpo)"
+},
+{
+"ko": "가로 (몸 단면 방향)",
+"to": "Transversal (sección del cuerpo)"
+},
+{
+"ko": "■ 훑기 멈춤",
+"to": "■ Detener barrido"
+},
+{
+"ko": "스캔 위치: {0}  ▾",
+"to": "Posición de escaneo: {0}  ▾"
+},
+{
+"ko": "영상 재개 (Space)",
+"to": "Reanudar imagen (Space)"
+},
+{
+"ko": " · 직사각 영상",
+"to": " · imagen rectangular"
+},
+{
+"ko": " · 부채꼴 영상",
+"to": " · imagen sectorial"
+},
+{
+"ko": "심박",
+"to": "HR"
+},
+{
+"ko": "혈압",
+"to": "BP"
+},
+{
+"ko": "산소",
+"to": "O₂"
+},
+{
+"ko": "호흡",
+"to": "RR"
+},
+{
+"ko": "교육용 값",
+"to": "Valores educativos"
+},
+{
+"ko": "소리 끔",
+"to": "Sonido no"
+},
+{
+"ko": "소리 켬",
+"to": "Sonido sí"
+},
+{
+"ko": "위험",
+"to": "Peligro"
+},
+{
+"ko": "주의",
+"to": "Atención"
+},
+{
+"ko": "안정",
+"to": "Estable"
+},
+{
+"ko": "마취 담당: 수액 {0} mL · 교육용 값",
+"to": "Anestesia: fluidos {0} mL · valor educativo"
+},
+{
+"ko": "위(장기)",
+"to": "Estómago"
+},
+{
+"ko": "실을 당겨 조직 가장자리 모으기",
+"to": "Tirar del hilo para aproximar los bordes del tejido"
+},
+{
+"ko": "매듭은 {0}번만 던졌습니다.",
+"to": "Lazadas del nudo: solo {0}."
+},
+{
+"ko": "세트 {0} / {1}",
+"to": "Serie {0} / {1}"
+},
+{
+"ko": "바늘 자유 이동",
+"to": "Mover la aguja libremente"
+},
+{
+"ko": "깊이 {0} mm",
+"to": "Profundidad {0} mm"
+},
+{
+"ko": "절개선 왕복 닦기 {0} / {1}",
+"to": "pasadas sobre la línea de incisión {0} / {1}"
+},
+{
+"ko": "{0} / {1} · 세트 {2} / 3",
+"to": "{0} / {1} · serie {2} / 3"
+},
+{
+"ko": "비장 혈관 {0} / {1}",
+"to": "Vaso esplénico {0} / {1}"
+},
+{
+"ko": "혈관 {0} / {1}",
+"to": "Vaso {0} / {1}"
+},
+{
+"ko": "출혈점 {0} / {1} · 혈관 {2} 끝{3}",
+"to": "Punto de sangrado {0} / {1} · extremo del vaso {2}{3}"
+},
+{
+"ko": "가지 {0}",
+"to": "Rama {0}"
+},
+{
+"ko": "혈관 {0}",
+"to": "Vaso {0}"
+},
+{
+"ko": "가위로 실 꼬리를 자르세요.",
+"to": "Corte las colas del hilo con las tijeras."
+},
+{
+"ko": "비장 혈관 {0}, {1}번째 결찰",
+"to": "Vaso esplénico {0}, ligadura {1}"
+},
+{
+"ko": "[지혈] 가지 {0}",
+"to": "[Hemostasia] rama {0}"
+},
+{
+"ko": "안쪽 복귀 {0}%",
+"to": "retorno medial {0}%"
+},
+{
+"ko": "{0}주의",
+"to": "{0}Atención"
+},
+{
+"ko": "봉합 {0}번째 매듭",
+"to": "Sutura, nudo n.º {0}"
+},
+{
+"ko": "혈관 2·4",
+"to": "Vasos 2 y 4"
+},
+{
+"ko": "거리 {0} mm",
+"to": "distancia {0} mm"
+},
+{
+"ko": "도구",
+"to": "Instrumento"
+},
+{
+"ko": "훑는 중",
+"to": "barriendo"
+},
+{
+"ko": "영상: {0}",
+"to": "Imagen: {0}"
+},
+{
+"ko": "직사각 영상",
+"to": "imagen rectangular"
+},
+{
+"ko": "부채꼴 영상",
+"to": "imagen sectorial"
+}
+]
+}

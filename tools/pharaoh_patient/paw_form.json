@@ -1,0 +1,82 @@
+{
+ "_src": "paw_form.py input, 2026-12-28 (N322: seen from the operator's side the golden's front paw looked cut off flat). Visual assumptions judged on player pictures, not measured on a dog; clinicalValidation=false. Observation: digital and metacarpal pads bulge out of the sole and the sole rounds off at its border, https://commons.wikimedia.org/wiki/File:Paw_and_pads.jpg (Amos T Fairchild, GFDL or CC BY-SA, seen 2026-12-26), nothing copied.",
+ "_values": "Metres along the outward direction of the sole: height of a digital pad, height of the main pad, depth of the skin between them, how far the border of the sole falls back; depth behind the sole over which all of this fades out.",
+ "digit_m": 0.005,
+ "main_m": 0.006,
+ "between_m": 0.002,
+ "rim_m": 0.005,
+ "rim_from": 0.7,
+ "rim_to": 1.2,
+ "fade_m": 0.016,
+ "_soles": "Frame of each sole in the tied pose, metres: middle, directions across, toward the toes and outward, half width and half length. Measured on the committed skins with the texture from before paw_pads.py (its flat sole colour marks the sole).",
+ "soles": {
+  "golden": {
+   "fore+x": {
+    "fore": true,
+    "mid": [0.0649, 0.05868, 0.5584],
+    "across": [-0.60832, 0.78739, 0.09984],
+    "toward_toes": [-0.73369, -0.60584, 0.30767],
+    "out": [0.30274, 0.11391, 0.94624],
+    "half": [0.02571, 0.02544]
+   },
+   "fore-x": {
+    "fore": true,
+    "mid": [-0.06484, 0.05868, 0.55838],
+    "across": [0.60974, 0.78647, 0.09843],
+    "toward_toes": [0.73259, -0.60661, 0.30875],
+    "out": [-0.30253, 0.11615, 0.94604],
+    "half": [0.0258, 0.02543]
+   },
+   "hind+x": {
+    "fore": false,
+    "mid": [0.23445, 0.14866, -0.81131],
+    "across": [-0.92178, 0.32347, -0.21375],
+    "toward_toes": [0.2218, 0.89213, 0.39357],
+    "out": [0.318, 0.31538, -0.8941],
+    "half": [0.02582, 0.0234]
+   },
+   "hind-x": {
+    "fore": false,
+    "mid": [-0.23428, 0.14861, -0.81135],
+    "across": [0.9215, 0.32531, -0.21215],
+    "toward_toes": [-0.22459, 0.89202, 0.39226],
+    "out": [-0.31685, 0.31382, -0.89506],
+    "half": [0.02586, 0.0233]
+   }
+  },
+  "pharaoh": {
+   "fore+x": {
+    "fore": true,
+    "mid": [0.19088, 0.21196, 0.58755],
+    "across": [-0.75318, 0.65647, 0.04189],
+    "toward_toes": [-0.59684, -0.70876, 0.37608],
+    "out": [0.27658, 0.25826, 0.92564],
+    "half": [0.02658, 0.0262]
+   },
+   "fore-x": {
+    "fore": true,
+    "mid": [-0.19089, 0.21186, 0.58753],
+    "across": [0.7528, 0.65691, 0.04195],
+    "toward_toes": [0.59715, -0.70836, 0.37635],
+    "out": [-0.27695, 0.25826, 0.92553],
+    "half": [0.02661, 0.02614]
+   },
+   "hind+x": {
+    "fore": false,
+    "mid": [0.29335, 0.08097, -0.76999],
+    "across": [-0.71711, 0.63387, -0.28978],
+    "toward_toes": [0.53511, 0.76713, 0.35379],
+    "out": [0.44655, 0.09864, -0.8893],
+    "half": [0.02584, 0.02687]
+   },
+   "hind-x": {
+    "fore": false,
+    "mid": [-0.29344, 0.08083, -0.76994],
+    "across": [0.7205, 0.62819, -0.29368],
+    "toward_toes": [-0.52922, 0.77179, 0.35252],
+    "out": [-0.44811, 0.09857, -0.88853],
+    "half": [0.02574, 0.02683]
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "_src": "Declared visual assumption (display only), found 2026-12-27 in a view from the head end: coat-coloured skin and short hairs inside the nostrils. No measurement.",
+ "_piece": "Square metres: a coat-coloured piece of skin smaller than this, with nose leather all round it, takes the colour of the leather.",
+ "piece_m2": 0.00006,
+ "_line": "Metres: a point of the skin counts as part of a thin line when more than half of the skin within this distance has the leather's colour.",
+ "line_m": 0.0012,
+ "_toward": "Share of the way from the leather's colour to the coat's from which a colour counts as coat.",
+ "toward_coat": 0.3,
+ "_near": "Metres from the tip of the nose within which this is done.",
+ "near_m": 0.03,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/nose_tidy.py"
+}

@@ -1,0 +1,19 @@
+{
+ "_src": "Declared visual assumption (display only), found 2026-12-27 in an enlarged view of the head. No measurement.",
+ "_near": "Metres from the tip of the nose within which this is done.",
+ "near_m": 0.035,
+ "_coat": "sRGB 0-255 of the coat-coloured skin beside the leather, read from skin_albedo.png (median 20 to 50 mm from the tip).",
+ "coat_srgb": [
+  157,
+  122,
+  77
+ ],
+ "_toward": "Share of the way from the leather's colour to the coat's from which a colour counts as coat.",
+ "toward_coat": 0.4,
+ "_grow": "Metres by which the leather grows over the bare rim; enough to reach under the first hairs. At 0.0016 half of the golden's rim was still bare. Range 0.002 to 0.0035.",
+ "grow_m": 0.0028,
+ "_fade": "Metres over which the grown leather fades into the skin.",
+ "fade_m": 0.0005,
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/nose_leather.py"
+}

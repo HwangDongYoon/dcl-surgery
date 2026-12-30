@@ -1,0 +1,296 @@
+{
+ "_provenance": "Golden retriever trial g1 (issue #125). Base: shape_s61 (Pharaoh) without the prepuce; golden edits are declared visual assumptions toward FCI-St. N 111 (broad skull, muzzle about as long as skull, deep chest, well-sprung ribs, hanging ears). clinicalValidation=false. g5 (2026-12-14): ear_drop replaced by ear_flap (pinna re-laid over a hinge as a hanging flap). g6 (2026-12-14): shorter, broader, deeper foreface and broader skull (FCI-St. 111 'muzzle powerful, wide and deep'); ear_flap tuck presses the lateral pinna rim flat.",
+ "mouth": {
+  "_src": "evaluator: sculpted open 'smile'; dog.xml mandible already at -15 deg limit. Hinge = jaw body pos + mandible joint pos from dog.xml. c3: -9 deg (evaluator: drooping open lip gap). c28: every eval 'thin smiling slit': -12 deg",
+  "hinge_m": [
+   0.306,
+   0.0,
+   0.686
+  ],
+  "extra_close_deg": -12.0
+ },
+ "nose": {
+  "_src": "evaluators p1-p6: cone nose, then flat 'pig snout' disc when blunted harder. Assumption: reduce protrusion of the last 12 mm by 40%. c5: evaluator 'bulbous nose knob': keep 0.45",
+  "blunt_depth_m": 0.012,
+  "blunt_keep": 0.45
+ },
+ "foreface": {
+  "_src": "FCI 'Foreface slightly longer than skull ... blunt wedge'. Stop x from eye centre 0.368 + 12 mm. Stretch, taper: visual assumption. c4: evaluator 'rat snout tapering to a point'; FCI 'blunt wedge': no width taper, slightly deeper tip. c6: blind eval c5 'narrow pinched tube; real muzzle stays deep to the end': widen 12% and deepen 15% toward the tip. c19: Laplacian relax of the foreface (30 iterations, lambda 0.5) against bridge lumps. c20: lower jaw 5 mm deeper toward the tip (evaluators: 'lower jaw barely there'), no width change (c17 width made a crease)",
+  "stop_x_m": 0.38,
+  "blend_m": 0.015,
+  "stretch": 0.9,
+  "tip_width": 1.35,
+  "tip_height": 1.3,
+  "axis_z_m": 0.645,
+  "tip_drop_m": 0.008,
+  "smooth_iters": 30,
+  "smooth_lambda": 0.5,
+  "chin_drop_m": 0.005,
+  "width_all": 1.25
+ },
+ "eyelid": {
+  "_src": "FCI 'oval, moderately deep-set'. Lid ring radius from eyeball radius 8.5 mm. Strength: visual assumption",
+  "ring_r_m": 0.01,
+  "ring_w_m": 0.004,
+  "close": 0.4,
+  "widen": 0.2
+ },
+ "neck": {
+  "_src": "FCI 'Long, lean ... Clean throat line'. Spine points = dog.xml C_7, C_4, C_1 rest positions. Strength: visual assumption",
+  "spine_x_m": [
+   0.184,
+   0.226,
+   0.263
+  ],
+  "spine_z_m": [
+   0.502,
+   0.571,
+   0.677
+  ],
+  "depth_m": 0.05,
+  "width": 1.1,
+  "throat_lift_m": 0.008
+ },
+ "trunk": {
+  "_src": "FCI 'Chest deep, extending down to point of elbow. Ribs well sprung. Moderate cut up'. Measured: chest bottom 0.299 m, belly 0.322 m at x=-0.06 (almost no cut up). Magnitudes: visual assumption",
+  "mid_z_m": 0.42,
+  "bottom_z_m": 0.3,
+  "brisket_x_m": 0.06,
+  "brisket_s_m": 0.05,
+  "brisket_drop_m": 0.03,
+  "tuck_x_m": -0.15,
+  "tuck_s_m": 0.06,
+  "tuck_lift_m": 0.015,
+  "waist_width": 1.0,
+  "rib_spring": 1.3,
+  "width_all": 1.3,
+  "_src_g7": "Golden g7 (issue #125, 2026-12-14): rib_spring 1.15 to 1.3 for a broader chest in the front view (FCI-St. 111 'ribs well sprung'). Visual assumption judged on renders."
+ },
+ "paw": {
+  "_src": "FCI 'well knuckled'; evaluator: mitten paws. Four digits = three grooves. Depth: visual assumption",
+  "groove_w": 0.12,
+  "groove_depth_m": 0.0015,
+  "above_z_m": 0.012
+ },
+ "head": {
+  "_src": "evaluator: head ~15% too small for the body (front view). FCI 'Skull long'. Pivot = skull-neck junction between dog.xml C_1 (0.263,0,0.677) and skull (0.341,0,0.695). Scale: visual assumption",
+  "pivot_m": [
+   0.29,
+   0.0,
+   0.69
+  ],
+  "scale": 1.13
+ },
+ "muscle": {
+  "_src": "evaluator p2: no thigh or shoulder mass. FCI 'Hindquarters strong and muscular, second thigh well developed; shoulder strong'. Outward offset along the skin normal, blended by bone weight. Magnitudes: visual assumption",
+  "bulge_m": {
+   "upper_leg": 0.005,
+   "lower_leg": 0.003,
+   "scapula": 0.003,
+   "upper_arm": 0.003,
+   "lower_arm": 0.002
+  }
+ },
+ "sculpt": {
+  "_src": "2026-11-27 user: '\uc8fc\ub465\uc774\ub791 \ub2e4\ub9ac \ud615\uc0c1 \ub2e4\uc2dc \uc870\uac01\ud574\ubd10'. Clay renders and slice measurements of shape_c28 (this folder): muzzle top line falls 6 cm over 14 cm while skull line is level; upper lip edge 1.2 cm above lower lip from x 0.43 to 0.49 (open slit); lower jaw ends 2.9 cm behind the nose; nose has no nostrils; pastern as wide as forearm; hock without point. Targets from FCI-St. 248 words ('foreface ... parallel', 'lips tight', 'well knuckled'), canine anatomy (carpus widest, metacarpus/metatarsus narrower, calcaneal tuber behind the hock, Achilles tendon). Magnitudes: visual assumptions, checked by blind image evaluation, not measurements. s3: blind A/B s2 vs c30 tied (3 vs 3, 3.5 vs 3); legs 'no visible difference' under 7 mm coat, so leg landmarks raised above coat length (carpus +18% width, accessory carpal 7 mm, calcaneal point 16 mm, pastern/metatarsus 0.7); nose less blunt (top lift 7 mm), deeper nostrils. s4: calcaneal point 16 mm read as a square spur in the posed side view: 9 mm, wider (t sigma 0.08).",
+  "muzzle": {
+   "x0_m": 0.4,
+   "top_lift_m": 0.007,
+   "lip_overlap_m": 0.001,
+   "lip_max_m": 0.014,
+   "jaw_x0_m": 0.42,
+   "jaw_extend_m": 0.014,
+   "nostril_x_m": 0.002,
+   "nostril_y_m": 0.009,
+   "nostril_z_m": 0.028,
+   "nostril_sigma_m": 0.0032,
+   "nostril_depth_m": 0.007,
+   "slit_x_m": 0.007,
+   "slit_y_m": 0.016,
+   "slit_z_m": 0.023,
+   "slit_sigma_m": 0.0018,
+   "slit_depth_m": 0.004,
+   "philtrum_depth_m": 0.0016,
+   "philtrum_sigma_m": 0.0014,
+   "philtrum_top_m": 0.04,
+   "nose_pull_keep": 0.7,
+   "nose_pull_x_m": 0.505,
+   "nose_pull_zmin_m": 0.636,
+   "_pull_src": "s28: every full-body evaluator: 'round pig-snout disc protruding from the muzzle end'. Milder pull than s17 (which folded between the nostrils): nose ahead of x 0.505 kept at 70 %.",
+   "_nose_src": "s36 (2026-11-30, user: 'nose looks like a mole'). Measured s34: leather spans lip+16..+53 mm, 42 mm wide, flat vertical front; nostrils 7 mm off midline at lip+22 mm (bottom 6 mm of the leather), sigma 2.4 mm. Declared visual assumptions (no measured canine nose dimensions): round the top-front edge back up to 8 mm (quadratic from lip+20 mm), nostrils at the leather's lower-mid height (lip+28 mm), 9 mm off midline, larger and deeper, comma slit sweeping laterally-down, philtrum groove over the full leather height. Range tried: round 0-12 mm.",
+   "nose_round_m": 0,
+   "nose_round_z0_m": 0.02,
+   "nose_round_len_m": 0.015,
+   "slit_steps": 5,
+   "pad_bulge_m": 0.002,
+   "pad_len_m": 0.008,
+   "nose_fwd_m": 0.007,
+   "nose_fwd_z_m": 0.03,
+   "nose_fwd_sz_m": 0.011,
+   "nose_fwd_sy_m": 0.02,
+   "nose_fwd_len_m": 0.012,
+   "_fwd_src": "2026-12-02 (all evaluators on F28: nose 'too flat in side view', should bulge forward over the upper lip). Declared visual assumption, not a measured canine dimension: domed forward push of the leather front, peak 7 mm at lip+30 mm (leather spans lip+16..+53 mm, measured s34), Gaussian sigma 11 mm vertical, 20 mm lateral (leather 42 mm wide), fading over the last 12 mm. Range tried 0-7 mm.",
+   "_round_off_src": "2026-12-02 s45: full-body evaluator read a dark brown crescent on the muzzle top of F29 as dirt. Hair length/radius changes (hair_c59, c60) left it; the same render with nose_round_m 0 removed it, so the top rounding caused it. The forward bulge (nose_fwd_m) keeps the nose from reading as a flat plate.",
+   "alar_bulge_m": 0.002,
+   "alar_x_m": 0.004,
+   "alar_y_m": 0.014,
+   "alar_z_m": 0.027,
+   "alar_sigma_m": 0.0025,
+   "_nr3_src": "2026-12-06 nose rubber round 3. Round 2 rk133/134: F52 7, s57 5 (deeper press, 1st in rk133 but last in rk134), c197 4, s57+c197 4. All four evaluators across rounds 1-2: nostril reads as a flat dark cut, no alar wing curling in. Observation (general canine anatomy): the alar fold is a rounded wing over the lateral slit. Declared visual assumptions, not measured: wing centre 4 mm behind the nose front, 14 mm off midline, lip+27 mm, sigma 2.5 mm; s60 bulge 2 mm + s57 deeper press."
+  },
+  "legs": [
+   [
+    "lower_arm",
+    "hand",
+    [
+     {
+      "op": "caudal",
+      "t": 0.25,
+      "s": 0.15,
+      "m": 0.006
+     },
+     {
+      "op": "scale",
+      "t": 0.8,
+      "s": 0.12,
+      "c": 0.75,
+      "l": 0.75
+     },
+     {
+      "op": "scale",
+      "t": 1.0,
+      "s": 0.05,
+      "c": 1.0,
+      "l": 1.18
+     },
+     {
+      "op": "caudal",
+      "t": 1.02,
+      "s": 0.05,
+      "m": 0.007
+     }
+    ]
+   ],
+   [
+    "hand",
+    "finger",
+    [
+     {
+      "op": "scale",
+      "t": 0.5,
+      "s": 0.25,
+      "c": 0.68,
+      "l": 0.7
+     }
+    ]
+   ],
+   [
+    "lower_leg",
+    "foot",
+    [
+     {
+      "op": "caudal",
+      "t": 0.35,
+      "s": 0.15,
+      "m": 0.006
+     },
+     {
+      "op": "scale",
+      "t": 0.8,
+      "s": 0.12,
+      "c": 0.72,
+      "l": 0.68
+     },
+     {
+      "op": "caudal",
+      "t": 0.97,
+      "s": 0.08,
+      "m": 0.009
+     }
+    ]
+   ],
+   [
+    "foot",
+    "toe",
+    [
+     {
+      "op": "scale",
+      "t": 0.5,
+      "s": 0.25,
+      "c": 0.75,
+      "l": 0.75
+     }
+    ]
+   ]
+  ],
+  "spur_flatten": {
+   "_src": "2026-11-28: every evaluator 'lumpy knob above the wrist like a growth'. Measured (rest space, s28): caudal outline x 0.125 above, 0.136 below, but 0.111 at z 0.08-0.09 m. Caudal side behind x 0.124 kept at 40 % between z 0.065 and 0.115: visual assumption",
+   "y_m": 0.055,
+   "yw_m": 0.035,
+   "z0_m": 0.065,
+   "z1_m": 0.115,
+   "x_back_m": 0.124,
+   "keep": 0.4
+  }
+ },
+ "landmarks": {
+  "_src": "2026-11-28: full-body evaluators fb13-fb16: 'boneless sausage torso, no ribs, shoulder blade, hip bones'. Lean sighthound landmarks: caudal ribs (~22 mm spacing, 1 mm), spine of scapula ridge (dog.xml scapula 0.12,0.02,0.555 toward shoulder joint/upper_arm 0.195,0.053,0.425, offset laterally to the skin), tuber coxae bump near pelvis (-0.308,0,0.476) dorsolateral. Positions from dog.xml/skin, magnitudes visual assumptions. s24: clay s23 ribs read as a regular washboard reaching the shoulder: only the caudal ribs (x -0.11..0), windowed, slanted 0.35, 0.7 mm. s25: F9 won both orders by 0.2; evaluators: ribs 'evenly spaced parallel stamped grooves that do not curve around the ribcage': slant 0.5, quadratic curve 4/m, spacing 25 mm, 0.8 mm. s26: ribs only showed as short stubs mid-flank (lateral mask limited to the widest band): mask from 0.3 of half-width with 0.45 ramp, z 0.31-0.49, 0.6 mm. 2026-12-05 s54-s56: rk119-124 evaluators: side-view rib stripes 'painted on skin' in every candidate; diagnostic c187 (all relief off) kept them, so they come from these sculpted ribs. Visual assumption; range amp 0-0.6 mm, lat_from 0.3-0.5. s54: amp 0.3 mm.",
+  "ribs": {
+   "x_min_m": -0.12,
+   "x_max_m": 0.0,
+   "z_min_m": 0.31,
+   "z_max_m": 0.49,
+   "spacing_m": 0.025,
+   "amp_m": 0.0003,
+   "slant": 0.5,
+   "curve": 4.0,
+   "lat_from": 0.3,
+   "lat_ramp": 0.45
+  },
+  "bumps": [
+   {
+    "_name": "spine of scapula",
+    "p0_m": [
+     0.105,
+     0.075,
+     0.535
+    ],
+    "p1_m": [
+     0.165,
+     0.085,
+     0.455
+    ],
+    "sigma_m": 0.007,
+    "amp_m": 0.0022
+   },
+   {
+    "_name": "tuber coxae",
+    "p0_m": [
+     -0.255,
+     0.055,
+     0.505
+    ],
+    "sigma_m": 0.012,
+    "amp_m": 0.004
+   }
+  ]
+ },
+ "skull_width": {
+  "width": 1.22,
+  "x_max_m": 0.33,
+  "blend_m": 0.03
+ },
+ "ear_flap": {
+  "pre_z_m": 0.73,
+  "hinge_m": 0.01,
+  "length": 1.75,
+  "width": 1.5,
+  "thick": 0.7,
+  "blend_m": 0.012,
+  "out_m": -0.002,
+  "_src": "issue #125 golden hanging ear flap; visual assumption",
+  "tuck_y_m": 0.064,
+  "tuck_z_m": 0.69,
+  "tuck_keep": 0.15
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "_src": "Declared visual assumption (display only), work item N149: the crease between the far thigh and the belly shades as one soft fold. The pose crumples the mesh there into triangles under 1 mm that turn over each other, and their normals showed as dark hairline cracks. No measurement of canine skin relief.",
+ "note": "groin_fold",
+ "_zone": "As in groin_shade.json, metres: the hollow between the thighs, behind the zone of groin_shade.json.",
+ "x_m": [
+  -0.03,
+  0.05
+ ],
+ "z_m": [
+  -0.42,
+  -0.33
+ ],
+ "fade_m": 0.02,
+ "_smooth": "As in groin_shade.json; the full share, because a rest of a crumpled normal still shows as a line.",
+ "passes": 60,
+ "share": 1.0,
+ "_fold": "Degrees; above 180, so that no normal is left out: here the folds themselves are the fault.",
+ "fold_deg": [
+  400,
+  500
+ ],
+ "version": "1",
+ "consumer": "tools/pharaoh_patient/groin_shade.py"
+}

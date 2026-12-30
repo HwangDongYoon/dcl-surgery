@@ -1,0 +1,30 @@
+#pragma kernel Follow
+struct Binding { uint4 indices;float4 weights;float4 anchor; };
+StructuredBuffer<Binding> _Bindings;
+RWStructuredBuffer<float4> _RootDelta;
+RWStructuredBuffer<float4> _RootPivot;
+ByteAddressBuffer _Surface0,_Surface1,_Surface2,_Surface3,_Surface4;
+float4 _Layouts[5];float4x4 _Frames[5],_RestToWorld;uint _RootCount;
+float3 Position(uint encoded)
+{
+ uint part=encoded>>28;uint vertex=encoded&0x0fffffff;
+ uint address=vertex*(uint)_Layouts[part].x+(uint)_Layouts[part].y;
+ uint3 raw;
+ if(part==0)raw=_Surface0.Load3(address);
+ else if(part==1)raw=_Surface1.Load3(address);
+ else if(part==2)raw=_Surface2.Load3(address);
+ else if(part==3)raw=_Surface3.Load3(address);
+ else raw=_Surface4.Load3(address);
+ return mul(_Frames[part],float4(asfloat(raw),1)).xyz;
+}
+[numthreads(64,1,1)]
+void Follow(uint3 dispatch:SV_DispatchThreadID)
+{
+ uint i=dispatch.x;if(i>=_RootCount)return;
+ Binding b=_Bindings[i];
+ float3 current=Position(b.indices.x)*b.weights.x+Position(b.indices.y)*b.weights.y+Position(b.indices.z)*b.weights.z;
+ float3 rest=mul(_RestToWorld,b.anchor).xyz;
+ float3 delta=current-rest;
+ _RootPivot[i]=float4(rest,1);
+ _RootDelta[i]=all(isfinite(delta))?float4(delta,1):float4(0,0,0,0);
+}
